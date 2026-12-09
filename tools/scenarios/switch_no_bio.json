@@ -1,0 +1,78 @@
+{
+  "name": "switch_no_bio",
+  "game": "generic",
+  "world": "scenario_switch",
+  "settings": {
+    "player_speaks_first": true,
+    "player_name": "Arin",
+    "switch_debounce_s": 0.5,
+    "active_actions": "none"
+  },
+  "characters": [
+    {
+      "name": "Arin",
+      "is_player": true,
+      "race": "human",
+      "gender": "male"
+    },
+    {
+      "name": "Mara",
+      "race": "elf",
+      "gender": "female"
+    },
+    {
+      "name": "Stranger"
+    }
+  ],
+  "steps": [
+    {
+      "start": [
+        "Mara"
+      ]
+    },
+    {
+      "say": "Mara, someone is coming."
+    },
+    {
+      "wait": "player_turn"
+    },
+    {
+      "switch": {
+        "to": "Stranger",
+        "near": true
+      }
+    },
+    {
+      "pause": 1.0
+    },
+    {
+      "wait": "player_turn"
+    },
+    {
+      "say": "What is your name?"
+    },
+    {
+      "wait": "player_turn"
+    }
+  ],
+  "checks": [
+    {
+      "never_spoken_by": "current_player"
+    },
+    {
+      "after_step": 4,
+      "spoken_max": 0
+    },
+    {
+      "after_step": 7,
+      "speakers_only": [
+        "Mara",
+        "Arin"
+      ]
+    },
+    {
+      "after_step": 7,
+      "spoken_min": 1
+    }
+  ]
+}

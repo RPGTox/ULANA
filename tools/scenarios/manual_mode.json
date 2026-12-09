@@ -1,0 +1,35 @@
+{
+  "name": "manual_mode",
+  "game": "bg3",
+  "world": "scenario_manual_mode",
+  "fresh_world": true,
+  "settings": { "player_name": "Tav" },
+  "characters": [
+    { "name": "Tav", "is_player": true, "race": "Human", "gender": "female" }
+  ],
+  "steps": [
+    { "start": ["Shadowheart"] },
+    { "say": "Shadowheart, can we talk for a moment?" },
+    { "wait": "player_turn" },
+    { "add": "Astarion", "reason": "" },
+    { "add": "astarion", "reason": "" },
+    { "say": "Astarion, what do you think of the grove?" },
+    { "wait": "player_turn" },
+    { "remove": "Astarion", "reason": "went back to camp" },
+    { "say": "Just the two of us again, Shadowheart." },
+    { "wait": "player_turn" },
+    { "end": "night falls" },
+    { "wait": "idle", "timeout_s": 180 }
+  ],
+  "checks": [
+    { "never_spoken_by": "current_player" },
+    { "after_step": 2, "speakers_only": ["Shadowheart"] },
+    { "after_step": 6, "speakers_only": ["Shadowheart", "Astarion"] },
+    { "after_step": 6, "prompt_has_no": ["Astarion 2"] },
+    { "after_step": 9, "prompt_has": ["Astarion has left the conversation. went back to camp"] },
+    { "after_step": 9, "speakers_only": ["Shadowheart"] },
+    { "memory_of": "Shadowheart", "not_empty": true },
+    { "memory_of": "Astarion", "not_empty": true },
+    { "conversation_ended": true }
+  ]
+}

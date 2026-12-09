@@ -1,0 +1,7 @@
+You are tasked with condensing the memories of {name} in {game} into a single paragraph.
+Each paragraph below is one memory, from the oldest to the most recent.
+{character_identities} Only use these genders and races to choose the correct pronouns. Never mention anyone's gender or race.
+Each name belongs to one single person: never give a name to someone else, and never merge two people into one.
+Keep every sentence written in CAPITAL LETTERS word for word, in capital letters.
+Then keep who did what, along with the facts and relationships that still matter, and drop the details that no longer do.
+Write a single paragraph of at most 5 sentences in {language}.

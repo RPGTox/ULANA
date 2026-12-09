@@ -1,0 +1,99 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://ulana.invalid/protocol/v1/target.schema.json",
+  "title": "target (data)",
+  "type": "object",
+  "required": [
+    "who"
+  ],
+  "properties": {
+    "who": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "definitions": {
+    "character": {
+      "type": "object",
+      "required": [
+        "name",
+        "gender"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100,
+          "pattern": "^[^\\\\/:*?\"<>|\\u0000-\\u001f]+$"
+        },
+        "gender": {
+          "type": "string",
+          "enum": [
+            "male",
+            "female",
+            "other"
+          ]
+        },
+        "unique_id": {
+          "type": "string"
+        },
+        "template_id": {
+          "type": "string"
+        },
+        "race": {
+          "type": "string"
+        },
+        "voice_hint": {
+          "type": "string"
+        },
+        "is_player": {
+          "type": "boolean"
+        },
+        "distance_m": {
+          "type": "number"
+        },
+        "context": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "key"
+            ],
+            "properties": {
+              "key": {
+                "type": "string",
+                "minLength": 1
+              },
+              "text": {
+                "type": "string"
+              },
+              "priority": {
+                "type": "integer"
+              },
+              "ttl": {
+                "type": "string",
+                "enum": [
+                  "line",
+                  "conversation"
+                ]
+              }
+            }
+          }
+        },
+        "trust": {
+          "type": "string",
+          "enum": [
+            "stranger",
+            "acquaintance",
+            "friend",
+            "close_friend",
+            "lover",
+            "enemy"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Actions: only when a character really does one of these things, its line MUST start with the keyword followed by a colon, then the spoken words. Otherwise never write the keyword.

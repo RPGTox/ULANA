@@ -1,0 +1,103 @@
+{
+  "name": "recovery_save_aware",
+  "game": "generic",
+  "world": "scenario_recovery",
+  "settings": {
+    "player_speaks_first": true,
+    "player_name": "Arin",
+    "save_aware_trimming": "on",
+    "crash_recovery": false
+  },
+  "characters": [
+    {
+      "name": "Arin",
+      "is_player": true,
+      "race": "human",
+      "gender": "male"
+    },
+    {
+      "name": "Mara",
+      "race": "elf",
+      "gender": "female"
+    }
+  ],
+  "steps": [
+    {
+      "start": [
+        "Mara"
+      ]
+    },
+    {
+      "say": "Tell me about the forest."
+    },
+    {
+      "wait": "player_turn"
+    },
+    {
+      "say": "And the river?"
+    },
+    {
+      "wait": "player_turn"
+    },
+    {
+      "save": "save-1"
+    },
+    {
+      "say": "What about the mountains?"
+    },
+    {
+      "wait": "player_turn"
+    },
+    {
+      "say": "And the old mill?"
+    },
+    {
+      "wait": "player_turn"
+    },
+    {
+      "say": "Tell me about the sea."
+    },
+    {
+      "wait": "player_turn"
+    },
+    {
+      "reload": ""
+    },
+    {
+      "wait": "idle",
+      "timeout_s": 180
+    }
+  ],
+  "checks": [
+    {
+      "never_spoken_by": "current_player"
+    },
+    {
+      "record_of": "Mara",
+      "has": [
+        "Tell me about the forest",
+        "And the river"
+      ],
+      "has_no": [
+        "What about the mountains",
+        "And the old mill",
+        "Tell me about the sea"
+      ]
+    },
+    {
+      "record_of": "Arin",
+      "has": [
+        "Tell me about the forest",
+        "And the river"
+      ],
+      "has_no": [
+        "What about the mountains",
+        "And the old mill",
+        "Tell me about the sea"
+      ]
+    },
+    {
+      "conversation_ended": true
+    }
+  ]
+}

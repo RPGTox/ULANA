@@ -1,0 +1,15 @@
+Character backgrounds (characters.csv) of this Oblivion (Game of the Year Deluxe Edition) profile
+
+Source: the bios are adapted from articles on the Elder Scrolls Wiki at Fandom
+(https://elderscrolls.fandom.com/wiki/The_Elder_Scrolls_IV:_Oblivion), read from the wiki's
+official database dump (the January 2026 pages_current dump). The list of characters and creatures,
+their form IDs, race and gender come from the game's own data files (Oblivion.esm, Knights.esp and
+the official DLC plugins), exported with xEdit; reference IDs come from the wiki's infoboxes.
+
+Changes: wiki articles were rewritten and condensed into one-paragraph third-person bios in the
+format used by ULANA; gameplay details, quest walkthroughs and mentions of the player were removed.
+
+License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). This file, characters.csv
+and any adaptation of it (including a profile exported from ULANA with your own characters merged in)
+stay under CC BY-SA 3.0. They are data shipped alongside ULANA, not part of ULANA's AGPL-3.0 code.
+Keep this file with the characters when you share them.

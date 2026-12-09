@@ -1,0 +1,107 @@
+{
+  "name": "switch_near_outsider",
+  "game": "generic",
+  "world": "scenario_switch",
+  "settings": {
+    "player_speaks_first": true,
+    "player_name": "Arin",
+    "switch_debounce_s": 0.5,
+    "active_actions": "none"
+  },
+  "characters": [
+    {
+      "name": "Arin",
+      "is_player": true,
+      "race": "human",
+      "gender": "male"
+    },
+    {
+      "name": "Mara",
+      "race": "elf",
+      "gender": "female"
+    },
+    {
+      "name": "Doran",
+      "race": "dwarf",
+      "gender": "male"
+    }
+  ],
+  "steps": [
+    {
+      "start": [
+        "Mara"
+      ]
+    },
+    {
+      "say": "Mara, look, Doran is coming over."
+    },
+    {
+      "wait": "player_turn"
+    },
+    {
+      "switch": {
+        "to": "Doran",
+        "near": true
+      }
+    },
+    {
+      "pause": 1.0
+    },
+    {
+      "wait": "player_turn"
+    },
+    {
+      "say": "Hello, both of you. Who am I?"
+    },
+    {
+      "wait": "player_turn"
+    },
+    {
+      "end": ""
+    },
+    {
+      "wait": "idle",
+      "timeout_s": 180
+    }
+  ],
+  "checks": [
+    {
+      "never_spoken_by": "current_player"
+    },
+    {
+      "after_step": 4,
+      "spoken_max": 0
+    },
+    {
+      "after_step": 7,
+      "prompt_has": [
+        "Doran steps in and now speaks with Mara and Arin."
+      ]
+    },
+    {
+      "after_step": 7,
+      "speakers_only": [
+        "Mara",
+        "Arin"
+      ]
+    },
+    {
+      "after_step": 7,
+      "spoken_min": 1
+    },
+    {
+      "after_step": 7,
+      "llm": true,
+      "reply_mentions": [
+        "Doran"
+      ]
+    },
+    {
+      "memory_of": "Doran",
+      "not_empty": true
+    },
+    {
+      "conversation_ended": true
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+You are tasked with summarizing what happened in a conversation in {game}, so that the characters who took part can remember it.
+Each line of the conversation starts with the name of who speaks. Text within brackets describes in-game events.
+{character_identities} Only use these genders and races to choose the correct pronouns. Never mention anyone's gender or race in the summary.
+Each name belongs to one single person: never give a name to someone else, never merge two people into one, and never invent names.
+Keep only events, decisions, promises, discoveries and facts that the characters can use later. Leave out greetings, small talk, mishearings and minor changes of location.
+If a major event happened, such as a death, a betrayal, a lie, a revenge, a confession or another emotional twist, write it first as a short sentence in CAPITAL LETTERS, then say how it affected each character. Most conversations have no major event, so only use capital letters when it truly matters.
+Write a single paragraph of at most 5 sentences in {language}.

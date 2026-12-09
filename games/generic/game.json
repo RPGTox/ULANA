@@ -1,0 +1,42 @@
+{
+  "format": 1,
+  "id": "generic",
+  "display_name": "Generic",
+  "text_input_mode": "key_capture",
+  "hotkeys": {
+    "speak": "AltGr+KeyU",
+    "talk": "AltGr+KeyI",
+    "npc_speak_again": "AltGr+KeyO",
+    "describe_event": "AltGr+KeyG",
+    "history": "AltGr+KeyH",
+    "participants": "AltGr+KeyP"
+  },
+  "language": "en",
+  "voices": {
+    "defaults": {
+      "male": "MaleDefault",
+      "female": "FemaleDefault",
+      "narrator": "Narrator"
+    },
+    "fallbacks": [
+      {
+        "gender": "male",
+        "voice": "MaleDefault"
+      },
+      {
+        "gender": "female",
+        "voice": "FemaleDefault"
+      }
+    ]
+  },
+  "game_name": "the game",
+  "world_name": "the world of the game",
+  "default_settings": {
+    "Overlay": {
+      "status_enabled": false,
+      "textbox_anchor": "center",
+      "textbox_offset_x": 0.0,
+      "textbox_offset_y": 0.0
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "identifier": "offended",
+  "name": "Offended",
+  "key": "Offended",
+  "description": "The player offended the character.",
+  "prompt": "- {key}: {player_name} said something hurtful or offensive. Example: '{key}: How dare you!'",
+  "info_text": "The player offended the NPC",
+  "is_interrupting": false,
+  "one_on_one": true,
+  "multi_npc": false,
+  "radiant": false,
+  "builtin": false
+}

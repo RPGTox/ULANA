@@ -1,0 +1,53 @@
+{
+  "profile": "bg3",
+  "output": "build/voices/bg3",
+  "language": "en",
+  "designer": "kokoro",
+  "voices": [
+    {
+      "name": "MaleDefault",
+      "gender": "male",
+      "race": ""
+    },
+    {
+      "name": "FemaleDefault",
+      "gender": "female",
+      "race": ""
+    },
+    {
+      "name": "Narrator",
+      "gender": "",
+      "race": ""
+    },
+    {
+      "name": "MaleHuman",
+      "gender": "male",
+      "race": "Human"
+    },
+    {
+      "name": "FemaleHuman",
+      "gender": "female",
+      "race": "Human"
+    },
+    {
+      "name": "MaleElf",
+      "gender": "male",
+      "race": "Elf"
+    },
+    {
+      "name": "FemaleElf",
+      "gender": "female",
+      "race": "Elf"
+    },
+    {
+      "name": "MaleDwarf",
+      "gender": "male",
+      "race": "Dwarf"
+    },
+    {
+      "name": "FemaleDwarf",
+      "gender": "female",
+      "race": "Dwarf"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "name": "switch_one_on_one",
+  "game": "generic",
+  "world": "scenario_switch",
+  "settings": {
+    "player_speaks_first": true,
+    "player_name": "Arin",
+    "switch_debounce_s": 1.0,
+    "active_actions": "none"
+  },
+  "characters": [
+    {
+      "name": "Arin",
+      "is_player": true,
+      "race": "human",
+      "gender": "male"
+    },
+    {
+      "name": "Mara",
+      "race": "elf",
+      "gender": "female"
+    }
+  ],
+  "steps": [
+    {
+      "start": [
+        "Mara"
+      ]
+    },
+    {
+      "say": "Mara, tell me about the old mill by the river."
+    },
+    {
+      "wait": "player_turn"
+    },
+    {
+      "switch": {
+        "to": "Mara"
+      }
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "wait": "player_turn"
+    },
+    {
+      "say": "What is your name?"
+    },
+    {
+      "wait": "player_turn"
+    },
+    {
+      "say": "And who were you talking to before?"
+    },
+    {
+      "wait": "player_turn"
+    }
+  ],
+  "checks": [
+    {
+      "never_spoken_by": "current_player"
+    },
+    {
+      "after_step": 5,
+      "spoken_max": 0
+    },
+    {
+      "after_step": 7,
+      "prompt_has": [
+        "Mara is now the one talking to you."
+      ]
+    },
+    {
+      "after_step": 7,
+      "prompt_has_no": [
+        "you are Mara, and only Mara",
+        "Arin is someone else",
+        "steps back"
+      ]
+    },
+    {
+      "after_step": 9,
+      "prompt_has_no": [
+        "Mara is now the one talking to you."
+      ]
+    },
+    {
+      "after_step": 7,
+      "speakers_only": [
+        "Arin"
+      ]
+    },
+    {
+      "after_step": 7,
+      "reply_mentions": [
+        "Arin"
+      ],
+      "llm": true
+    },
+    {
+      "after_step": 9,
+      "speakers_only": [
+        "Arin"
+      ]
+    }
+  ]
+}

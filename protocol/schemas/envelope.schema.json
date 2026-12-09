@@ -1,0 +1,38 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://ulana.invalid/protocol/v1/envelope.schema.json",
+  "title": "ULANA protocol envelope",
+  "type": "object",
+  "required": [
+    "type",
+    "id",
+    "session",
+    "time",
+    "data"
+  ],
+  "properties": {
+    "type": {
+      "type": "string",
+      "pattern": "^[A-Za-z_]+$"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reply_to": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "session": {
+      "type": "string"
+    },
+    "time": {
+      "type": "integer"
+    },
+    "data": {
+      "type": "object"
+    }
+  }
+}

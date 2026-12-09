@@ -1,0 +1,179 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://ulana.invalid/protocol/v1/settings_changed.schema.json",
+  "title": "settings_changed (data)",
+  "type": "object",
+  "required": [],
+  "properties": {
+    "tracked_events": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "boolean"
+      }
+    },
+    "mod_settings": {
+      "type": "object"
+    },
+    "pause_policy": {
+      "type": "string",
+      "enum": [
+        "never",
+        "while_typing",
+        "while_talking",
+        "whole_turn"
+      ]
+    },
+    "enabled_actions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "game_subtitles": {
+      "type": "string",
+      "enum": [
+        "game_only",
+        "overlay_only",
+        "both"
+      ]
+    },
+    "block_keys": {
+      "type": "boolean"
+    },
+    "nearby_npcs": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "required": [],
+      "properties": {
+        "npcs": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 50
+        },
+        "interval_s": {
+          "type": "number",
+          "minimum": 1
+        },
+        "radius_m": {
+          "type": "number",
+          "minimum": 1
+        }
+      }
+    },
+    "external_events": {
+      "type": "boolean"
+    },
+    "character_context": {
+      "type": "object",
+      "required": [],
+      "properties": {
+        "player": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "boolean"
+          }
+        },
+        "npcs": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "world_context": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "boolean"
+      }
+    },
+    "switch_debounce_s": {
+      "type": "number",
+      "minimum": 0
+    }
+  },
+  "definitions": {
+    "character": {
+      "type": "object",
+      "required": [
+        "name",
+        "gender"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100,
+          "pattern": "^[^\\\\/:*?\"<>|\\u0000-\\u001f]+$"
+        },
+        "gender": {
+          "type": "string",
+          "enum": [
+            "male",
+            "female",
+            "other"
+          ]
+        },
+        "unique_id": {
+          "type": "string"
+        },
+        "template_id": {
+          "type": "string"
+        },
+        "race": {
+          "type": "string"
+        },
+        "voice_hint": {
+          "type": "string"
+        },
+        "is_player": {
+          "type": "boolean"
+        },
+        "distance_m": {
+          "type": "number"
+        },
+        "context": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "key"
+            ],
+            "properties": {
+              "key": {
+                "type": "string",
+                "minLength": 1
+              },
+              "text": {
+                "type": "string"
+              },
+              "priority": {
+                "type": "integer"
+              },
+              "ttl": {
+                "type": "string",
+                "enum": [
+                  "line",
+                  "conversation"
+                ]
+              }
+            }
+          }
+        },
+        "trust": {
+          "type": "string",
+          "enum": [
+            "stranger",
+            "acquaintance",
+            "friend",
+            "close_friend",
+            "lover",
+            "enemy"
+          ]
+        }
+      }
+    }
+  }
+}

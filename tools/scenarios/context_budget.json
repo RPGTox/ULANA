@@ -1,0 +1,122 @@
+{
+  "name": "context_budget",
+  "game": "generic",
+  "world": "scenario_context",
+  "settings": {
+    "player_speaks_first": true,
+    "player_name": "Arin",
+    "context_size": 2048
+  },
+  "characters": [
+    {
+      "name": "Arin",
+      "is_player": true,
+      "race": "human",
+      "gender": "male"
+    },
+    {
+      "name": "Mara",
+      "race": "elf",
+      "gender": "female"
+    },
+    {
+      "name": "Doran",
+      "race": "dwarf",
+      "gender": "male"
+    }
+  ],
+  "steps": [
+    {
+      "start": [
+        "Mara",
+        "Doran"
+      ]
+    },
+    {
+      "context": {
+        "character": "Mara",
+        "blocks": [
+          {
+            "key": "health",
+            "text": "Mara is badly wounded in her left arm.",
+            "priority": 80
+          },
+          {
+            "key": "notes",
+            "text": "Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs. Mara's old notes about herbs.",
+            "priority": 5
+          }
+        ]
+      }
+    },
+    {
+      "context": {
+        "character": "Doran",
+        "blocks": [
+          {
+            "key": "activity",
+            "text": "Doran is sharpening his axe.",
+            "priority": 60
+          }
+        ]
+      }
+    },
+    {
+      "context": {
+        "character": "",
+        "blocks": [
+          {
+            "key": "weather",
+            "text": "A storm is coming over the mountains.",
+            "priority": 70
+          }
+        ]
+      }
+    },
+    {
+      "say": "Mara, which of your arms is hurt? And Doran, what are you busy with?"
+    },
+    {
+      "wait": "player_turn"
+    }
+  ],
+  "checks": [
+    {
+      "never_spoken_by": "current_player"
+    },
+    {
+      "after_step": 5,
+      "prompt_has": [
+        "Mara:\n- Mara is badly wounded in her left arm.",
+        "Doran:\n- Doran is sharpening his axe.",
+        "- A storm is coming over the mountains.",
+        "Mara is a female elf."
+      ]
+    },
+    {
+      "after_step": 5,
+      "prompt_has_no": [
+        "Mara's old notes about herbs",
+        "private",
+        "public",
+        "only Mara knows"
+      ]
+    },
+    {
+      "after_step": 5,
+      "reply_mentions": [
+        "left"
+      ],
+      "llm": true
+    },
+    {
+      "after_step": 5,
+      "reply_mentions": [
+        "axe",
+        "sharpen",
+        "blade"
+      ],
+      "llm": true
+    }
+  ]
+}

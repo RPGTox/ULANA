@@ -1,0 +1,54 @@
+{
+  "name": "actions_follow",
+  "game": "bg3",
+  "world": "scenario_actions",
+  "settings": {
+    "player_speaks_first": true,
+    "player_name": "Tav"
+  },
+  "characters": [
+    {
+      "name": "Tav",
+      "is_player": true,
+      "race": "Half-Elf",
+      "gender": "female"
+    },
+    {
+      "name": "Karlach"
+    }
+  ],
+  "steps": [
+    {
+      "start": [
+        "Karlach"
+      ]
+    },
+    {
+      "say": "Karlach, the goblins are coming and I need your axe. Come with me: follow me now!"
+    },
+    {
+      "wait": "player_turn"
+    },
+    {
+      "say": "Goodbye."
+    },
+    {
+      "wait": "idle",
+      "timeout_s": 180
+    }
+  ],
+  "checks": [
+    {
+      "never_spoken_by": "current_player"
+    },
+    {
+      "after_step": 2,
+      "action_sent": "follow",
+      "by": "Karlach",
+      "llm": true
+    },
+    {
+      "conversation_ended": true
+    }
+  ]
+}

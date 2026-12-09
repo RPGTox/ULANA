@@ -1,0 +1,28 @@
+[
+  {
+    "identifier": "end_conversation",
+    "name": "End the conversation",
+    "key": "End",
+    "description": "The character ends the conversation.",
+    "prompt": "- {key}: {name} ends the conversation. Example: '{key}: We are done here.'",
+    "is_interrupting": false,
+    "one_on_one": true,
+    "multi_npc": false,
+    "radiant": false,
+    "info_text": "{name} ended the conversation.",
+    "builtin": true
+  },
+  {
+    "identifier": "leave",
+    "name": "Leave the conversation",
+    "key": "Leave",
+    "description": "One character leaves a group conversation; the others go on.",
+    "prompt": "- {key}: a character leaves the conversation. Example: '{key}: I have other matters to attend to.'",
+    "is_interrupting": false,
+    "one_on_one": false,
+    "multi_npc": true,
+    "radiant": false,
+    "info_text": "{name} left the conversation.",
+    "builtin": true
+  }
+]

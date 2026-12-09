@@ -1,0 +1,3035 @@
+{
+ "format": 1,
+ "graph": "flow_lm_main_int8",
+ "output_bytes": 75866002,
+ "kept_initializers": [
+  {
+   "name": "constant_1",
+   "bytes": 8
+  },
+  {
+   "name": "constant_2",
+   "bytes": 8
+  },
+  {
+   "name": "constant_3",
+   "bytes": 8
+  },
+  {
+   "name": "constant_4",
+   "bytes": 8
+  },
+  {
+   "name": "constant_5",
+   "bytes": 8
+  },
+  {
+   "name": "constant_6",
+   "bytes": 8
+  },
+  {
+   "name": "constant_7",
+   "bytes": 8
+  },
+  {
+   "name": "constant_8",
+   "bytes": 8
+  },
+  {
+   "name": "constant_9",
+   "bytes": 8
+  },
+  {
+   "name": "constant_10",
+   "bytes": 24
+  },
+  {
+   "name": "constant_11",
+   "bytes": 8
+  },
+  {
+   "name": "constant_12",
+   "bytes": 8
+  },
+  {
+   "name": "constant_13",
+   "bytes": 8
+  },
+  {
+   "name": "constant_14",
+   "bytes": 8
+  },
+  {
+   "name": "constant_15",
+   "bytes": 8
+  },
+  {
+   "name": "constant_16",
+   "bytes": 8
+  },
+  {
+   "name": "constant_17",
+   "bytes": 8
+  },
+  {
+   "name": "constant_18",
+   "bytes": 8
+  },
+  {
+   "name": "constant_19",
+   "bytes": 8
+  },
+  {
+   "name": "constant_20",
+   "bytes": 4
+  },
+  {
+   "name": "constant_21",
+   "bytes": 4
+  },
+  {
+   "name": "constant_22",
+   "bytes": 4
+  },
+  {
+   "name": "constant_23",
+   "bytes": 4
+  },
+  {
+   "name": "constant_24",
+   "bytes": 4
+  },
+  {
+   "name": "constant_25",
+   "bytes": 24
+  },
+  {
+   "name": "constant_26",
+   "bytes": 8
+  },
+  {
+   "name": "constant_27",
+   "bytes": 8
+  },
+  {
+   "name": "constant_28",
+   "bytes": 8
+  },
+  {
+   "name": "constant_29",
+   "bytes": 8
+  },
+  {
+   "name": "constant_30",
+   "bytes": 8
+  },
+  {
+   "name": "constant_31",
+   "bytes": 8
+  },
+  {
+   "name": "constant_32",
+   "bytes": 8
+  },
+  {
+   "name": "constant_33",
+   "bytes": 8
+  },
+  {
+   "name": "constant_34",
+   "bytes": 8
+  },
+  {
+   "name": "constant_35",
+   "bytes": 8
+  },
+  {
+   "name": "constant_36",
+   "bytes": 8
+  },
+  {
+   "name": "constant_37",
+   "bytes": 8
+  },
+  {
+   "name": "constant_38",
+   "bytes": 8
+  },
+  {
+   "name": "constant_39",
+   "bytes": 8
+  },
+  {
+   "name": "constant_40",
+   "bytes": 8
+  },
+  {
+   "name": "constant_41",
+   "bytes": 8
+  },
+  {
+   "name": "constant_42",
+   "bytes": 8
+  },
+  {
+   "name": "constant_43",
+   "bytes": 8
+  },
+  {
+   "name": "constant_44",
+   "bytes": 8
+  },
+  {
+   "name": "constant_45",
+   "bytes": 8
+  },
+  {
+   "name": "constant_46",
+   "bytes": 8
+  },
+  {
+   "name": "constant_47",
+   "bytes": 8
+  },
+  {
+   "name": "constant_48",
+   "bytes": 8
+  },
+  {
+   "name": "constant_49",
+   "bytes": 8
+  },
+  {
+   "name": "constant_50",
+   "bytes": 8
+  },
+  {
+   "name": "constant_51",
+   "bytes": 8
+  },
+  {
+   "name": "constant_52",
+   "bytes": 8
+  },
+  {
+   "name": "constant_53",
+   "bytes": 8
+  },
+  {
+   "name": "constant_54",
+   "bytes": 8
+  },
+  {
+   "name": "constant_55",
+   "bytes": 8
+  },
+  {
+   "name": "constant_56",
+   "bytes": 8
+  },
+  {
+   "name": "constant_57",
+   "bytes": 8
+  },
+  {
+   "name": "constant_58",
+   "bytes": 8
+  },
+  {
+   "name": "constant_59",
+   "bytes": 8
+  },
+  {
+   "name": "constant_60",
+   "bytes": 8
+  },
+  {
+   "name": "constant_61",
+   "bytes": 8
+  },
+  {
+   "name": "constant_62",
+   "bytes": 8
+  },
+  {
+   "name": "constant_63",
+   "bytes": 8
+  },
+  {
+   "name": "constant_64",
+   "bytes": 8
+  },
+  {
+   "name": "constant_65",
+   "bytes": 8
+  },
+  {
+   "name": "constant_66",
+   "bytes": 8
+  },
+  {
+   "name": "constant_67",
+   "bytes": 8
+  },
+  {
+   "name": "constant_68",
+   "bytes": 8
+  },
+  {
+   "name": "constant_69",
+   "bytes": 8
+  },
+  {
+   "name": "constant_70",
+   "bytes": 8
+  },
+  {
+   "name": "constant_71",
+   "bytes": 8
+  },
+  {
+   "name": "constant_72",
+   "bytes": 8
+  },
+  {
+   "name": "constant_73",
+   "bytes": 8
+  },
+  {
+   "name": "constant_74",
+   "bytes": 8
+  },
+  {
+   "name": "constant_75",
+   "bytes": 8
+  },
+  {
+   "name": "constant_76",
+   "bytes": 8
+  },
+  {
+   "name": "constant_77",
+   "bytes": 4
+  },
+  {
+   "name": "constant_78",
+   "bytes": 8
+  },
+  {
+   "name": "constant_79",
+   "bytes": 8
+  },
+  {
+   "name": "constant_80",
+   "bytes": 8
+  },
+  {
+   "name": "constant_81",
+   "bytes": 4
+  },
+  {
+   "name": "constant_82",
+   "bytes": 4
+  },
+  {
+   "name": "constant_83",
+   "bytes": 4
+  },
+  {
+   "name": "constant_84",
+   "bytes": 8
+  },
+  {
+   "name": "constant_85",
+   "bytes": 8
+  },
+  {
+   "name": "constant_86",
+   "bytes": 8
+  },
+  {
+   "name": "constant_87",
+   "bytes": 8
+  },
+  {
+   "name": "constant_88",
+   "bytes": 8
+  },
+  {
+   "name": "constant_89",
+   "bytes": 8
+  },
+  {
+   "name": "constant_90",
+   "bytes": 8
+  },
+  {
+   "name": "constant_91",
+   "bytes": 24
+  },
+  {
+   "name": "constant_92",
+   "bytes": 8
+  },
+  {
+   "name": "constant_93",
+   "bytes": 8
+  },
+  {
+   "name": "constant_94",
+   "bytes": 8
+  },
+  {
+   "name": "constant_95",
+   "bytes": 8
+  },
+  {
+   "name": "constant_96",
+   "bytes": 8
+  },
+  {
+   "name": "constant_97",
+   "bytes": 8
+  },
+  {
+   "name": "constant_98",
+   "bytes": 8
+  },
+  {
+   "name": "constant_99",
+   "bytes": 8
+  },
+  {
+   "name": "constant_100",
+   "bytes": 8
+  },
+  {
+   "name": "constant_101",
+   "bytes": 4
+  },
+  {
+   "name": "constant_102",
+   "bytes": 4
+  },
+  {
+   "name": "constant_103",
+   "bytes": 4
+  },
+  {
+   "name": "constant_104",
+   "bytes": 4
+  },
+  {
+   "name": "constant_105",
+   "bytes": 4
+  },
+  {
+   "name": "constant_106",
+   "bytes": 24
+  },
+  {
+   "name": "constant_107",
+   "bytes": 8
+  },
+  {
+   "name": "constant_108",
+   "bytes": 8
+  },
+  {
+   "name": "constant_109",
+   "bytes": 8
+  },
+  {
+   "name": "constant_110",
+   "bytes": 8
+  },
+  {
+   "name": "constant_111",
+   "bytes": 8
+  },
+  {
+   "name": "constant_112",
+   "bytes": 8
+  },
+  {
+   "name": "constant_113",
+   "bytes": 8
+  },
+  {
+   "name": "constant_114",
+   "bytes": 8
+  },
+  {
+   "name": "constant_115",
+   "bytes": 8
+  },
+  {
+   "name": "constant_116",
+   "bytes": 8
+  },
+  {
+   "name": "constant_117",
+   "bytes": 8
+  },
+  {
+   "name": "constant_118",
+   "bytes": 8
+  },
+  {
+   "name": "constant_119",
+   "bytes": 8
+  },
+  {
+   "name": "constant_120",
+   "bytes": 8
+  },
+  {
+   "name": "constant_121",
+   "bytes": 8
+  },
+  {
+   "name": "constant_122",
+   "bytes": 8
+  },
+  {
+   "name": "constant_123",
+   "bytes": 8
+  },
+  {
+   "name": "constant_124",
+   "bytes": 8
+  },
+  {
+   "name": "constant_125",
+   "bytes": 8
+  },
+  {
+   "name": "constant_126",
+   "bytes": 8
+  },
+  {
+   "name": "constant_127",
+   "bytes": 8
+  },
+  {
+   "name": "constant_128",
+   "bytes": 8
+  },
+  {
+   "name": "constant_129",
+   "bytes": 8
+  },
+  {
+   "name": "constant_130",
+   "bytes": 8
+  },
+  {
+   "name": "constant_131",
+   "bytes": 8
+  },
+  {
+   "name": "constant_132",
+   "bytes": 8
+  },
+  {
+   "name": "constant_133",
+   "bytes": 8
+  },
+  {
+   "name": "constant_134",
+   "bytes": 8
+  },
+  {
+   "name": "constant_135",
+   "bytes": 8
+  },
+  {
+   "name": "constant_136",
+   "bytes": 8
+  },
+  {
+   "name": "constant_137",
+   "bytes": 8
+  },
+  {
+   "name": "constant_138",
+   "bytes": 8
+  },
+  {
+   "name": "constant_139",
+   "bytes": 8
+  },
+  {
+   "name": "constant_140",
+   "bytes": 8
+  },
+  {
+   "name": "constant_141",
+   "bytes": 8
+  },
+  {
+   "name": "constant_142",
+   "bytes": 8
+  },
+  {
+   "name": "constant_143",
+   "bytes": 8
+  },
+  {
+   "name": "constant_144",
+   "bytes": 8
+  },
+  {
+   "name": "constant_145",
+   "bytes": 8
+  },
+  {
+   "name": "constant_146",
+   "bytes": 8
+  },
+  {
+   "name": "constant_147",
+   "bytes": 8
+  },
+  {
+   "name": "constant_148",
+   "bytes": 8
+  },
+  {
+   "name": "constant_149",
+   "bytes": 8
+  },
+  {
+   "name": "constant_150",
+   "bytes": 8
+  },
+  {
+   "name": "constant_151",
+   "bytes": 8
+  },
+  {
+   "name": "constant_152",
+   "bytes": 8
+  },
+  {
+   "name": "constant_153",
+   "bytes": 8
+  },
+  {
+   "name": "constant_154",
+   "bytes": 8
+  },
+  {
+   "name": "constant_155",
+   "bytes": 8
+  },
+  {
+   "name": "constant_156",
+   "bytes": 8
+  },
+  {
+   "name": "constant_157",
+   "bytes": 4
+  },
+  {
+   "name": "constant_158",
+   "bytes": 8
+  },
+  {
+   "name": "constant_159",
+   "bytes": 8
+  },
+  {
+   "name": "constant_160",
+   "bytes": 8
+  },
+  {
+   "name": "constant_161",
+   "bytes": 4
+  },
+  {
+   "name": "constant_162",
+   "bytes": 4
+  },
+  {
+   "name": "constant_163",
+   "bytes": 4
+  },
+  {
+   "name": "constant_164",
+   "bytes": 8
+  },
+  {
+   "name": "constant_165",
+   "bytes": 8
+  },
+  {
+   "name": "constant_166",
+   "bytes": 8
+  },
+  {
+   "name": "constant_167",
+   "bytes": 8
+  },
+  {
+   "name": "constant_168",
+   "bytes": 8
+  },
+  {
+   "name": "constant_169",
+   "bytes": 8
+  },
+  {
+   "name": "constant_170",
+   "bytes": 8
+  },
+  {
+   "name": "constant_171",
+   "bytes": 24
+  },
+  {
+   "name": "constant_172",
+   "bytes": 8
+  },
+  {
+   "name": "constant_173",
+   "bytes": 8
+  },
+  {
+   "name": "constant_174",
+   "bytes": 8
+  },
+  {
+   "name": "constant_175",
+   "bytes": 8
+  },
+  {
+   "name": "constant_176",
+   "bytes": 8
+  },
+  {
+   "name": "constant_177",
+   "bytes": 8
+  },
+  {
+   "name": "constant_178",
+   "bytes": 8
+  },
+  {
+   "name": "constant_179",
+   "bytes": 8
+  },
+  {
+   "name": "constant_180",
+   "bytes": 8
+  },
+  {
+   "name": "constant_181",
+   "bytes": 4
+  },
+  {
+   "name": "constant_182",
+   "bytes": 4
+  },
+  {
+   "name": "constant_183",
+   "bytes": 4
+  },
+  {
+   "name": "constant_184",
+   "bytes": 4
+  },
+  {
+   "name": "constant_185",
+   "bytes": 4
+  },
+  {
+   "name": "constant_186",
+   "bytes": 24
+  },
+  {
+   "name": "constant_187",
+   "bytes": 8
+  },
+  {
+   "name": "constant_188",
+   "bytes": 8
+  },
+  {
+   "name": "constant_189",
+   "bytes": 8
+  },
+  {
+   "name": "constant_190",
+   "bytes": 8
+  },
+  {
+   "name": "constant_191",
+   "bytes": 8
+  },
+  {
+   "name": "constant_192",
+   "bytes": 8
+  },
+  {
+   "name": "constant_193",
+   "bytes": 8
+  },
+  {
+   "name": "constant_194",
+   "bytes": 8
+  },
+  {
+   "name": "constant_195",
+   "bytes": 8
+  },
+  {
+   "name": "constant_196",
+   "bytes": 8
+  },
+  {
+   "name": "constant_197",
+   "bytes": 8
+  },
+  {
+   "name": "constant_198",
+   "bytes": 8
+  },
+  {
+   "name": "constant_199",
+   "bytes": 8
+  },
+  {
+   "name": "constant_200",
+   "bytes": 8
+  },
+  {
+   "name": "constant_201",
+   "bytes": 8
+  },
+  {
+   "name": "constant_202",
+   "bytes": 8
+  },
+  {
+   "name": "constant_203",
+   "bytes": 8
+  },
+  {
+   "name": "constant_204",
+   "bytes": 8
+  },
+  {
+   "name": "constant_205",
+   "bytes": 8
+  },
+  {
+   "name": "constant_206",
+   "bytes": 8
+  },
+  {
+   "name": "constant_207",
+   "bytes": 8
+  },
+  {
+   "name": "constant_208",
+   "bytes": 8
+  },
+  {
+   "name": "constant_209",
+   "bytes": 8
+  },
+  {
+   "name": "constant_210",
+   "bytes": 8
+  },
+  {
+   "name": "constant_211",
+   "bytes": 8
+  },
+  {
+   "name": "constant_212",
+   "bytes": 8
+  },
+  {
+   "name": "constant_213",
+   "bytes": 8
+  },
+  {
+   "name": "constant_214",
+   "bytes": 8
+  },
+  {
+   "name": "constant_215",
+   "bytes": 8
+  },
+  {
+   "name": "constant_216",
+   "bytes": 8
+  },
+  {
+   "name": "constant_217",
+   "bytes": 8
+  },
+  {
+   "name": "constant_218",
+   "bytes": 8
+  },
+  {
+   "name": "constant_219",
+   "bytes": 8
+  },
+  {
+   "name": "constant_220",
+   "bytes": 8
+  },
+  {
+   "name": "constant_221",
+   "bytes": 8
+  },
+  {
+   "name": "constant_222",
+   "bytes": 8
+  },
+  {
+   "name": "constant_223",
+   "bytes": 8
+  },
+  {
+   "name": "constant_224",
+   "bytes": 8
+  },
+  {
+   "name": "constant_225",
+   "bytes": 8
+  },
+  {
+   "name": "constant_226",
+   "bytes": 8
+  },
+  {
+   "name": "constant_227",
+   "bytes": 8
+  },
+  {
+   "name": "constant_228",
+   "bytes": 8
+  },
+  {
+   "name": "constant_229",
+   "bytes": 8
+  },
+  {
+   "name": "constant_230",
+   "bytes": 8
+  },
+  {
+   "name": "constant_231",
+   "bytes": 8
+  },
+  {
+   "name": "constant_232",
+   "bytes": 8
+  },
+  {
+   "name": "constant_233",
+   "bytes": 8
+  },
+  {
+   "name": "constant_234",
+   "bytes": 8
+  },
+  {
+   "name": "constant_235",
+   "bytes": 8
+  },
+  {
+   "name": "constant_236",
+   "bytes": 8
+  },
+  {
+   "name": "constant_237",
+   "bytes": 4
+  },
+  {
+   "name": "constant_238",
+   "bytes": 8
+  },
+  {
+   "name": "constant_239",
+   "bytes": 8
+  },
+  {
+   "name": "constant_240",
+   "bytes": 8
+  },
+  {
+   "name": "constant_241",
+   "bytes": 4
+  },
+  {
+   "name": "constant_242",
+   "bytes": 4
+  },
+  {
+   "name": "constant_243",
+   "bytes": 4
+  },
+  {
+   "name": "constant_244",
+   "bytes": 8
+  },
+  {
+   "name": "constant_245",
+   "bytes": 8
+  },
+  {
+   "name": "constant_246",
+   "bytes": 8
+  },
+  {
+   "name": "constant_247",
+   "bytes": 8
+  },
+  {
+   "name": "constant_248",
+   "bytes": 8
+  },
+  {
+   "name": "constant_249",
+   "bytes": 8
+  },
+  {
+   "name": "constant_250",
+   "bytes": 8
+  },
+  {
+   "name": "constant_251",
+   "bytes": 24
+  },
+  {
+   "name": "constant_252",
+   "bytes": 8
+  },
+  {
+   "name": "constant_253",
+   "bytes": 8
+  },
+  {
+   "name": "constant_254",
+   "bytes": 8
+  },
+  {
+   "name": "constant_255",
+   "bytes": 8
+  },
+  {
+   "name": "constant_256",
+   "bytes": 8
+  },
+  {
+   "name": "constant_257",
+   "bytes": 8
+  },
+  {
+   "name": "constant_258",
+   "bytes": 8
+  },
+  {
+   "name": "constant_259",
+   "bytes": 8
+  },
+  {
+   "name": "constant_260",
+   "bytes": 8
+  },
+  {
+   "name": "constant_261",
+   "bytes": 4
+  },
+  {
+   "name": "constant_262",
+   "bytes": 4
+  },
+  {
+   "name": "constant_263",
+   "bytes": 4
+  },
+  {
+   "name": "constant_264",
+   "bytes": 4
+  },
+  {
+   "name": "constant_265",
+   "bytes": 4
+  },
+  {
+   "name": "constant_266",
+   "bytes": 24
+  },
+  {
+   "name": "constant_267",
+   "bytes": 8
+  },
+  {
+   "name": "constant_268",
+   "bytes": 8
+  },
+  {
+   "name": "constant_269",
+   "bytes": 8
+  },
+  {
+   "name": "constant_270",
+   "bytes": 8
+  },
+  {
+   "name": "constant_271",
+   "bytes": 8
+  },
+  {
+   "name": "constant_272",
+   "bytes": 8
+  },
+  {
+   "name": "constant_273",
+   "bytes": 8
+  },
+  {
+   "name": "constant_274",
+   "bytes": 8
+  },
+  {
+   "name": "constant_275",
+   "bytes": 8
+  },
+  {
+   "name": "constant_276",
+   "bytes": 8
+  },
+  {
+   "name": "constant_277",
+   "bytes": 8
+  },
+  {
+   "name": "constant_278",
+   "bytes": 8
+  },
+  {
+   "name": "constant_279",
+   "bytes": 8
+  },
+  {
+   "name": "constant_280",
+   "bytes": 8
+  },
+  {
+   "name": "constant_281",
+   "bytes": 8
+  },
+  {
+   "name": "constant_282",
+   "bytes": 8
+  },
+  {
+   "name": "constant_283",
+   "bytes": 8
+  },
+  {
+   "name": "constant_284",
+   "bytes": 8
+  },
+  {
+   "name": "constant_285",
+   "bytes": 8
+  },
+  {
+   "name": "constant_286",
+   "bytes": 8
+  },
+  {
+   "name": "constant_287",
+   "bytes": 8
+  },
+  {
+   "name": "constant_288",
+   "bytes": 8
+  },
+  {
+   "name": "constant_289",
+   "bytes": 8
+  },
+  {
+   "name": "constant_290",
+   "bytes": 8
+  },
+  {
+   "name": "constant_291",
+   "bytes": 8
+  },
+  {
+   "name": "constant_292",
+   "bytes": 8
+  },
+  {
+   "name": "constant_293",
+   "bytes": 8
+  },
+  {
+   "name": "constant_294",
+   "bytes": 8
+  },
+  {
+   "name": "constant_295",
+   "bytes": 8
+  },
+  {
+   "name": "constant_296",
+   "bytes": 8
+  },
+  {
+   "name": "constant_297",
+   "bytes": 8
+  },
+  {
+   "name": "constant_298",
+   "bytes": 8
+  },
+  {
+   "name": "constant_299",
+   "bytes": 8
+  },
+  {
+   "name": "constant_300",
+   "bytes": 8
+  },
+  {
+   "name": "constant_301",
+   "bytes": 8
+  },
+  {
+   "name": "constant_302",
+   "bytes": 8
+  },
+  {
+   "name": "constant_303",
+   "bytes": 8
+  },
+  {
+   "name": "constant_304",
+   "bytes": 8
+  },
+  {
+   "name": "constant_305",
+   "bytes": 8
+  },
+  {
+   "name": "constant_306",
+   "bytes": 8
+  },
+  {
+   "name": "constant_307",
+   "bytes": 8
+  },
+  {
+   "name": "constant_308",
+   "bytes": 8
+  },
+  {
+   "name": "constant_309",
+   "bytes": 8
+  },
+  {
+   "name": "constant_310",
+   "bytes": 8
+  },
+  {
+   "name": "constant_311",
+   "bytes": 8
+  },
+  {
+   "name": "constant_312",
+   "bytes": 8
+  },
+  {
+   "name": "constant_313",
+   "bytes": 8
+  },
+  {
+   "name": "constant_314",
+   "bytes": 8
+  },
+  {
+   "name": "constant_315",
+   "bytes": 8
+  },
+  {
+   "name": "constant_316",
+   "bytes": 8
+  },
+  {
+   "name": "constant_317",
+   "bytes": 4
+  },
+  {
+   "name": "constant_318",
+   "bytes": 8
+  },
+  {
+   "name": "constant_319",
+   "bytes": 8
+  },
+  {
+   "name": "constant_320",
+   "bytes": 8
+  },
+  {
+   "name": "constant_321",
+   "bytes": 4
+  },
+  {
+   "name": "constant_322",
+   "bytes": 4
+  },
+  {
+   "name": "constant_323",
+   "bytes": 4
+  },
+  {
+   "name": "constant_324",
+   "bytes": 8
+  },
+  {
+   "name": "constant_325",
+   "bytes": 8
+  },
+  {
+   "name": "constant_326",
+   "bytes": 8
+  },
+  {
+   "name": "constant_327",
+   "bytes": 8
+  },
+  {
+   "name": "constant_328",
+   "bytes": 8
+  },
+  {
+   "name": "constant_329",
+   "bytes": 8
+  },
+  {
+   "name": "constant_330",
+   "bytes": 8
+  },
+  {
+   "name": "constant_331",
+   "bytes": 24
+  },
+  {
+   "name": "constant_332",
+   "bytes": 8
+  },
+  {
+   "name": "constant_333",
+   "bytes": 8
+  },
+  {
+   "name": "constant_334",
+   "bytes": 8
+  },
+  {
+   "name": "constant_335",
+   "bytes": 8
+  },
+  {
+   "name": "constant_336",
+   "bytes": 8
+  },
+  {
+   "name": "constant_337",
+   "bytes": 8
+  },
+  {
+   "name": "constant_338",
+   "bytes": 8
+  },
+  {
+   "name": "constant_339",
+   "bytes": 8
+  },
+  {
+   "name": "constant_340",
+   "bytes": 8
+  },
+  {
+   "name": "constant_341",
+   "bytes": 4
+  },
+  {
+   "name": "constant_342",
+   "bytes": 4
+  },
+  {
+   "name": "constant_343",
+   "bytes": 4
+  },
+  {
+   "name": "constant_344",
+   "bytes": 4
+  },
+  {
+   "name": "constant_345",
+   "bytes": 4
+  },
+  {
+   "name": "constant_346",
+   "bytes": 24
+  },
+  {
+   "name": "constant_347",
+   "bytes": 8
+  },
+  {
+   "name": "constant_348",
+   "bytes": 8
+  },
+  {
+   "name": "constant_349",
+   "bytes": 8
+  },
+  {
+   "name": "constant_350",
+   "bytes": 8
+  },
+  {
+   "name": "constant_351",
+   "bytes": 8
+  },
+  {
+   "name": "constant_352",
+   "bytes": 8
+  },
+  {
+   "name": "constant_353",
+   "bytes": 8
+  },
+  {
+   "name": "constant_354",
+   "bytes": 8
+  },
+  {
+   "name": "constant_355",
+   "bytes": 8
+  },
+  {
+   "name": "constant_356",
+   "bytes": 8
+  },
+  {
+   "name": "constant_357",
+   "bytes": 8
+  },
+  {
+   "name": "constant_358",
+   "bytes": 8
+  },
+  {
+   "name": "constant_359",
+   "bytes": 8
+  },
+  {
+   "name": "constant_360",
+   "bytes": 8
+  },
+  {
+   "name": "constant_361",
+   "bytes": 8
+  },
+  {
+   "name": "constant_362",
+   "bytes": 8
+  },
+  {
+   "name": "constant_363",
+   "bytes": 8
+  },
+  {
+   "name": "constant_364",
+   "bytes": 8
+  },
+  {
+   "name": "constant_365",
+   "bytes": 8
+  },
+  {
+   "name": "constant_366",
+   "bytes": 8
+  },
+  {
+   "name": "constant_367",
+   "bytes": 8
+  },
+  {
+   "name": "constant_368",
+   "bytes": 8
+  },
+  {
+   "name": "constant_369",
+   "bytes": 8
+  },
+  {
+   "name": "constant_370",
+   "bytes": 8
+  },
+  {
+   "name": "constant_371",
+   "bytes": 8
+  },
+  {
+   "name": "constant_372",
+   "bytes": 8
+  },
+  {
+   "name": "constant_373",
+   "bytes": 8
+  },
+  {
+   "name": "constant_374",
+   "bytes": 8
+  },
+  {
+   "name": "constant_375",
+   "bytes": 8
+  },
+  {
+   "name": "constant_376",
+   "bytes": 8
+  },
+  {
+   "name": "constant_377",
+   "bytes": 8
+  },
+  {
+   "name": "constant_378",
+   "bytes": 8
+  },
+  {
+   "name": "constant_379",
+   "bytes": 8
+  },
+  {
+   "name": "constant_380",
+   "bytes": 8
+  },
+  {
+   "name": "constant_381",
+   "bytes": 8
+  },
+  {
+   "name": "constant_382",
+   "bytes": 8
+  },
+  {
+   "name": "constant_383",
+   "bytes": 8
+  },
+  {
+   "name": "constant_384",
+   "bytes": 8
+  },
+  {
+   "name": "constant_385",
+   "bytes": 8
+  },
+  {
+   "name": "constant_386",
+   "bytes": 8
+  },
+  {
+   "name": "constant_387",
+   "bytes": 8
+  },
+  {
+   "name": "constant_388",
+   "bytes": 8
+  },
+  {
+   "name": "constant_389",
+   "bytes": 8
+  },
+  {
+   "name": "constant_390",
+   "bytes": 8
+  },
+  {
+   "name": "constant_391",
+   "bytes": 8
+  },
+  {
+   "name": "constant_392",
+   "bytes": 8
+  },
+  {
+   "name": "constant_393",
+   "bytes": 8
+  },
+  {
+   "name": "constant_394",
+   "bytes": 8
+  },
+  {
+   "name": "constant_395",
+   "bytes": 8
+  },
+  {
+   "name": "constant_396",
+   "bytes": 8
+  },
+  {
+   "name": "constant_397",
+   "bytes": 4
+  },
+  {
+   "name": "constant_398",
+   "bytes": 8
+  },
+  {
+   "name": "constant_399",
+   "bytes": 8
+  },
+  {
+   "name": "constant_400",
+   "bytes": 8
+  },
+  {
+   "name": "constant_401",
+   "bytes": 4
+  },
+  {
+   "name": "constant_402",
+   "bytes": 4
+  },
+  {
+   "name": "constant_403",
+   "bytes": 4
+  },
+  {
+   "name": "constant_404",
+   "bytes": 8
+  },
+  {
+   "name": "constant_405",
+   "bytes": 8
+  },
+  {
+   "name": "constant_406",
+   "bytes": 8
+  },
+  {
+   "name": "constant_407",
+   "bytes": 8
+  },
+  {
+   "name": "constant_408",
+   "bytes": 8
+  },
+  {
+   "name": "constant_409",
+   "bytes": 8
+  },
+  {
+   "name": "constant_410",
+   "bytes": 8
+  },
+  {
+   "name": "constant_411",
+   "bytes": 24
+  },
+  {
+   "name": "constant_412",
+   "bytes": 8
+  },
+  {
+   "name": "constant_413",
+   "bytes": 8
+  },
+  {
+   "name": "constant_414",
+   "bytes": 8
+  },
+  {
+   "name": "constant_415",
+   "bytes": 8
+  },
+  {
+   "name": "constant_416",
+   "bytes": 8
+  },
+  {
+   "name": "constant_417",
+   "bytes": 8
+  },
+  {
+   "name": "constant_418",
+   "bytes": 8
+  },
+  {
+   "name": "constant_419",
+   "bytes": 8
+  },
+  {
+   "name": "constant_420",
+   "bytes": 8
+  },
+  {
+   "name": "constant_421",
+   "bytes": 4
+  },
+  {
+   "name": "constant_422",
+   "bytes": 4
+  },
+  {
+   "name": "constant_423",
+   "bytes": 4
+  },
+  {
+   "name": "constant_424",
+   "bytes": 4
+  },
+  {
+   "name": "constant_425",
+   "bytes": 4
+  },
+  {
+   "name": "constant_426",
+   "bytes": 24
+  },
+  {
+   "name": "constant_427",
+   "bytes": 8
+  },
+  {
+   "name": "constant_428",
+   "bytes": 8
+  },
+  {
+   "name": "constant_429",
+   "bytes": 8
+  },
+  {
+   "name": "constant_430",
+   "bytes": 8
+  },
+  {
+   "name": "constant_431",
+   "bytes": 8
+  },
+  {
+   "name": "constant_432",
+   "bytes": 8
+  },
+  {
+   "name": "constant_433",
+   "bytes": 8
+  },
+  {
+   "name": "constant_434",
+   "bytes": 8
+  },
+  {
+   "name": "constant_435",
+   "bytes": 8
+  },
+  {
+   "name": "constant_436",
+   "bytes": 8
+  },
+  {
+   "name": "constant_437",
+   "bytes": 8
+  },
+  {
+   "name": "constant_438",
+   "bytes": 8
+  },
+  {
+   "name": "constant_439",
+   "bytes": 8
+  },
+  {
+   "name": "constant_440",
+   "bytes": 8
+  },
+  {
+   "name": "constant_441",
+   "bytes": 8
+  },
+  {
+   "name": "constant_442",
+   "bytes": 8
+  },
+  {
+   "name": "constant_443",
+   "bytes": 8
+  },
+  {
+   "name": "constant_444",
+   "bytes": 8
+  },
+  {
+   "name": "constant_445",
+   "bytes": 8
+  },
+  {
+   "name": "constant_446",
+   "bytes": 8
+  },
+  {
+   "name": "constant_447",
+   "bytes": 8
+  },
+  {
+   "name": "constant_448",
+   "bytes": 8
+  },
+  {
+   "name": "constant_449",
+   "bytes": 8
+  },
+  {
+   "name": "constant_450",
+   "bytes": 8
+  },
+  {
+   "name": "constant_451",
+   "bytes": 8
+  },
+  {
+   "name": "constant_452",
+   "bytes": 8
+  },
+  {
+   "name": "constant_453",
+   "bytes": 8
+  },
+  {
+   "name": "constant_454",
+   "bytes": 8
+  },
+  {
+   "name": "constant_455",
+   "bytes": 8
+  },
+  {
+   "name": "constant_456",
+   "bytes": 8
+  },
+  {
+   "name": "constant_457",
+   "bytes": 8
+  },
+  {
+   "name": "constant_458",
+   "bytes": 8
+  },
+  {
+   "name": "constant_459",
+   "bytes": 8
+  },
+  {
+   "name": "constant_460",
+   "bytes": 8
+  },
+  {
+   "name": "constant_461",
+   "bytes": 8
+  },
+  {
+   "name": "constant_462",
+   "bytes": 8
+  },
+  {
+   "name": "constant_463",
+   "bytes": 8
+  },
+  {
+   "name": "constant_464",
+   "bytes": 8
+  },
+  {
+   "name": "constant_465",
+   "bytes": 8
+  },
+  {
+   "name": "constant_466",
+   "bytes": 8
+  },
+  {
+   "name": "constant_467",
+   "bytes": 8
+  },
+  {
+   "name": "constant_468",
+   "bytes": 8
+  },
+  {
+   "name": "constant_469",
+   "bytes": 8
+  },
+  {
+   "name": "constant_470",
+   "bytes": 8
+  },
+  {
+   "name": "constant_471",
+   "bytes": 8
+  },
+  {
+   "name": "constant_472",
+   "bytes": 8
+  },
+  {
+   "name": "constant_473",
+   "bytes": 8
+  },
+  {
+   "name": "constant_474",
+   "bytes": 8
+  },
+  {
+   "name": "constant_475",
+   "bytes": 8
+  },
+  {
+   "name": "constant_476",
+   "bytes": 8
+  },
+  {
+   "name": "constant_477",
+   "bytes": 4
+  },
+  {
+   "name": "constant_478",
+   "bytes": 8
+  },
+  {
+   "name": "constant_479",
+   "bytes": 8
+  },
+  {
+   "name": "constant_480",
+   "bytes": 8
+  },
+  {
+   "name": "constant_481",
+   "bytes": 4
+  },
+  {
+   "name": "constant_482",
+   "bytes": 4
+  },
+  {
+   "name": "constant_483",
+   "bytes": 4
+  },
+  {
+   "name": "constant_484",
+   "bytes": 8
+  },
+  {
+   "name": "constant_485",
+   "bytes": 8
+  },
+  {
+   "name": "constant_546",
+   "bytes": 8
+  },
+  {
+   "name": "constant_729",
+   "bytes": 8
+  },
+  {
+   "name": "constant_912",
+   "bytes": 8
+  },
+  {
+   "name": "constant_1095",
+   "bytes": 8
+  },
+  {
+   "name": "constant_1278",
+   "bytes": 8
+  },
+  {
+   "name": "constant_1461",
+   "bytes": 8
+  },
+  {
+   "name": "onnx::MatMul_1726_zero_point",
+   "bytes": 0
+  },
+  {
+   "name": "onnx::MatMul_1727_zero_point",
+   "bytes": 0
+  },
+  {
+   "name": "onnx::MatMul_1745_zero_point",
+   "bytes": 0
+  },
+  {
+   "name": "onnx::MatMul_1746_zero_point",
+   "bytes": 0
+  },
+  {
+   "name": "onnx::MatMul_1747_zero_point",
+   "bytes": 0
+  },
+  {
+   "name": "onnx::MatMul_1748_zero_point",
+   "bytes": 0
+  },
+  {
+   "name": "onnx::MatMul_1766_zero_point",
+   "bytes": 0
+  },
+  {
+   "name": "onnx::MatMul_1767_zero_point",
+   "bytes": 0
+  },
+  {
+   "name": "onnx::MatMul_1768_zero_point",
+   "bytes": 0
+  },
+  {
+   "name": "onnx::MatMul_1769_zero_point",
+   "bytes": 0
+  },
+  {
+   "name": "onnx::MatMul_1787_zero_point",
+   "bytes": 0
+  },
+  {
+   "name": "onnx::MatMul_1788_zero_point",
+   "bytes": 0
+  },
+  {
+   "name": "onnx::MatMul_1789_zero_point",
+   "bytes": 0
+  },
+  {
+   "name": "onnx::MatMul_1790_zero_point",
+   "bytes": 0
+  },
+  {
+   "name": "onnx::MatMul_1808_zero_point",
+   "bytes": 0
+  },
+  {
+   "name": "onnx::MatMul_1809_zero_point",
+   "bytes": 0
+  },
+  {
+   "name": "onnx::MatMul_1810_zero_point",
+   "bytes": 0
+  },
+  {
+   "name": "onnx::MatMul_1811_zero_point",
+   "bytes": 0
+  },
+  {
+   "name": "onnx::MatMul_1829_zero_point",
+   "bytes": 0
+  },
+  {
+   "name": "onnx::MatMul_1830_zero_point",
+   "bytes": 0
+  },
+  {
+   "name": "onnx::MatMul_1831_zero_point",
+   "bytes": 0
+  },
+  {
+   "name": "onnx::MatMul_1832_zero_point",
+   "bytes": 0
+  },
+  {
+   "name": "onnx::MatMul_1850_zero_point",
+   "bytes": 0
+  },
+  {
+   "name": "onnx::MatMul_1851_zero_point",
+   "bytes": 0
+  },
+  {
+   "name": "onnx::MatMul_1852_zero_point",
+   "bytes": 0
+  },
+  {
+   "name": "out_eos.weight_Transposed_zero_point",
+   "bytes": 0
+  }
+ ],
+ "holes": [
+  {
+   "name": "bos_emb",
+   "out_offset": 150584,
+   "length": 128,
+   "tensor": "flow_lm.bos_emb",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    32
+   ]
+  },
+  {
+   "name": "out_norm.weight",
+   "out_offset": 150740,
+   "length": 4096,
+   "tensor": "flow_lm.out_norm.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1024
+   ]
+  },
+  {
+   "name": "out_norm.bias",
+   "out_offset": 154864,
+   "length": 4096,
+   "tensor": "flow_lm.out_norm.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1024
+   ]
+  },
+  {
+   "name": "out_eos.bias",
+   "out_offset": 158984,
+   "length": 4,
+   "tensor": "flow_lm.out_eos.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "layers.0.norm1.weight",
+   "out_offset": 159022,
+   "length": 4096,
+   "tensor": "flow_lm.transformer.layers.0.norm1.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1024
+   ]
+  },
+  {
+   "name": "layers.0.norm1.bias",
+   "out_offset": 163152,
+   "length": 4096,
+   "tensor": "flow_lm.transformer.layers.0.norm1.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1024
+   ]
+  },
+  {
+   "name": "layers.0.norm2.weight",
+   "out_offset": 167284,
+   "length": 4096,
+   "tensor": "flow_lm.transformer.layers.0.norm2.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1024
+   ]
+  },
+  {
+   "name": "layers.0.norm2.bias",
+   "out_offset": 171414,
+   "length": 4096,
+   "tensor": "flow_lm.transformer.layers.0.norm2.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1024
+   ]
+  },
+  {
+   "name": "layers.1.norm1.weight",
+   "out_offset": 175546,
+   "length": 4096,
+   "tensor": "flow_lm.transformer.layers.1.norm1.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1024
+   ]
+  },
+  {
+   "name": "layers.1.norm1.bias",
+   "out_offset": 179676,
+   "length": 4096,
+   "tensor": "flow_lm.transformer.layers.1.norm1.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1024
+   ]
+  },
+  {
+   "name": "layers.1.norm2.weight",
+   "out_offset": 183808,
+   "length": 4096,
+   "tensor": "flow_lm.transformer.layers.1.norm2.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1024
+   ]
+  },
+  {
+   "name": "layers.1.norm2.bias",
+   "out_offset": 187938,
+   "length": 4096,
+   "tensor": "flow_lm.transformer.layers.1.norm2.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1024
+   ]
+  },
+  {
+   "name": "layers.2.norm1.weight",
+   "out_offset": 192070,
+   "length": 4096,
+   "tensor": "flow_lm.transformer.layers.2.norm1.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1024
+   ]
+  },
+  {
+   "name": "layers.2.norm1.bias",
+   "out_offset": 196200,
+   "length": 4096,
+   "tensor": "flow_lm.transformer.layers.2.norm1.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1024
+   ]
+  },
+  {
+   "name": "layers.2.norm2.weight",
+   "out_offset": 200332,
+   "length": 4096,
+   "tensor": "flow_lm.transformer.layers.2.norm2.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1024
+   ]
+  },
+  {
+   "name": "layers.2.norm2.bias",
+   "out_offset": 204462,
+   "length": 4096,
+   "tensor": "flow_lm.transformer.layers.2.norm2.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1024
+   ]
+  },
+  {
+   "name": "layers.3.norm1.weight",
+   "out_offset": 208594,
+   "length": 4096,
+   "tensor": "flow_lm.transformer.layers.3.norm1.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1024
+   ]
+  },
+  {
+   "name": "layers.3.norm1.bias",
+   "out_offset": 212724,
+   "length": 4096,
+   "tensor": "flow_lm.transformer.layers.3.norm1.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1024
+   ]
+  },
+  {
+   "name": "layers.3.norm2.weight",
+   "out_offset": 216856,
+   "length": 4096,
+   "tensor": "flow_lm.transformer.layers.3.norm2.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1024
+   ]
+  },
+  {
+   "name": "layers.3.norm2.bias",
+   "out_offset": 220986,
+   "length": 4096,
+   "tensor": "flow_lm.transformer.layers.3.norm2.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1024
+   ]
+  },
+  {
+   "name": "layers.4.norm1.weight",
+   "out_offset": 225118,
+   "length": 4096,
+   "tensor": "flow_lm.transformer.layers.4.norm1.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1024
+   ]
+  },
+  {
+   "name": "layers.4.norm1.bias",
+   "out_offset": 229248,
+   "length": 4096,
+   "tensor": "flow_lm.transformer.layers.4.norm1.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1024
+   ]
+  },
+  {
+   "name": "layers.4.norm2.weight",
+   "out_offset": 233380,
+   "length": 4096,
+   "tensor": "flow_lm.transformer.layers.4.norm2.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1024
+   ]
+  },
+  {
+   "name": "layers.4.norm2.bias",
+   "out_offset": 237510,
+   "length": 4096,
+   "tensor": "flow_lm.transformer.layers.4.norm2.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1024
+   ]
+  },
+  {
+   "name": "layers.5.norm1.weight",
+   "out_offset": 241642,
+   "length": 4096,
+   "tensor": "flow_lm.transformer.layers.5.norm1.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1024
+   ]
+  },
+  {
+   "name": "layers.5.norm1.bias",
+   "out_offset": 245772,
+   "length": 4096,
+   "tensor": "flow_lm.transformer.layers.5.norm1.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1024
+   ]
+  },
+  {
+   "name": "layers.5.norm2.weight",
+   "out_offset": 249904,
+   "length": 4096,
+   "tensor": "flow_lm.transformer.layers.5.norm2.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1024
+   ]
+  },
+  {
+   "name": "layers.5.norm2.bias",
+   "out_offset": 254034,
+   "length": 4096,
+   "tensor": "flow_lm.transformer.layers.5.norm2.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1024
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1726_scale",
+   "out_offset": 258138,
+   "length": 4,
+   "tensor": "flow_lm.input_linear.weight",
+   "transform": "transpose",
+   "out_type": "int8_scale",
+   "shape": [],
+   "weight_shape": [
+    32,
+    1024
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1726_quantized",
+   "out_offset": 258248,
+   "length": 32768,
+   "tensor": "flow_lm.input_linear.weight",
+   "transform": "transpose",
+   "out_type": "int8",
+   "shape": [
+    32,
+    1024
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1727_scale",
+   "out_offset": 291022,
+   "length": 4,
+   "tensor": "flow_lm.transformer.layers.0.self_attn.in_proj.weight",
+   "transform": "transpose",
+   "out_type": "int8_scale",
+   "shape": [],
+   "weight_shape": [
+    1024,
+    3072
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1727_quantized",
+   "out_offset": 291135,
+   "length": 3145728,
+   "tensor": "flow_lm.transformer.layers.0.self_attn.in_proj.weight",
+   "transform": "transpose",
+   "out_type": "int8",
+   "shape": [
+    1024,
+    3072
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1745_scale",
+   "out_offset": 3436869,
+   "length": 4,
+   "tensor": "flow_lm.transformer.layers.0.self_attn.out_proj.weight",
+   "transform": "transpose",
+   "out_type": "int8_scale",
+   "shape": [],
+   "weight_shape": [
+    1024,
+    1024
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1745_quantized",
+   "out_offset": 3436980,
+   "length": 1048576,
+   "tensor": "flow_lm.transformer.layers.0.self_attn.out_proj.weight",
+   "transform": "transpose",
+   "out_type": "int8",
+   "shape": [
+    1024,
+    1024
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1746_scale",
+   "out_offset": 4485562,
+   "length": 4,
+   "tensor": "flow_lm.transformer.layers.0.linear1.weight",
+   "transform": "transpose",
+   "out_type": "int8_scale",
+   "shape": [],
+   "weight_shape": [
+    1024,
+    4096
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1746_quantized",
+   "out_offset": 4485675,
+   "length": 4194304,
+   "tensor": "flow_lm.transformer.layers.0.linear1.weight",
+   "transform": "transpose",
+   "out_type": "int8",
+   "shape": [
+    1024,
+    4096
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1747_scale",
+   "out_offset": 8679985,
+   "length": 4,
+   "tensor": "flow_lm.transformer.layers.0.linear2.weight",
+   "transform": "transpose",
+   "out_type": "int8_scale",
+   "shape": [],
+   "weight_shape": [
+    4096,
+    1024
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1747_quantized",
+   "out_offset": 8680098,
+   "length": 4194304,
+   "tensor": "flow_lm.transformer.layers.0.linear2.weight",
+   "transform": "transpose",
+   "out_type": "int8",
+   "shape": [
+    4096,
+    1024
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1748_scale",
+   "out_offset": 12874408,
+   "length": 4,
+   "tensor": "flow_lm.transformer.layers.1.self_attn.in_proj.weight",
+   "transform": "transpose",
+   "out_type": "int8_scale",
+   "shape": [],
+   "weight_shape": [
+    1024,
+    3072
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1748_quantized",
+   "out_offset": 12874521,
+   "length": 3145728,
+   "tensor": "flow_lm.transformer.layers.1.self_attn.in_proj.weight",
+   "transform": "transpose",
+   "out_type": "int8",
+   "shape": [
+    1024,
+    3072
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1766_scale",
+   "out_offset": 16020255,
+   "length": 4,
+   "tensor": "flow_lm.transformer.layers.1.self_attn.out_proj.weight",
+   "transform": "transpose",
+   "out_type": "int8_scale",
+   "shape": [],
+   "weight_shape": [
+    1024,
+    1024
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1766_quantized",
+   "out_offset": 16020366,
+   "length": 1048576,
+   "tensor": "flow_lm.transformer.layers.1.self_attn.out_proj.weight",
+   "transform": "transpose",
+   "out_type": "int8",
+   "shape": [
+    1024,
+    1024
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1767_scale",
+   "out_offset": 17068948,
+   "length": 4,
+   "tensor": "flow_lm.transformer.layers.1.linear1.weight",
+   "transform": "transpose",
+   "out_type": "int8_scale",
+   "shape": [],
+   "weight_shape": [
+    1024,
+    4096
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1767_quantized",
+   "out_offset": 17069061,
+   "length": 4194304,
+   "tensor": "flow_lm.transformer.layers.1.linear1.weight",
+   "transform": "transpose",
+   "out_type": "int8",
+   "shape": [
+    1024,
+    4096
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1768_scale",
+   "out_offset": 21263371,
+   "length": 4,
+   "tensor": "flow_lm.transformer.layers.1.linear2.weight",
+   "transform": "transpose",
+   "out_type": "int8_scale",
+   "shape": [],
+   "weight_shape": [
+    4096,
+    1024
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1768_quantized",
+   "out_offset": 21263484,
+   "length": 4194304,
+   "tensor": "flow_lm.transformer.layers.1.linear2.weight",
+   "transform": "transpose",
+   "out_type": "int8",
+   "shape": [
+    4096,
+    1024
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1769_scale",
+   "out_offset": 25457794,
+   "length": 4,
+   "tensor": "flow_lm.transformer.layers.2.self_attn.in_proj.weight",
+   "transform": "transpose",
+   "out_type": "int8_scale",
+   "shape": [],
+   "weight_shape": [
+    1024,
+    3072
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1769_quantized",
+   "out_offset": 25457907,
+   "length": 3145728,
+   "tensor": "flow_lm.transformer.layers.2.self_attn.in_proj.weight",
+   "transform": "transpose",
+   "out_type": "int8",
+   "shape": [
+    1024,
+    3072
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1787_scale",
+   "out_offset": 28603641,
+   "length": 4,
+   "tensor": "flow_lm.transformer.layers.2.self_attn.out_proj.weight",
+   "transform": "transpose",
+   "out_type": "int8_scale",
+   "shape": [],
+   "weight_shape": [
+    1024,
+    1024
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1787_quantized",
+   "out_offset": 28603752,
+   "length": 1048576,
+   "tensor": "flow_lm.transformer.layers.2.self_attn.out_proj.weight",
+   "transform": "transpose",
+   "out_type": "int8",
+   "shape": [
+    1024,
+    1024
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1788_scale",
+   "out_offset": 29652334,
+   "length": 4,
+   "tensor": "flow_lm.transformer.layers.2.linear1.weight",
+   "transform": "transpose",
+   "out_type": "int8_scale",
+   "shape": [],
+   "weight_shape": [
+    1024,
+    4096
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1788_quantized",
+   "out_offset": 29652447,
+   "length": 4194304,
+   "tensor": "flow_lm.transformer.layers.2.linear1.weight",
+   "transform": "transpose",
+   "out_type": "int8",
+   "shape": [
+    1024,
+    4096
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1789_scale",
+   "out_offset": 33846757,
+   "length": 4,
+   "tensor": "flow_lm.transformer.layers.2.linear2.weight",
+   "transform": "transpose",
+   "out_type": "int8_scale",
+   "shape": [],
+   "weight_shape": [
+    4096,
+    1024
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1789_quantized",
+   "out_offset": 33846870,
+   "length": 4194304,
+   "tensor": "flow_lm.transformer.layers.2.linear2.weight",
+   "transform": "transpose",
+   "out_type": "int8",
+   "shape": [
+    4096,
+    1024
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1790_scale",
+   "out_offset": 38041180,
+   "length": 4,
+   "tensor": "flow_lm.transformer.layers.3.self_attn.in_proj.weight",
+   "transform": "transpose",
+   "out_type": "int8_scale",
+   "shape": [],
+   "weight_shape": [
+    1024,
+    3072
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1790_quantized",
+   "out_offset": 38041293,
+   "length": 3145728,
+   "tensor": "flow_lm.transformer.layers.3.self_attn.in_proj.weight",
+   "transform": "transpose",
+   "out_type": "int8",
+   "shape": [
+    1024,
+    3072
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1808_scale",
+   "out_offset": 41187027,
+   "length": 4,
+   "tensor": "flow_lm.transformer.layers.3.self_attn.out_proj.weight",
+   "transform": "transpose",
+   "out_type": "int8_scale",
+   "shape": [],
+   "weight_shape": [
+    1024,
+    1024
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1808_quantized",
+   "out_offset": 41187138,
+   "length": 1048576,
+   "tensor": "flow_lm.transformer.layers.3.self_attn.out_proj.weight",
+   "transform": "transpose",
+   "out_type": "int8",
+   "shape": [
+    1024,
+    1024
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1809_scale",
+   "out_offset": 42235720,
+   "length": 4,
+   "tensor": "flow_lm.transformer.layers.3.linear1.weight",
+   "transform": "transpose",
+   "out_type": "int8_scale",
+   "shape": [],
+   "weight_shape": [
+    1024,
+    4096
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1809_quantized",
+   "out_offset": 42235833,
+   "length": 4194304,
+   "tensor": "flow_lm.transformer.layers.3.linear1.weight",
+   "transform": "transpose",
+   "out_type": "int8",
+   "shape": [
+    1024,
+    4096
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1810_scale",
+   "out_offset": 46430143,
+   "length": 4,
+   "tensor": "flow_lm.transformer.layers.3.linear2.weight",
+   "transform": "transpose",
+   "out_type": "int8_scale",
+   "shape": [],
+   "weight_shape": [
+    4096,
+    1024
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1810_quantized",
+   "out_offset": 46430256,
+   "length": 4194304,
+   "tensor": "flow_lm.transformer.layers.3.linear2.weight",
+   "transform": "transpose",
+   "out_type": "int8",
+   "shape": [
+    4096,
+    1024
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1811_scale",
+   "out_offset": 50624566,
+   "length": 4,
+   "tensor": "flow_lm.transformer.layers.4.self_attn.in_proj.weight",
+   "transform": "transpose",
+   "out_type": "int8_scale",
+   "shape": [],
+   "weight_shape": [
+    1024,
+    3072
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1811_quantized",
+   "out_offset": 50624679,
+   "length": 3145728,
+   "tensor": "flow_lm.transformer.layers.4.self_attn.in_proj.weight",
+   "transform": "transpose",
+   "out_type": "int8",
+   "shape": [
+    1024,
+    3072
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1829_scale",
+   "out_offset": 53770413,
+   "length": 4,
+   "tensor": "flow_lm.transformer.layers.4.self_attn.out_proj.weight",
+   "transform": "transpose",
+   "out_type": "int8_scale",
+   "shape": [],
+   "weight_shape": [
+    1024,
+    1024
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1829_quantized",
+   "out_offset": 53770524,
+   "length": 1048576,
+   "tensor": "flow_lm.transformer.layers.4.self_attn.out_proj.weight",
+   "transform": "transpose",
+   "out_type": "int8",
+   "shape": [
+    1024,
+    1024
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1830_scale",
+   "out_offset": 54819106,
+   "length": 4,
+   "tensor": "flow_lm.transformer.layers.4.linear1.weight",
+   "transform": "transpose",
+   "out_type": "int8_scale",
+   "shape": [],
+   "weight_shape": [
+    1024,
+    4096
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1830_quantized",
+   "out_offset": 54819219,
+   "length": 4194304,
+   "tensor": "flow_lm.transformer.layers.4.linear1.weight",
+   "transform": "transpose",
+   "out_type": "int8",
+   "shape": [
+    1024,
+    4096
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1831_scale",
+   "out_offset": 59013529,
+   "length": 4,
+   "tensor": "flow_lm.transformer.layers.4.linear2.weight",
+   "transform": "transpose",
+   "out_type": "int8_scale",
+   "shape": [],
+   "weight_shape": [
+    4096,
+    1024
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1831_quantized",
+   "out_offset": 59013642,
+   "length": 4194304,
+   "tensor": "flow_lm.transformer.layers.4.linear2.weight",
+   "transform": "transpose",
+   "out_type": "int8",
+   "shape": [
+    4096,
+    1024
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1832_scale",
+   "out_offset": 63207952,
+   "length": 4,
+   "tensor": "flow_lm.transformer.layers.5.self_attn.in_proj.weight",
+   "transform": "transpose",
+   "out_type": "int8_scale",
+   "shape": [],
+   "weight_shape": [
+    1024,
+    3072
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1832_quantized",
+   "out_offset": 63208065,
+   "length": 3145728,
+   "tensor": "flow_lm.transformer.layers.5.self_attn.in_proj.weight",
+   "transform": "transpose",
+   "out_type": "int8",
+   "shape": [
+    1024,
+    3072
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1850_scale",
+   "out_offset": 66353799,
+   "length": 4,
+   "tensor": "flow_lm.transformer.layers.5.self_attn.out_proj.weight",
+   "transform": "transpose",
+   "out_type": "int8_scale",
+   "shape": [],
+   "weight_shape": [
+    1024,
+    1024
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1850_quantized",
+   "out_offset": 66353910,
+   "length": 1048576,
+   "tensor": "flow_lm.transformer.layers.5.self_attn.out_proj.weight",
+   "transform": "transpose",
+   "out_type": "int8",
+   "shape": [
+    1024,
+    1024
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1851_scale",
+   "out_offset": 67402492,
+   "length": 4,
+   "tensor": "flow_lm.transformer.layers.5.linear1.weight",
+   "transform": "transpose",
+   "out_type": "int8_scale",
+   "shape": [],
+   "weight_shape": [
+    1024,
+    4096
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1851_quantized",
+   "out_offset": 67402605,
+   "length": 4194304,
+   "tensor": "flow_lm.transformer.layers.5.linear1.weight",
+   "transform": "transpose",
+   "out_type": "int8",
+   "shape": [
+    1024,
+    4096
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1852_scale",
+   "out_offset": 71596915,
+   "length": 4,
+   "tensor": "flow_lm.transformer.layers.5.linear2.weight",
+   "transform": "transpose",
+   "out_type": "int8_scale",
+   "shape": [],
+   "weight_shape": [
+    4096,
+    1024
+   ]
+  },
+  {
+   "name": "onnx::MatMul_1852_quantized",
+   "out_offset": 71597028,
+   "length": 4194304,
+   "tensor": "flow_lm.transformer.layers.5.linear2.weight",
+   "transform": "transpose",
+   "out_type": "int8",
+   "shape": [
+    4096,
+    1024
+   ]
+  },
+  {
+   "name": "out_eos.weight_Transposed_scale",
+   "out_offset": 75791338,
+   "length": 4,
+   "tensor": "flow_lm.out_eos.weight",
+   "transform": "transpose",
+   "out_type": "int8_scale",
+   "shape": [],
+   "weight_shape": [
+    1024,
+    1
+   ]
+  },
+  {
+   "name": "out_eos.weight_Transposed_quantized",
+   "out_offset": 75791470,
+   "length": 1024,
+   "tensor": "flow_lm.out_eos.weight",
+   "transform": "transpose",
+   "out_type": "int8",
+   "shape": [
+    1024,
+    1
+   ]
+  }
+ ]
+}

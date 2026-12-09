@@ -1,0 +1,13 @@
+Character backgrounds (characters.csv) of this Skyrim Special Edition profile
+
+Source: adapted from the Mantella project's data/Skyrim/skyrim_characters.csv
+(https://github.com/art-from-the-machine/Mantella), which uses material from the "Skyrim: Characters" articles on the
+Elder Scrolls Wiki at Fandom (https://elderscrolls.fandom.com/wiki/Skyrim:Characters).
+
+Changes: columns renamed, reordered and reduced to ULANA's format; most bios differ from Mantella's
+(rewritten or edited), the others are unchanged apart from spaces and line endings.
+
+License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). This file, characters.csv
+and any adaptation of it (including a profile exported from ULANA with your own characters merged in)
+stay under CC BY-SA 3.0. They are data shipped alongside ULANA, not part of ULANA's AGPL-3.0 code.
+Keep this file with the characters when you share them.

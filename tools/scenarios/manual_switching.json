@@ -1,0 +1,41 @@
+{
+  "name": "manual_switching",
+  "game": "generic",
+  "world": "scenario_manual_switching",
+  "fresh_world": true,
+  "settings": {
+    "player_speaks_first": true,
+    "player_name": "Arin",
+    "switch_debounce_s": 0.5,
+    "active_actions": "none",
+    "switch_unknown_distance": "near"
+  },
+  "characters": [
+    { "name": "Arin", "is_player": true, "race": "human", "gender": "male" },
+    { "name": "Mara", "race": "elf", "gender": "female" },
+    { "name": "Doran", "race": "dwarf", "gender": "male" },
+    { "name": "Kael", "race": "human", "gender": "male" }
+  ],
+  "steps": [
+    { "start": ["Mara", "Doran"] },
+    { "say": "Mara, Doran, let us rest here." },
+    { "wait": "player_turn" },
+    { "switch": { "to": "Doran" } },
+    { "pause": 1.0 },
+    { "wait": "player_turn" },
+    { "say": "Mara, Arin, what do you think of this place?" },
+    { "wait": "player_turn" },
+    { "switch": { "to": "Kael" } },
+    { "pause": 1.0 },
+    { "wait": "player_turn" },
+    { "say": "Hello everyone. Who is here?" },
+    { "wait": "player_turn" },
+    { "end": "" },
+    { "wait": "idle", "timeout_s": 180 }
+  ],
+  "checks": [
+    { "never_spoken_by": "current_player" },
+    { "after_step": 7, "speakers_only": ["Mara", "Arin"] },
+    { "after_step": 12, "speakers_only": ["Mara", "Arin", "Doran"] }
+  ]
+}

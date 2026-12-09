@@ -1,0 +1,13 @@
+{
+  "identifier": "inventory",
+  "name": "Inventory",
+  "key": "Inventory",
+  "description": "The character shows its inventory, or gives / takes an item.",
+  "prompt": "- {key}: {name} shows what they carry, or gives or takes an item. Example: '{key}: Here, take a look.'",
+  "info_text": "The NPC is willing to show their inventory to the player",
+  "is_interrupting": true,
+  "one_on_one": true,
+  "multi_npc": false,
+  "radiant": false,
+  "builtin": false
+}

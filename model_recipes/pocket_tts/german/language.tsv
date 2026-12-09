@@ -1,0 +1,14 @@
+replace	"	
+replace	“	
+replace	”	
+replace	„	
+replace	«	
+replace	»	
+replace	’	'
+replace	‘	'
+replace	(	
+replace	)	
+replace	[	
+replace	]	
+remove_semicolons	1
+default_temperature	0.3

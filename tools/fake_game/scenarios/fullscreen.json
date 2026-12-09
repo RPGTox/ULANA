@@ -1,0 +1,100 @@
+{
+  "name": "fullscreen",
+  "description": "The game reports exclusive fullscreen: ULANA notifies the user once (check the overlay / tray).",
+  "steps": [
+    {
+      "connect": true
+    },
+    {
+      "send": "hello_ULANA",
+      "data": {
+        "protocol": 1,
+        "game_id": "bg3",
+        "mod_version": "fake 1.0",
+        "game_session": "${session}",
+        "process_id": 0,
+        "capabilities": {
+          "player_changed": true,
+          "input_state": true,
+          "events": [
+            "combat"
+          ],
+          "pause": {
+            "max_s": 30
+          },
+          "block_keys": {
+            "max_s": 30
+          },
+          "positions": {
+            "reference": "player"
+          },
+          "subtitles": {
+            "max_chars": 80,
+            "player_lines": true
+          },
+          "fullscreen_warning": true
+        }
+      }
+    },
+    {
+      "expect": "welcome",
+      "within_ms": 5000,
+      "data": {
+        "server": "ULANA",
+        "protocol": 1
+      }
+    },
+    {
+      "send": "characters_update",
+      "data": {
+        "characters": [
+          {
+            "name": "Tav",
+            "gender": "female",
+            "is_player": true,
+            "unique_id": "tav"
+          },
+          {
+            "name": "Gale",
+            "gender": "male",
+            "is_player": false,
+            "unique_id": "gale"
+          },
+          {
+            "name": "Shadowheart",
+            "gender": "female",
+            "is_player": false,
+            "unique_id": "sh"
+          },
+          {
+            "name": "Astarion",
+            "gender": "male",
+            "is_player": false,
+            "unique_id": "ast"
+          }
+        ]
+      }
+    },
+    {
+      "send": "display_mode",
+      "data": {
+        "exclusive_fullscreen": true
+      }
+    },
+    {
+      "send": "display_mode",
+      "data": {
+        "exclusive_fullscreen": true
+      }
+    },
+    {
+      "wait_ms": 5000
+    },
+    {
+      "send": "goodbye_ULANA",
+      "data": {
+        "reason": "scenario over"
+      }
+    }
+  ]
+}

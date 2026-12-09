@@ -1,0 +1,41 @@
+# Build output
+build/
+out/
+*.o
+*.obj
+*.a
+*.lib
+*.exe
+*.dll
+*.pdb
+
+# Runtime data (portable user folder, models)
+/models/
+user/
+*.wav
+*.pml
+
+# IDE / tools
+CMakeUserPresets.json
+.qtcreator/
+*.user
+.vscode/
+.idea/
+
+# Python dev tools
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+Thumbs.db
+.DS_Store
+*.tmp
+*.log
+.env*
+
+# P2: shipped original voices and test audio are committed (R-1212)
+!games/**/voices/*.wav
+!tests/data/audio/*.wav
+

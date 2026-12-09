@@ -1,0 +1,134 @@
+{
+  "name": "file_bridge_load",
+  "description": "Over the file bridge: a conversation with 10 Hz positions for 10 s; files per second reported. Run with --file <transport folder>.",
+  "steps": [
+    {
+      "connect": true
+    },
+    {
+      "send": "hello_ULANA",
+      "data": {
+        "protocol": 1,
+        "game_id": "bg3",
+        "mod_version": "fake 1.0",
+        "game_session": "${session}",
+        "process_id": 0,
+        "capabilities": {
+          "player_changed": true,
+          "input_state": true,
+          "events": [
+            "combat"
+          ],
+          "pause": {
+            "max_s": 30
+          },
+          "block_keys": {
+            "max_s": 30
+          },
+          "positions": {
+            "reference": "player"
+          },
+          "subtitles": {
+            "max_chars": 80,
+            "player_lines": true
+          },
+          "fullscreen_warning": true
+        }
+      }
+    },
+    {
+      "expect": "welcome",
+      "within_ms": 5000,
+      "data": {
+        "server": "ULANA",
+        "protocol": 1
+      }
+    },
+    {
+      "send": "characters_update",
+      "data": {
+        "characters": [
+          {
+            "name": "Tav",
+            "gender": "female",
+            "is_player": true,
+            "unique_id": "tav"
+          },
+          {
+            "name": "Gale",
+            "gender": "male",
+            "is_player": false,
+            "unique_id": "gale"
+          },
+          {
+            "name": "Shadowheart",
+            "gender": "female",
+            "is_player": false,
+            "unique_id": "sh"
+          },
+          {
+            "name": "Astarion",
+            "gender": "male",
+            "is_player": false,
+            "unique_id": "ast"
+          }
+        ]
+      }
+    },
+    {
+      "send": "add_character",
+      "data": {
+        "characters": [
+          {
+            "name": "Gale",
+            "gender": "male",
+            "is_player": false,
+            "unique_id": "gale"
+          }
+        ],
+        "reason": "Tav waved."
+      }
+    },
+    {
+      "expect": "result",
+      "reply_to": "last",
+      "data": {
+        "code": "done"
+      }
+    },
+    {
+      "expect": "conversation_started"
+    },
+    {
+      "repeat": 100,
+      "every_ms": 100,
+      "send": "positions",
+      "data": {
+        "entries": [
+          {
+            "who": "gale",
+            "player": {
+              "x": 1,
+              "y": 0,
+              "z": 2
+            }
+          }
+        ]
+      }
+    },
+    {
+      "send": "end_conversation",
+      "data": {}
+    },
+    {
+      "expect": "conversation_ended",
+      "within_ms": 10000
+    },
+    {
+      "send": "goodbye_ULANA",
+      "data": {
+        "reason": "scenario over"
+      }
+    }
+  ]
+}

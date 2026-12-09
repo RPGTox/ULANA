@@ -1,0 +1,8 @@
+[submodule "third_party/PocketTTS.cpp"]
+	path = third_party/PocketTTS.cpp
+	url = https://github.com/RPGTox/PocketTTS.cpp.git
+	branch = master
+[submodule "third_party/qwen3-tts.cpp"]
+	path = third_party/qwen3-tts.cpp
+	url = https://github.com/RPGTox/qwen3-tts.cpp.git
+	branch = main

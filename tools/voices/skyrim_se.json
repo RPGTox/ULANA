@@ -1,0 +1,53 @@
+{
+  "profile": "skyrim_se",
+  "output": "build/voices/skyrim_se",
+  "language": "en",
+  "designer": "kokoro",
+  "voices": [
+    {
+      "name": "MaleDefault",
+      "gender": "male",
+      "race": ""
+    },
+    {
+      "name": "FemaleDefault",
+      "gender": "female",
+      "race": ""
+    },
+    {
+      "name": "Narrator",
+      "gender": "",
+      "race": ""
+    },
+    {
+      "name": "MaleNord",
+      "gender": "male",
+      "race": "Nord"
+    },
+    {
+      "name": "FemaleNord",
+      "gender": "female",
+      "race": "Nord"
+    },
+    {
+      "name": "MaleElf",
+      "gender": "male",
+      "race": "High Elf"
+    },
+    {
+      "name": "FemaleElf",
+      "gender": "female",
+      "race": "High Elf"
+    },
+    {
+      "name": "MaleOrc",
+      "gender": "male",
+      "race": "Orc"
+    },
+    {
+      "name": "FemaleOrc",
+      "gender": "female",
+      "race": "Orc"
+    }
+  ]
+}

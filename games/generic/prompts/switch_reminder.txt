@@ -1,0 +1,1 @@
+({new_player} is now the one talking to you. Start your reply with {speakers}.)

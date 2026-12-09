@@ -1,0 +1,73 @@
+{
+  "name": "switch_debounce",
+  "game": "generic",
+  "world": "scenario_switch",
+  "settings": {
+    "player_speaks_first": true,
+    "player_name": "Arin",
+    "switch_debounce_s": 1.0,
+    "active_actions": "none"
+  },
+  "characters": [
+    {
+      "name": "Arin",
+      "is_player": true,
+      "race": "human",
+      "gender": "male"
+    },
+    {
+      "name": "Mara",
+      "race": "elf",
+      "gender": "female"
+    }
+  ],
+  "steps": [
+    {
+      "start": [
+        "Mara"
+      ]
+    },
+    {
+      "switch": {
+        "to": "Mara"
+      }
+    },
+    {
+      "switch": {
+        "to": "Arin"
+      }
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "say": "Mara, are you still with me?"
+    },
+    {
+      "wait": "player_turn"
+    }
+  ],
+  "checks": [
+    {
+      "never_spoken_by": "current_player"
+    },
+    {
+      "prompt_has_no": [
+        "steps back",
+        "Mara is now the one talking to you."
+      ]
+    },
+    {
+      "after_step": 5,
+      "speakers_only": [
+        "Mara"
+      ]
+    },
+    {
+      "after_step": 5,
+      "prompt_has": [
+        "Arin is someone else"
+      ]
+    }
+  ]
+}

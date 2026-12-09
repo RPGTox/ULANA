@@ -1,0 +1,5 @@
+# Archives are binary, even the deliberately broken text one (tests/data/profile_archives/bad/not_a_zip.zip).
+*.zip binary
+# Phoneme timing files and aligner tables are LF everywhere (the format writes LF; readers accept CRLF).
+*.ulana.ls text eol=lf
+assets/aligner/**/*.tsv text eol=lf

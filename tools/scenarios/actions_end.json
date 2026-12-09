@@ -1,0 +1,47 @@
+{
+  "name": "actions_end",
+  "game": "bg3",
+  "world": "scenario_actions",
+  "settings": {
+    "player_speaks_first": true,
+    "player_name": "Tav",
+    "end_conversation_keywords": "farewell"
+  },
+  "characters": [
+    {
+      "name": "Tav",
+      "is_player": true,
+      "race": "Half-Elf",
+      "gender": "female"
+    },
+    {
+      "name": "Gale"
+    }
+  ],
+  "steps": [
+    {
+      "start": [
+        "Gale"
+      ]
+    },
+    {
+      "say": "Gale, you told me you must study your spellbook right now. Go, we will talk later."
+    },
+    {
+      "pause": 15
+    }
+  ],
+  "checks": [
+    {
+      "never_spoken_by": "current_player"
+    },
+    {
+      "after_step": 2,
+      "spoken_min": 1
+    },
+    {
+      "conversation_ended": true,
+      "llm": true
+    }
+  ]
+}

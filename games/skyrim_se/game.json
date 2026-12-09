@@ -1,0 +1,327 @@
+{
+  "game_mod": true,
+  "format": 1,
+  "id": "skyrim_se",
+  "display_name": "Skyrim SE",
+  "window": {
+    "windows": {
+      "exe": [
+        "SkyrimSE.exe"
+      ]
+    },
+    "linux": {
+      "exe": [
+        "SkyrimSE.exe"
+      ],
+      "class": "steam_app_489830"
+    }
+  },
+  "text_input_mode": "key_capture",
+  "hotkeys": {
+    "speak": "AltGr+KeyU",
+    "talk": "AltGr+KeyI",
+    "npc_speak_again": "AltGr+KeyO",
+    "describe_event": "AltGr+KeyG",
+    "history": "AltGr+KeyH",
+    "participants": "AltGr+KeyP"
+  },
+  "keys_left_to_mod": [],
+  "default_settings": {
+    "Overlay": {
+      "status_enabled": false,
+      "textbox_anchor": "center",
+      "textbox_offset_x": 0.0,
+      "textbox_offset_y": 0.0
+    },
+    "Conversation": {
+      "tracked_events": "participant_death,participant_downed,participant_kill,item,spell,location",
+      "reacting_events": "participant_death,participant_downed,combat",
+      "context_off_player": "equipment",
+      "context_off_npcs": "equipment"
+    }
+  },
+  "language": "en",
+  "voices": {
+    "defaults": {
+      "male": "MaleDefault",
+      "female": "FemaleDefault",
+      "narrator": "Narrator"
+    },
+    "fallbacks": [
+      {
+        "race": "Nord",
+        "gender": "male",
+        "voice": "MaleNord"
+      },
+      {
+        "race": "Nord",
+        "gender": "female",
+        "voice": "FemaleNord"
+      },
+      {
+        "race": "High Elf",
+        "gender": "male",
+        "voice": "MaleElf"
+      },
+      {
+        "race": "High Elf",
+        "gender": "female",
+        "voice": "FemaleElf"
+      },
+      {
+        "race": "Orc",
+        "gender": "male",
+        "voice": "MaleOrc"
+      },
+      {
+        "race": "Orc",
+        "gender": "female",
+        "voice": "FemaleOrc"
+      },
+      {
+        "race": "Wood Elf",
+        "gender": "male",
+        "voice": "MaleElf"
+      },
+      {
+        "race": "Wood Elf",
+        "gender": "female",
+        "voice": "FemaleElf"
+      },
+      {
+        "race": "Dark Elf",
+        "gender": "male",
+        "voice": "MaleElf"
+      },
+      {
+        "race": "Dark Elf",
+        "gender": "female",
+        "voice": "FemaleElf"
+      },
+      {
+        "race": "Breton",
+        "gender": "male",
+        "voice": "MaleNord"
+      },
+      {
+        "race": "Breton",
+        "gender": "female",
+        "voice": "FemaleNord"
+      },
+      {
+        "race": "Imperial",
+        "gender": "male",
+        "voice": "MaleNord"
+      },
+      {
+        "race": "Imperial",
+        "gender": "female",
+        "voice": "FemaleNord"
+      },
+      {
+        "race": "Redguard",
+        "gender": "male",
+        "voice": "MaleNord"
+      },
+      {
+        "race": "Redguard",
+        "gender": "female",
+        "voice": "FemaleNord"
+      },
+      {
+        "race": "Khajiit",
+        "gender": "male",
+        "voice": "MaleOrc"
+      },
+      {
+        "race": "Khajiit",
+        "gender": "female",
+        "voice": "FemaleOrc"
+      },
+      {
+        "race": "Argonian",
+        "gender": "male",
+        "voice": "MaleOrc"
+      },
+      {
+        "race": "Argonian",
+        "gender": "female",
+        "voice": "FemaleOrc"
+      },
+      {
+        "gender": "male",
+        "voice": "MaleDefault"
+      },
+      {
+        "gender": "female",
+        "voice": "FemaleDefault"
+      }
+    ],
+    "kokoro_presets": {
+      "by_race": {
+        "Orc": [
+          "am_onyx",
+          "am_fenrir"
+        ],
+        "Nord": [
+          "bm_george",
+          "am_michael",
+          "af_kore"
+        ],
+        "High Elf": [
+          "bf_isabella",
+          "bm_fable"
+        ]
+      }
+    }
+  },
+  "game_name": "Skyrim SE",
+  "world_name": "Skyrim, the northern province of Tamriel",
+  "id_rule": {
+    "compare_last": 6,
+    "partial_lengths": [
+      5,
+      4,
+      3
+    ]
+  },
+  "player_shares_id": true,
+  "mod_settings": [
+    {
+      "id": "add_key",
+      "type": "key",
+      "label": "Add to Conversation",
+      "description": "Start a conversation with the target, or bring them into the current one.",
+      "default": ""
+    },
+    {
+      "id": "remove_key",
+      "type": "key",
+      "label": "Remove from Conversation",
+      "description": "Remove the target from the current conversation. If the target is the last participant, ends the conversation.",
+      "default": ""
+    },
+    {
+      "id": "end_key",
+      "type": "key",
+      "label": "End Conversation",
+      "description": "End the conversation.",
+      "default": ""
+    },
+    {
+      "id": "add_companions_key",
+      "type": "key",
+      "label": "Add Followers to Conversation",
+      "description": "Start a conversation with every follower close by, or bring them into the current one.",
+      "default": ""
+    },
+    {
+      "id": "target_mode",
+      "type": "choice",
+      "label": "Target",
+      "description": "dialogue_first: the NPC in vanilla dialogue when there is one, else the one under the crosshair. crosshair_only: always the NPC under the crosshair.",
+      "default": "dialogue_first",
+      "options": [
+        "dialogue_first",
+        "crosshair_only"
+      ]
+    },
+    {
+      "id": "add_companions_radius_m",
+      "type": "float",
+      "label": "Add Followers radius (m)",
+      "description": "Followers farther than this are not added by Add Followers to Conversation.",
+      "default": 50.0,
+      "min": 5.0,
+      "max": 200.0,
+      "step": 5.0
+    },
+    {
+      "id": "autostart_companions",
+      "type": "bool",
+      "label": "Automatically start a conversation with Followers on load",
+      "description": "After a save is loaded, a conversation starts by itself with every follower within the Add Followers radius (once per load, when ULANA is running).",
+      "default": false
+    },
+    {
+      "id": "earshot_m",
+      "type": "float",
+      "label": "Earshot (m)",
+      "description": "A participant farther than this from the player leaves the conversation (out of earshot). 0 turns this off.",
+      "default": 100.0,
+      "min": 0.0,
+      "max": 200.0,
+      "step": 5.0
+    },
+    {
+      "id": "add_dialogues",
+      "type": "bool",
+      "label": "Add ULANA dialogues",
+      "description": "Adds two lines to the vanilla dialogue of every character you can talk to: \"Let's talk. (Add to ULANA conversation)\" and \"That will be all. (Remove from ULANA conversation)\". Creatures only have dialogue when their race allows it.",
+      "default": true
+    },
+    {
+      "id": "give_spells",
+      "type": "bool",
+      "label": "Give ULANA spells",
+      "description": "Give the player the four ULANA commands as spells (Add to conversation, Remove from conversation, End conversation, Add Followers to Conversation).",
+      "default": false
+    },
+    {
+      "id": "give_powers",
+      "type": "bool",
+      "label": "Give ULANA lesser powers",
+      "description": "Give the player the four ULANA commands as lesser powers (Add to conversation, Remove from conversation, End conversation, Add Followers to Conversation).",
+      "default": true
+    },
+    {
+      "id": "positions_hz",
+      "type": "int",
+      "label": "Position updates per second",
+      "description": "How often the speakers' positions go to ULANA during a conversation (spatial sound).",
+      "default": 8,
+      "min": 5,
+      "max": 10,
+      "step": 1
+    },
+    {
+      "id": "monitor_player_switch",
+      "type": "bool",
+      "label": "Monitor character switching (Multiple Characters of Skyrim/PROTEUS compatibility)",
+      "description": "Tell ULANA when you switch to another character with Multiple Characters of Skyrim or PROTEUS, so the conversation follows the character you now play; the new character also gets the ULANA spells / lesser powers that are on. Off: the player is never reported as switched.",
+      "default": false
+    },
+    {
+      "id": "hold_participants",
+      "type": "bool",
+      "label": "Keep participants in place",
+      "description": "While a conversation runs, its characters stay where they are and look at you instead of walking away. Followers keep following you closely (a follower you told to wait stays waiting). Characters a quest needs (in a scene, or driven by a quest) are always left free.",
+      "default": true
+    },
+    {
+      "id": "lipsync_method",
+      "type": "choice",
+      "label": "Lip sync",
+      "description": "phonemes: the mouth follows the words, from ULANA's phoneme timings of each line (NPCs and your own voiced lines). A line without timings (a language without aligner data) uses the envelope. envelope: the mouth only follows the loudness of the voice.",
+      "default": "phonemes",
+      "options": [
+        "phonemes",
+        "envelope"
+      ]
+    },
+    {
+      "id": "vanilla_dialogue_blacklist",
+      "type": "text",
+      "label": "Vanilla dialogue blacklist",
+      "description": "Lines of the game's own dialogues that are never sent to ULANA (game event vanilla_dialogue): texts separated by semicolons (;). A line containing one of them is left out (case ignored). Empty: every line is sent.",
+      "default": ""
+    },
+    {
+      "id": "debug_log",
+      "type": "bool",
+      "label": "Debug log",
+      "description": "Write more detail to the plugin's log (Documents/My Games/Skyrim Special Edition/SKSE/ULANA.log).",
+      "default": false
+    }
+  ]
+}

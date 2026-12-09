@@ -1,0 +1,20 @@
+{
+  "language": "portuguese",
+  "replace_characters": {
+    "\"": "",
+    "“": "",
+    "”": "",
+    "„": "",
+    "«": "",
+    "»": "",
+    "’": "'",
+    "‘": "'",
+    "(": "",
+    ")": "",
+    "[": "",
+    "]": ""
+  },
+  "remove_semicolons": false,
+  "default_temperature": 0.3,
+  "source_config": "portuguese.yaml"
+}

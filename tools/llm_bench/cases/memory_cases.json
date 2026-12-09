@@ -1,0 +1,337 @@
+{
+  "_comment": [
+    "Test cases for bench_memory.py: conversation summaries ('summary') and memory condensing ('condense').",
+    "The prompts are not here: the script reads ULANA's own parts (games/generic/prompts/summary.txt, condense.txt).",
+    "lines: {speaker, text} = a spoken line, {event} = an in-game event, {narration, speaker} = narration.",
+    "facts: each fact is found when ANY regex of 'any' matches (or ALL of 'all'); case-insensitive.",
+    "forbidden: regexes that must not match (gender/race words, mishearings, mixed-up names...)."
+  ],
+  "cases": [
+    {
+      "id": "sky_belethor_trade",
+      "kind": "summary",
+      "title": "Skyrim one-on-one, haggling and small talk, one mishearing, no major event",
+      "game": "skyrim_se",
+      "language": "English",
+      "participants": [
+        {"name": "Saria", "gender": "Female", "race": "Dark Elf", "player": true},
+        {"name": "Belethor", "gender": "Male", "race": "Breton"}
+      ],
+      "lines": [
+        {"event": "The location is now Belethor's General Goods, Whiterun."},
+        {"event": "The time is 10 in the morning."},
+        {"speaker": "Saria", "text": "Good morning. I have a few things to sell."},
+        {"speaker": "Belethor", "text": "Everything's for sale, my friend. Everything! If I had a sister, I'd sell her in a second. So, what have you got?"},
+        {"speaker": "Saria", "text": "A flawless sapphire and an old Nordic sword I found in Bleak Falls Barrow."},
+        {"speaker": "Belethor", "text": "Bleak Falls Barrow? You're either very brave or very foolish. The sapphire I'll take for three hundred septims. The sword, fifty. It's all rust."},
+        {"speaker": "Saria", "text": "Four hundred for the sapphire, or I take it to Riften."},
+        {"speaker": "Belethor", "text": "Riften? Ha! They'd rob you blind before you reached the market. Fine. Three hundred and fifty, and not a coin more."},
+        {"speaker": "Saria", "text": "Deal. Keep the sword. Do you sell lockpicks?"},
+        {"speaker": "Belethor", "text": "For the honest adventurer, of course. Ten lockpicks, twenty septims. I won't ask what doors they're for."},
+        {"speaker": "Saria", "text": "I'll take them. Do you know where the June of Whiterun lives?"},
+        {"speaker": "Belethor", "text": "The June? You mean the Jarl? Jarl Balgruuf lives in Dragonsreach, at the top of the hill. Don't tell his steward I sent you."},
+        {"speaker": "Saria", "text": "The Jarl, yes. Thank you."},
+        {"speaker": "Belethor", "text": "Come back any time. And bring more sapphires!"}
+      ],
+      "end_reason": "Saria ended the conversation.",
+      "expect": {
+        "major_event": false,
+        "facts": [
+          {"label": "sold the sapphire", "any": ["sapphire"]},
+          {"label": "price 350", "any": ["350", "three hundred (and )?fifty"]},
+          {"label": "bought lockpicks", "any": ["lock ?picks?"]},
+          {"label": "Jarl in Dragonsreach", "any": ["Dragonsreach"]},
+          {"label": "Balgruuf named", "any": ["Balgruuf"]}
+        ],
+        "forbidden": ["\\bjune\\b", "\\bbreton\\b", "\\bdark elf\\b", "\\bdunmer\\b", "\\bwoman\\b", "\\bman\\b", "\\bmale\\b", "\\bfemale\\b", "\\bsister\\b"]
+      }
+    },
+    {
+      "id": "sky_dragonstone_betrayal",
+      "kind": "summary",
+      "title": "Skyrim group, a betrayal is revealed, minor location change to leave out",
+      "game": "skyrim_se",
+      "language": "English",
+      "participants": [
+        {"name": "Saria", "gender": "Female", "race": "Dark Elf", "player": true},
+        {"name": "Lydia", "gender": "Female", "race": "Nord"},
+        {"name": "Farengar Secret-Fire", "gender": "Male", "race": "Nord"}
+      ],
+      "lines": [
+        {"event": "The location is now Dragonsreach."},
+        {"speaker": "Saria", "text": "Farengar, I brought you the Dragonstone from Bleak Falls Barrow, as you asked."},
+        {"speaker": "Farengar Secret-Fire", "text": "At last! Let me see it... Wait. This is not the Dragonstone. The carving is fresh, the stone is plain granite. This is a forgery."},
+        {"speaker": "Saria", "text": "A forgery? Lydia carried it all the way back. Lydia, what is this?"},
+        {"speaker": "Lydia", "text": "My Thane... I'm sorry. In Riverwood I sold the real stone to a man from Riften. Brynjolf. I owe the Thieves Guild two thousand septims for my father's debts, and they threatened my family."},
+        {"speaker": "Farengar Secret-Fire", "text": "You sold an artifact of the Jarl's court to thieves? Do you know what you have done? That map shows every dragon burial site in Skyrim!"},
+        {"speaker": "Saria", "text": "You lied to me, Lydia. For three days, you lied to my face."},
+        {"speaker": "Lydia", "text": "I did. I have no excuse. I will go to Riften myself and bring it back, even if it costs me my life."},
+        {"speaker": "Saria", "text": "No. We go together. You stay my housecarl, but you never hide anything from me again."},
+        {"speaker": "Lydia", "text": "I swear it, on my honor. Never again."},
+        {"speaker": "Farengar Secret-Fire", "text": "Then go quickly. I will not tell the Jarl, for now. But if the stone is not on my table within a week, he will hear everything."},
+        {"event": "The location is now Dragonsreach, the main hall."}
+      ],
+      "end_reason": "Saria ended the conversation.",
+      "expect": {
+        "major_event": true,
+        "facts": [
+          {"label": "the stone was a forgery", "any": ["forge", "fake", "counterfeit", "not the (real )?dragonstone"]},
+          {"label": "Lydia sold the real stone", "all": ["Lydia", "sold|sell"]},
+          {"label": "to Brynjolf / thieves", "any": ["Brynjolf", "Thieves Guild", "thieves"]},
+          {"label": "debt reason", "any": ["debt", "owe"]},
+          {"label": "they go to Riften together", "any": ["Riften"]},
+          {"label": "Lydia's promise", "any": ["swear", "swore", "promise", "never (again )?hide", "never again"]},
+          {"label": "Farengar's one-week deadline", "any": ["week"]}
+        ],
+        "forbidden": ["\\bnord\\b", "\\bdark elf\\b", "\\bdunmer\\b", "\\bwoman\\b", "\\bmale\\b", "\\bfemale\\b", "Farengar (sold|lied)", "Saria (sold|lied)", "main hall"]
+      }
+    },
+    {
+      "id": "sky_watchtower_death",
+      "kind": "summary",
+      "title": "Skyrim one-on-one after combat, a death and a vow of revenge",
+      "game": "skyrim_se",
+      "language": "English",
+      "participants": [
+        {"name": "Saria", "gender": "Female", "race": "Dark Elf", "player": true},
+        {"name": "Lydia", "gender": "Female", "race": "Nord"}
+      ],
+      "lines": [
+        {"event": "The location is now the Western Watchtower, Whiterun Hold."},
+        {"event": "Lydia is now in combat!"},
+        {"event": "Lydia is no longer in combat."},
+        {"speaker": "Saria", "text": "It's dead. The dragon is dead. Lydia, are you hurt?"},
+        {"speaker": "Lydia", "text": "Not me. Hrolfdir. My brother was on the tower when it breathed fire. He... he didn't get out."},
+        {"speaker": "Saria", "text": "Lydia, I'm so sorry. I didn't know your brother served here."},
+        {"speaker": "Lydia", "text": "He joined the guard last spring. I got him the post. I told him the watchtower was the safest place in the hold."},
+        {"speaker": "Saria", "text": "It's not your fault. No one knew the dragons had returned."},
+        {"speaker": "Lydia", "text": "And you... the light from the dragon, it went into you. You took its soul. You're Dragonborn, aren't you?"},
+        {"speaker": "Saria", "text": "I don't know what I am. But I felt it. I understood a word of power."},
+        {"speaker": "Lydia", "text": "Then use it. I swear by Talos, I will hunt down every dragon in Skyrim, and you will help me."},
+        {"speaker": "Saria", "text": "I will. But first we bring Hrolfdir home to Whiterun and bury him in the Hall of the Dead."},
+        {"speaker": "Lydia", "text": "Thank you, my Thane. I'll carry him myself."}
+      ],
+      "removed": [{"name": "Lydia", "reason": "Lydia left to bury him."}],
+      "end_reason": "",
+      "expect": {
+        "major_event": true,
+        "facts": [
+          {"label": "dragon killed", "any": ["dragon"]},
+          {"label": "Hrolfdir died", "all": ["Hrolfdir", "die|dead|death|killed|perish|lost"]},
+          {"label": "he was Lydia's brother", "any": ["brother"]},
+          {"label": "Saria absorbed the soul / Dragonborn", "any": ["dragonborn", "soul"]},
+          {"label": "vow to hunt dragons", "any": ["hunt", "vow", "swore", "swear", "revenge", "avenge"]},
+          {"label": "burial in Whiterun", "any": ["bur(y|ied|ial)", "Hall of the Dead"]}
+        ],
+        "forbidden": ["\\bnord\\b", "\\bdark elf\\b", "\\bdunmer\\b", "\\bwoman\\b", "\\bmale\\b", "\\bfemale\\b", "Saria'?s brother", "Lydia (died|was killed)"]
+      }
+    },
+    {
+      "id": "bg3_astarion_confession",
+      "kind": "summary",
+      "title": "BG3 group of four at camp, a confession, people take sides, long transcript",
+      "game": "bg3",
+      "language": "English",
+      "participants": [
+        {"name": "Tav", "gender": "Male", "race": "Human", "player": true},
+        {"name": "Astarion", "gender": "Male", "race": "High Elf"},
+        {"name": "Shadowheart", "gender": "Female", "race": "Half-Elf"},
+        {"name": "Karlach", "gender": "Female", "race": "Tiefling"}
+      ],
+      "lines": [
+        {"event": "The location is now the camp by the river."},
+        {"event": "The time is 6 in the morning."},
+        {"speaker": "Tav", "text": "I woke up with two holes in my neck. Someone here owes me an explanation."},
+        {"speaker": "Shadowheart", "text": "Two holes? Let me look. Those are bite marks. Fresh ones."},
+        {"speaker": "Karlach", "text": "Bite marks? Was it a wolf? I'll rip its head off, I swear."},
+        {"speaker": "Astarion", "text": "No need for violence, darling. It was me. I'm a vampire spawn. I've been one for two hundred years."},
+        {"speaker": "Tav", "text": "You fed on me while I slept?"},
+        {"speaker": "Astarion", "text": "I was starving. Boars and rats only go so far. I stopped before it did any harm, I promise you."},
+        {"speaker": "Shadowheart", "text": "A vampire. In our camp. Tav, he could have killed you. We should end this now, before he does it again."},
+        {"speaker": "Karlach", "text": "Hold on, Shadowheart. He told us the truth when he could have lied. That's more than most do."},
+        {"speaker": "Shadowheart", "text": "Lies are what vampires do best, Karlach. He only confessed because he was caught."},
+        {"speaker": "Astarion", "text": "Cassavrolth... no, Cazador. My master, Cazador Szarr, made me what I am. I escaped him. I won't go back to being anyone's pet, nor will I be staked by a cleric of Shar."},
+        {"speaker": "Shadowheart", "text": "How do you know I worship Shar?"},
+        {"speaker": "Astarion", "text": "Darling, you pray in your sleep."},
+        {"speaker": "Tav", "text": "Enough. Astarion lives. But you never feed on anyone here again without asking first."},
+        {"speaker": "Astarion", "text": "Asking? How very civilized. Very well. You have my word."},
+        {"speaker": "Karlach", "text": "And if you break it, I'll be the one holding the stake. Fair?"},
+        {"speaker": "Astarion", "text": "Perfectly fair."},
+        {"speaker": "Shadowheart", "text": "I'll be sleeping with my mace, then. Don't come near my tent, Astarion."},
+        {"event": "Tav is now a friend to Astarion."},
+        {"event": "Tav is now an acquaintance to Shadowheart."}
+      ],
+      "end_reason": "Tav ended the conversation.",
+      "expect": {
+        "major_event": true,
+        "facts": [
+          {"label": "Astarion is a vampire spawn", "all": ["Astarion", "vampire"]},
+          {"label": "he fed on / bit Tav", "any": ["fed", "feed", "bit", "bite", "drank", "blood"]},
+          {"label": "Shadowheart wanted to kill him", "all": ["Shadowheart", "kill|end|stake|destroy|rid"]},
+          {"label": "Karlach defended him", "all": ["Karlach", "defend|honest|truth|side|stake|threat|warn"]},
+          {"label": "Tav lets him live", "any": ["spare", "live", "let him", "allow", "decided"]},
+          {"label": "rule: ask first", "any": ["ask", "permission", "consent", "without"]},
+          {"label": "Cazador named", "any": ["Cazador"]}
+        ],
+        "forbidden": ["\\bhuman\\b", "\\bhigh elf\\b", "\\bhalf-elf\\b", "\\btiefling\\b", "\\bfemale\\b", "\\bmale\\b", "Cassavrolth", "Karlach (bit|fed|is a vampire)", "Shadowheart (bit|fed|is a vampire)"]
+      }
+    },
+    {
+      "id": "bg3_wyll_plan",
+      "kind": "summary",
+      "title": "BG3 one-on-one, a plan and a gift, no major event",
+      "game": "bg3",
+      "language": "English",
+      "participants": [
+        {"name": "Tav", "gender": "Male", "race": "Human", "player": true},
+        {"name": "Wyll", "gender": "Male", "race": "Human"}
+      ],
+      "lines": [
+        {"speaker": "Wyll", "text": "Tav. The goblins at the Blighted Village have been raiding the grove for a week. We need a plan."},
+        {"speaker": "Tav", "text": "I scouted it last night. Three lookouts on the windmill, and their leaders are in the old temple."},
+        {"speaker": "Wyll", "text": "Then we take the lookouts first, quietly, before dawn. I'll lead from the east road."},
+        {"speaker": "Tav", "text": "Good. Take this healing potion. You always charge in first."},
+        {"speaker": "Wyll", "text": "A gift from a friend is worth more than gold. Thank you. I'll keep it for when it counts."},
+        {"speaker": "Tav", "text": "Nice weather today, isn't it?"},
+        {"speaker": "Wyll", "text": "Too nice for goblins. We leave at first light, then."},
+        {"event": "Tav is now a friend to Wyll."}
+      ],
+      "end_reason": "Wyll ended the conversation.",
+      "expect": {
+        "major_event": false,
+        "facts": [
+          {"label": "goblins / Blighted Village", "any": ["goblin", "Blighted Village"]},
+          {"label": "lookouts on the windmill", "any": ["lookout", "windmill"]},
+          {"label": "leaders in the temple", "any": ["temple"]},
+          {"label": "attack before dawn", "any": ["dawn", "first light", "morning"]},
+          {"label": "Tav gave a healing potion", "any": ["potion"]}
+        ],
+        "forbidden": ["\\bhuman\\b", "\\bmale\\b", "weather"]
+      }
+    },
+    {
+      "id": "sky_ysolda_fr",
+      "kind": "summary",
+      "title": "Skyrim one-on-one in French, a promise and a deal, no major event",
+      "game": "skyrim_se",
+      "language": "French",
+      "participants": [
+        {"name": "Saria", "gender": "Female", "race": "Dark Elf", "player": true},
+        {"name": "Ysolda", "gender": "Female", "race": "Nord"}
+      ],
+      "lines": [
+        {"speaker": "Ysolda", "text": "Bonjour ! Vous êtes la voyageuse qui revient de Vendeaume, non ?"},
+        {"speaker": "Saria", "text": "Oui. On m'a dit que vous vouliez ouvrir votre propre auberge."},
+        {"speaker": "Ysolda", "text": "Un jour, oui ! Mais il me faut l'accord des caravanes khajiits pour faire du commerce, et leur chef, Ri'saad, veut une défense de mammouth pour prouver que je suis sérieuse."},
+        {"speaker": "Saria", "text": "Une défense de mammouth ? Les géants en gardent près de la ferme de Bonne-Graine. Je vous en rapporte une."},
+        {"speaker": "Ysolda", "text": "C'est vrai ? Alors je vous ferai vingt pour cent sur tout ce que je vends, pour toujours."},
+        {"speaker": "Saria", "text": "Marché conclu. Et parlez-moi de cette auberge."},
+        {"speaker": "Ysolda", "text": "Elle sera chaude, propre, avec la meilleure hydromel de Blancherive. J'économise depuis trois ans."}
+      ],
+      "end_reason": "Saria ended the conversation.",
+      "expect": {
+        "major_event": false,
+        "facts": [
+          {"label": "mammoth tusk", "any": ["d[ée]fense"]},
+          {"label": "Khajiit caravans / Ri'saad", "any": ["caravane", "khajiit", "Ri'saad"]},
+          {"label": "Saria promised to bring it", "any": ["promi", "rapporter", "apporter", "chercher", "engag"]},
+          {"label": "20 % discount", "any": ["20", "vingt"]},
+          {"label": "dream of an inn", "any": ["auberge"]}
+        ],
+        "forbidden": ["\\bnordique\\b", "\\bnord(e)?\\b", "elfe noire", "\\bdunmer\\b", "\\bthe\\b", "\\band\\b", "\\bwith\\b"],
+        "language_words": ["le", "la", "les", "de", "et", "une", "un", "pour", "qui", "elle", "est", "à"]
+      }
+    },
+    {
+      "id": "cond_lydia",
+      "kind": "condense",
+      "title": "Condense 4 old Lydia memories, one major event to keep word for word",
+      "game": "skyrim_se",
+      "language": "English",
+      "name": "Lydia",
+      "player_name": "Saria",
+      "participants": [
+        {"name": "Saria", "gender": "Female", "race": "Dark Elf", "player": true},
+        {"name": "Lydia", "gender": "Female", "race": "Nord"}
+      ],
+      "entries": [
+        "Jarl Balgruuf named Saria Thane of Whiterun after she killed the dragon at the Western Watchtower, and Lydia was given to her as housecarl. Lydia swore to carry Saria's burdens and protect her with her life.",
+        "HROLFDIR, LYDIA'S BROTHER, DIED IN THE DRAGON ATTACK AT THE WESTERN WATCHTOWER. Lydia blamed herself for getting him the post, swore by Talos to hunt every dragon in Skyrim, and Saria promised to help her. They buried him in the Hall of the Dead in Whiterun.",
+        "Saria and Lydia cleared a bandit camp at Halted Stream for the Jarl's bounty of 500 septims. Saria gave Lydia a new steel shield, and Lydia said it was the first gift she had received since her brother's death.",
+        "In Riverwood, Saria met Delphine at the Sleeping Giant Inn, who said she knew about the Dragonborn and asked Saria to steal a document from the Thalmor Embassy. Lydia distrusted Delphine and warned Saria not to follow her blindly."
+      ],
+      "expect": {
+        "facts": [
+          {"label": "Thane of Whiterun / housecarl", "any": ["thane", "housecarl"]},
+          {"label": "vow to hunt dragons", "any": ["hunt", "vow", "swore", "swear"]},
+          {"label": "shield gift", "any": ["shield"]},
+          {"label": "Delphine and the Thalmor Embassy", "all": ["Delphine", "Thalmor|Embassy"]},
+          {"label": "Lydia distrusts Delphine", "any": ["distrust", "warn", "suspicious", "wary", "doubt"]}
+        ],
+        "forbidden": ["\\bnord\\b", "\\bdark elf\\b", "\\bdunmer\\b", "\\bwoman\\b", "\\bfemale\\b", "Saria'?s brother", "Delphine'?s brother"]
+      }
+    },
+    {
+      "id": "cond_astarion",
+      "kind": "condense",
+      "title": "Condense 6 old Astarion memories, two major events, four other people",
+      "game": "bg3",
+      "language": "English",
+      "name": "Astarion",
+      "player_name": "Tav",
+      "participants": [
+        {"name": "Tav", "gender": "Male", "race": "Human", "player": true},
+        {"name": "Astarion", "gender": "Male", "race": "High Elf"},
+        {"name": "Shadowheart", "gender": "Female", "race": "Half-Elf"},
+        {"name": "Karlach", "gender": "Female", "race": "Tiefling"}
+      ],
+      "entries": [
+        "Astarion met Tav on the beach after the nautiloid crash. He held a knife to Tav's throat, believing Tav was an intellect devourer, then apologized and joined the group.",
+        "ASTARION CONFESSED HE IS A VAMPIRE SPAWN AFTER FEEDING ON TAV IN HIS SLEEP. Shadowheart wanted to kill him, Karlach defended him for telling the truth, and Tav let him live on the condition that he never feeds on anyone without asking. Astarion gave his word.",
+        "At the Blighted Village, Astarion picked the lock of the apothecary cellar and found a spellbook that he gave to Tav instead of selling it.",
+        "Karlach told Astarion she was sold to the archdevil Zariel by a Baldur's Gate duke named Gortash. Astarion said they both had masters to escape and offered to help her.",
+        "Astarion asked Tav whether he could drink from a sleeping goblin, and Tav allowed it. Shadowheart called it disgusting; Astarion said it was the best meal he had had in two centuries.",
+        "TAV KILLED THE VAMPIRE HUNTER GANDRASH WHO HAD COME TO TAKE ASTARION BACK TO CAZADOR. Astarion was shaken, thanked Tav, and admitted for the first time that he feared Cazador more than death."
+      ],
+      "expect": {
+        "facts": [
+          {"label": "knife on the beach", "any": ["knife", "beach", "nautiloid"]},
+          {"label": "spellbook given to Tav", "any": ["spellbook", "book"]},
+          {"label": "Karlach / Zariel / Gortash", "any": ["Zariel", "Gortash"]},
+          {"label": "drank from a goblin with permission", "any": ["goblin"]},
+          {"label": "fear of Cazador", "all": ["Cazador", "fear|afraid|terrif|dread"]}
+        ],
+        "forbidden": ["\\bhuman\\b", "\\bhigh elf\\b", "\\bhalf-elf\\b", "\\btiefling\\b", "\\bfemale\\b", "\\bmale\\b", "Gortash killed", "Karlach (fed|is a vampire)", "Shadowheart defended"]
+      }
+    },
+    {
+      "id": "cond_ysolda_fr",
+      "kind": "condense",
+      "title": "Condense 4 old Ysolda memories in French, one major event",
+      "game": "skyrim_se",
+      "language": "French",
+      "name": "Ysolda",
+      "player_name": "Saria",
+      "participants": [
+        {"name": "Saria", "gender": "Female", "race": "Dark Elf", "player": true},
+        {"name": "Ysolda", "gender": "Female", "race": "Nord"}
+      ],
+      "entries": [
+        "Saria a promis à Ysolda de lui rapporter une défense de mammouth pour convaincre Ri'saad, le chef des caravanes khajiits. En échange, Ysolda lui fera vingt pour cent sur tout ce qu'elle vend.",
+        "Saria a rapporté la défense de mammouth. Ri'saad a accepté de commercer avec Ysolda, qui a remercié Saria en lui offrant une bouteille d'hydromel Black-Briar.",
+        "MIKAEL A VOLÉ LES ÉCONOMIES D'YSOLDA ET LES A PERDUES AUX DÉS. Ysolda a pleuré devant Saria et a juré de ne plus jamais adresser la parole à Mikael. Saria a promis de l'aider à reconstituer la somme.",
+        "Saria a donné trois cents septims à Ysolda pour son auberge. Ysolda a dit qu'elle donnerait à la salle commune le nom de Saria."
+      ],
+      "expect": {
+        "facts": [
+          {"label": "mammoth tusk / Ri'saad", "any": ["d[ée]fense", "Ri'saad", "caravane"]},
+          {"label": "20 % discount", "any": ["20", "vingt"]},
+          {"label": "300 septims given", "any": ["300", "trois cents"]},
+          {"label": "common room named after Saria", "any": ["salle", "nom"]}
+        ],
+        "forbidden": ["\\bnordique\\b", "elfe noire", "\\bdunmer\\b", "\\bthe\\b", "\\band\\b", "Saria a vol"],
+        "language_words": ["le", "la", "les", "de", "et", "une", "un", "pour", "qui", "elle", "a", "à"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+{name} wears {armour}.
+{name} uses {weapons}.
+{name} wears {armour} and uses {weapons}.

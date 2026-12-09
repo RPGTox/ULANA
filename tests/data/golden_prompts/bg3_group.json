@@ -1,0 +1,92 @@
+{
+  "case": "bg3_group",
+  "game": "bg3",
+  "group": true,
+  "participants": [
+    {
+      "name": "Tav",
+      "race": "Half-Elf",
+      "gender": "female",
+      "bio": "",
+      "is_player": true
+    },
+    {
+      "name": "Shadowheart",
+      "race": "Half-Elf",
+      "gender": "female",
+      "bio": "Shadowheart is a cleric of Shar."
+    },
+    {
+      "name": "Astarion",
+      "race": "High Elf",
+      "gender": "male",
+      "bio": "Astarion is a vampire spawn."
+    }
+  ],
+  "memories": {
+    "Shadowheart": [
+      "Shadowheart met Tav.",
+      "Astarion and Shadowheart argued about the tadpoles."
+    ],
+    "Astarion": [
+      "Astarion and Shadowheart argued about the tadpoles.",
+      "Astarion fed on a boar."
+    ]
+  },
+  "memory_order": [
+    "Shadowheart",
+    "Astarion"
+  ],
+  "history": [
+    {
+      "lines": [
+        {
+          "speaker": "Tav",
+          "text": "What do you two think?"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": "Astarion",
+          "text": "I think we should run."
+        },
+        {
+          "speaker": "Shadowheart",
+          "text": "For once, I agree."
+        },
+        {
+          "speaker": "Shadowheart",
+          "text": "She sighs.",
+          "narration": true
+        },
+        {
+          "speaker": "Shadowheart",
+          "text": "Let's go."
+        }
+      ]
+    }
+  ],
+  "main_text": "The following is a conversation in {location}, in the Forgotten Realms of Faerûn, between {names_w_player}.\n{lore}\nHere are the backgrounds of {names_w_player}:\n{player_description}\n{bios}\n{character_identities}\nAll they know about their plans, jobs, places and people is in these backgrounds and in their memories below.\nIf {player_name} asks about a plan or a place that is not in their backgrounds or memories, they say they don't know it.\nAnd here is what they remember. Each name refers to one single person, and only what names {player_name} happened with {player_name}.\nPut any action or description in brackets, like (draws her sword). Everything outside brackets is spoken aloud.\nSentences in CAPITAL LETTERS are major events that deeply marked those who remember them, but never speak in capital letters:\n{conversation_summaries}\nYou are tasked with providing the responses for the NPCs. Please begin your response with an indication of who you are speaking as, for example: '{name}: Good evening.'.\nPlease use your own discretion to decide who should speak in a given situation (sometimes responding with all NPCs is suitable).\n{actions}\nRemember, you can only respond as {names}. Ensure to use their full name when responding. {player_name} is someone else, so never respond as {player_name} or give {player_name}'s background to any of them.\nThe conversation takes place in {language}.",
+  "memory_variants": [
+    "Shadowheart remembers:\nShadowheart met Tav.\n\nShadowheart and Astarion remember:\nAstarion and Shadowheart argued about the tadpoles.\n\nAstarion remembers:\nAstarion fed on a boar.",
+    "Shadowheart and Astarion remember:\nAstarion and Shadowheart argued about the tadpoles.\n\nAstarion remembers:\nAstarion fed on a boar.",
+    "Astarion remembers:\nAstarion fed on a boar.",
+    ""
+  ],
+  "expected": [
+    {
+      "role": "system",
+      "content": "The following is a conversation in Faerûn, in the Forgotten Realms of Faerûn, between Tav, Shadowheart and Astarion.\n\nHere are the backgrounds of Tav, Shadowheart and Astarion:\n\nShadowheart: Shadowheart is a cleric of Shar.\nAstarion: Astarion is a vampire spawn.\nTav is a female Half-Elf. Shadowheart is a female Half-Elf. Astarion is a male High Elf.\nAll they know about their plans, jobs, places and people is in these backgrounds and in their memories below.\nIf Tav asks about a plan or a place that is not in their backgrounds or memories, they say they don't know it.\nAnd here is what they remember. Each name refers to one single person, and only what names Tav happened with Tav.\nPut any action or description in brackets, like (draws her sword). Everything outside brackets is spoken aloud.\nSentences in CAPITAL LETTERS are major events that deeply marked those who remember them, but never speak in capital letters:\nShadowheart remembers:\nShadowheart met Tav.\n\nShadowheart and Astarion remember:\nAstarion and Shadowheart argued about the tadpoles.\n\nAstarion remembers:\nAstarion fed on a boar.\nYou are tasked with providing the responses for the NPCs. Please begin your response with an indication of who you are speaking as, for example: 'Astarion: Good evening.'.\nPlease use your own discretion to decide who should speak in a given situation (sometimes responding with all NPCs is suitable).\n\nRemember, you can only respond as Shadowheart and Astarion. Ensure to use their full name when responding. Tav is someone else, so never respond as Tav or give Tav's background to any of them.\nThe conversation takes place in English."
+    },
+    {
+      "role": "user",
+      "content": "Tav: What do you two think?"
+    },
+    {
+      "role": "assistant",
+      "content": "Astarion: I think we should run. Shadowheart: For once, I agree. (She sighs.) Let's go."
+    }
+  ]
+}

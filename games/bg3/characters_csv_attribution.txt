@@ -1,0 +1,19 @@
+Character backgrounds (characters.csv) of this Baldur's Gate 3 profile
+
+Source: the character and creature articles of bg3.wiki, the unofficial Baldur's Gate 3 wiki
+(https://bg3.wiki/), retrieved in December 2026. Each row is adapted from the bg3.wiki article listed
+for it at the end of this file (https://bg3.wiki/wiki/<article title>).
+
+Changes: wiki articles were rewritten and condensed into one-paragraph third-person bios in the
+format used by ULANA; gameplay details, quest walkthroughs and mentions of the player were removed.
+
+License: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). Most bg3.wiki text
+was published before 20 July 2024 and is available only under CC BY-NC-SA 4.0, so this file,
+characters.csv and any adaptation of them (including a profile exported from ULANA with your own
+characters merged in) stay under CC BY-NC-SA 4.0: attribution required, non-commercial use only,
+adaptations shared under the same license. They are data shipped alongside ULANA, not part of
+ULANA's code license. Keep this file with the characters when you share them.
+
+Baldur's Gate 3 and its characters, names and setting belong to Larian Studios and Wizards of the
+Coast. This is unofficial fan content, not approved or endorsed by them; use it in line with
+Larian Studios' Fan Content Policy and Wizards of the Coast's Fan Content Policy.

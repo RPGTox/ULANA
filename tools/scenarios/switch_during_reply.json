@@ -1,0 +1,81 @@
+{
+  "name": "switch_during_reply",
+  "game": "generic",
+  "world": "scenario_switch",
+  "settings": {
+    "player_speaks_first": true,
+    "player_name": "Arin",
+    "switch_debounce_s": 0.5,
+    "active_actions": "none"
+  },
+  "characters": [
+    {
+      "name": "Arin",
+      "is_player": true,
+      "race": "human",
+      "gender": "male"
+    },
+    {
+      "name": "Mara",
+      "race": "elf",
+      "gender": "female"
+    }
+  ],
+  "steps": [
+    {
+      "start": [
+        "Mara"
+      ]
+    },
+    {
+      "say": "Mara, tell me a long story about your childhood in the forest, with every detail."
+    },
+    {
+      "switch": {
+        "to": "Mara"
+      }
+    },
+    {
+      "pause": 1.0
+    },
+    {
+      "wait": "player_turn"
+    },
+    {
+      "say": "What is your name?"
+    },
+    {
+      "wait": "player_turn"
+    }
+  ],
+  "checks": [
+    {
+      "never_spoken_by": "current_player"
+    },
+    {
+      "after_step": 5,
+      "speakers_only": [
+        "Arin"
+      ]
+    },
+    {
+      "after_step": 5,
+      "prompt_has": [
+        "Mara is now the one talking to you."
+      ]
+    },
+    {
+      "after_step": 6,
+      "speakers_only": [
+        "Arin"
+      ]
+    },
+    {
+      "after_step": 6,
+      "reply_mentions": [
+        "Arin"
+      ],
+      "llm": true
+    }
+  ]
+}

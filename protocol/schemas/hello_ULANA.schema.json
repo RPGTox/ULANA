@@ -1,0 +1,339 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://ulana.invalid/protocol/v1/hello_ULANA.schema.json",
+  "title": "hello_ULANA (data)",
+  "type": "object",
+  "required": [
+    "protocol",
+    "game_id",
+    "mod_version",
+    "game_session"
+  ],
+  "properties": {
+    "protocol": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "game_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "mod_version": {
+      "type": "string"
+    },
+    "game_session": {
+      "type": "string",
+      "minLength": 1
+    },
+    "process_id": {
+      "type": "integer"
+    },
+    "capabilities": {
+      "type": "object",
+      "required": [],
+      "properties": {
+        "voice_hint": {
+          "type": "boolean"
+        },
+        "player_changed": {
+          "type": "boolean"
+        },
+        "input_state": {
+          "type": "boolean"
+        },
+        "game_paused": {
+          "type": "boolean"
+        },
+        "interrupt_speech": {
+          "type": "boolean"
+        },
+        "events": {
+          "type": "array",
+          "items": {
+            "oneOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "object",
+                "required": [
+                  "kind"
+                ],
+                "properties": {
+                  "kind": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "description": {
+                    "type": "string"
+                  },
+                  "react": {
+                    "type": "boolean"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "pause": {
+          "type": "object",
+          "required": [],
+          "properties": {
+            "max_s": {
+              "type": "number"
+            }
+          }
+        },
+        "block_keys": {
+          "type": "object",
+          "required": [],
+          "properties": {
+            "max_s": {
+              "type": "number"
+            }
+          }
+        },
+        "positions": {
+          "type": "object",
+          "required": [],
+          "properties": {
+            "camera": {
+              "type": "boolean"
+            },
+            "reference": {
+              "type": "string",
+              "enum": [
+                "player",
+                "camera"
+              ]
+            }
+          }
+        },
+        "context": {
+          "oneOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "object",
+              "required": [],
+              "properties": {
+                "characters": {
+                  "type": "array",
+                  "items": {
+                    "oneOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "key"
+                        ],
+                        "properties": {
+                          "key": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "description": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                "world": {
+                  "type": "array",
+                  "items": {
+                    "oneOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "key"
+                        ],
+                        "properties": {
+                          "key": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "description": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "actions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "subtitles": {
+          "type": "object",
+          "required": [],
+          "properties": {
+            "max_chars": {
+              "type": "integer",
+              "minimum": 10
+            },
+            "player_lines": {
+              "type": "boolean"
+            }
+          }
+        },
+        "plays_audio": {
+          "type": "object",
+          "required": [],
+          "properties": {
+            "folder": {
+              "type": "string"
+            }
+          }
+        },
+        "lipsync": {
+          "type": "object",
+          "required": [
+            "formats"
+          ],
+          "properties": {
+            "formats": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "envelope",
+                  "audio",
+                  "phonemes"
+                ]
+              }
+            },
+            "prepare_ms": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "look_at": {
+          "type": "boolean"
+        },
+        "reports_saves": {
+          "type": "boolean"
+        },
+        "vanilla_lines": {
+          "type": "boolean"
+        },
+        "target_query": {
+          "type": "boolean"
+        },
+        "fullscreen_warning": {
+          "type": "boolean"
+        },
+        "nearby_npcs": {
+          "type": "boolean"
+        },
+        "notifications": {
+          "type": "boolean"
+        },
+        "external_events": {
+          "type": "boolean"
+        }
+      }
+    }
+  },
+  "definitions": {
+    "character": {
+      "type": "object",
+      "required": [
+        "name",
+        "gender"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100,
+          "pattern": "^[^\\\\/:*?\"<>|\\u0000-\\u001f]+$"
+        },
+        "gender": {
+          "type": "string",
+          "enum": [
+            "male",
+            "female",
+            "other"
+          ]
+        },
+        "unique_id": {
+          "type": "string"
+        },
+        "template_id": {
+          "type": "string"
+        },
+        "race": {
+          "type": "string"
+        },
+        "voice_hint": {
+          "type": "string"
+        },
+        "is_player": {
+          "type": "boolean"
+        },
+        "distance_m": {
+          "type": "number"
+        },
+        "context": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "key"
+            ],
+            "properties": {
+              "key": {
+                "type": "string",
+                "minLength": 1
+              },
+              "text": {
+                "type": "string"
+              },
+              "priority": {
+                "type": "integer"
+              },
+              "ttl": {
+                "type": "string",
+                "enum": [
+                  "line",
+                  "conversation"
+                ]
+              }
+            }
+          }
+        },
+        "trust": {
+          "type": "string",
+          "enum": [
+            "stranger",
+            "acquaintance",
+            "friend",
+            "close_friend",
+            "lover",
+            "enemy"
+          ]
+        }
+      }
+    }
+  }
+}

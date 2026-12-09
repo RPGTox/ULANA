@@ -1,0 +1,51 @@
+{
+  "name": "group_events",
+  "game": "bg3",
+  "world": "scenario_group_events",
+  "fresh_world": true,
+  "settings": { "player_name": "Tav", "allow_interruption": true },
+  "characters": [
+    { "name": "Tav", "is_player": true, "race": "Human", "gender": "female" }
+  ],
+  "steps": [
+    { "start": ["Shadowheart", "Astarion"] },
+    { "say": "Shadowheart, Astarion, we need to talk about the tadpoles." },
+    { "wait": "player_turn" },
+    { "add": "Gale", "reason": "Gale walks up from his tent." },
+    { "say": "Gale, join us. What do you all think we should do?" },
+    { "wait": "player_turn" },
+    { "event": "A wolf howls in the distance." },
+    { "react": "A pack of wolves attacks the camp.", "interrupt": false },
+    { "wait": "player_turn" },
+    { "remember": { "names": ["Karlach"], "text": "Karlach heard wolves attacking the camp that night." } },
+    { "remove": "Gale", "reason": "Gale died fighting the wolves.", "uppercase": true },
+    { "wait": "player_turn" },
+    { "vanilla": { "speaker": "Astarion", "text": "Well, that was unpleasant." } },
+    { "say": "We have to bury Gale. Who will help me?" },
+    { "wait": "player_turn" },
+    { "react": "" },
+    { "wait": "player_turn" },
+    { "end": "Tav left to bury Gale." },
+    { "wait": "idle", "timeout_s": 180 }
+  ],
+  "checks": [
+    { "never_spoken_by": "current_player" },
+    { "after_step": 2, "speakers_only": ["Shadowheart", "Astarion"] },
+    { "after_step": 2, "spoken_min": 1 },
+    { "after_step": 5, "prompt_has": ["Gale joins the conversation. Gale walks up from his tent.", "Tav: Gale, join us."] },
+    { "after_step": 5, "speakers_only": ["Shadowheart", "Astarion", "Gale"] },
+    { "after_step": 8, "prompt_has": ["(A wolf howls in the distance.) (A pack of wolves attacks the camp.)"] },
+    { "after_step": 8, "spoken_min": 1 },
+    { "after_step": 11, "prompt_has": ["Gale has left the conversation. Gale died fighting the wolves."] },
+    { "after_step": 11, "speakers_only": ["Shadowheart", "Astarion"] },
+    { "after_step": 11, "reply_mentions": ["Gale", "wolves", "dead", "died"], "llm": true },
+    { "after_step": 14, "prompt_has": ["Well, that was unpleasant."] },
+    { "after_step": 16, "prompt_has": ["It is up to Shadowheart and Astarion to react"] },
+    { "memory_of": "Gale", "contains": "GALE DIED FIGHTING THE WOLVES." },
+    { "memory_of": "Karlach", "contains": "Karlach heard wolves attacking the camp that night." },
+    { "memory_of": "Shadowheart", "not_empty": true },
+    { "memory_of": "Astarion", "not_empty": true },
+    { "memory_of": "Shadowheart", "contains": "Gale", "llm": true },
+    { "conversation_ended": true }
+  ]
+}

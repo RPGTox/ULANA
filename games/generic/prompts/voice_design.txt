@@ -1,0 +1,2 @@
+A {gender} voice for a {race} character in a fantasy role-playing game, described by the name "{voice_name_words}". {voice_hint} {age}
+Natural, clear speech with a distinct personality, recorded close to the microphone, no background noise, no music.

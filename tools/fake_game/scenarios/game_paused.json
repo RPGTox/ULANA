@@ -1,0 +1,167 @@
+{
+  "name": "game_paused",
+  "description": "The game (it plays the audio) is paused for 20 s in the middle of a line: ULANA's fallback timers stop, so the next line only comes after the game resumes and ends the line. Needs a working model and two lines in the greeting (two companions are added).",
+  "steps": [
+    {
+      "connect": true
+    },
+    {
+      "send": "hello_ULANA",
+      "data": {
+        "protocol": 1,
+        "game_id": "bg3",
+        "mod_version": "fake 1.0",
+        "game_session": "${session}",
+        "process_id": 0,
+        "capabilities": {
+          "player_changed": true,
+          "input_state": true,
+          "game_paused": true,
+          "events": [
+            "combat"
+          ],
+          "positions": {
+            "reference": "player"
+          },
+          "subtitles": {
+            "max_chars": 80
+          },
+          "plays_audio": {},
+          "lipsync": {
+            "formats": [
+              "envelope"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "expect": "welcome",
+      "within_ms": 5000,
+      "data": {
+        "server": "ULANA",
+        "protocol": 1
+      }
+    },
+    {
+      "send": "characters_update",
+      "data": {
+        "characters": [
+          {
+            "name": "Tav",
+            "gender": "female",
+            "is_player": true,
+            "unique_id": "tav"
+          },
+          {
+            "name": "Gale",
+            "gender": "male",
+            "is_player": false,
+            "unique_id": "gale"
+          },
+          {
+            "name": "Shadowheart",
+            "gender": "female",
+            "is_player": false,
+            "unique_id": "sh"
+          }
+        ]
+      }
+    },
+    {
+      "send": "add_character",
+      "data": {
+        "characters": [
+          {
+            "name": "Gale",
+            "gender": "male",
+            "is_player": false,
+            "unique_id": "gale"
+          },
+          {
+            "name": "Shadowheart",
+            "gender": "female",
+            "is_player": false,
+            "unique_id": "sh"
+          }
+        ],
+        "reason": "Tav waved at them."
+      }
+    },
+    {
+      "expect": "result",
+      "reply_to": "last",
+      "data": {
+        "code": "done"
+      }
+    },
+    {
+      "expect": "conversation_started"
+    },
+    {
+      "expect": "npc_line",
+      "within_ms": 90000
+    },
+    {
+      "answer_line": "line_started"
+    },
+    {
+      "send": "game_paused",
+      "data": {
+        "paused": true
+      }
+    },
+    {
+      "say": "The game is paused for 20 s in the middle of the first line: no other line may come meanwhile."
+    },
+    {
+      "expect_none": "npc_line",
+      "for_ms": 20000
+    },
+    {
+      "send": "game_paused",
+      "data": {
+        "paused": false
+      }
+    },
+    {
+      "answer_line": "line_finished"
+    },
+    {
+      "expect": "npc_line",
+      "within_ms": 60000
+    },
+    {
+      "answer_line": "line_started"
+    },
+    {
+      "wait_ms": 500
+    },
+    {
+      "answer_line": "line_finished"
+    },
+    {
+      "send": "end_conversation",
+      "data": {
+        "reason": "done talking"
+      }
+    },
+    {
+      "expect": "result",
+      "reply_to": "last",
+      "data": {
+        "code": "done"
+      }
+    },
+    {
+      "expect": "conversation_ended",
+      "within_ms": 10000
+    },
+    {
+      "send": "goodbye_ULANA",
+      "data": {
+        "reason": "scenario over"
+      }
+    }
+  ]
+}

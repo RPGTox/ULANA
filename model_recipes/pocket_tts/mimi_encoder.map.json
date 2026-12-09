@@ -1,0 +1,1523 @@
+{
+ "format": 1,
+ "graph": "mimi_encoder",
+ "output_bytes": 39283560,
+ "kept_initializers": [
+  {
+   "name": "constant_2",
+   "bytes": 8
+  },
+  {
+   "name": "constant_4",
+   "bytes": 8
+  },
+  {
+   "name": "constant_6",
+   "bytes": 8
+  },
+  {
+   "name": "constant_7",
+   "bytes": 8
+  },
+  {
+   "name": "constant_9",
+   "bytes": 8
+  },
+  {
+   "name": "constant_11",
+   "bytes": 8
+  },
+  {
+   "name": "constant_12",
+   "bytes": 8
+  },
+  {
+   "name": "constant_13",
+   "bytes": 8
+  },
+  {
+   "name": "constant_16",
+   "bytes": 8
+  },
+  {
+   "name": "constant_17",
+   "bytes": 8
+  },
+  {
+   "name": "constant_20",
+   "bytes": 8
+  },
+  {
+   "name": "constant_23",
+   "bytes": 8
+  },
+  {
+   "name": "constant_26",
+   "bytes": 8
+  },
+  {
+   "name": "constant_28",
+   "bytes": 16
+  },
+  {
+   "name": "constant_30",
+   "bytes": 8
+  },
+  {
+   "name": "constant_31",
+   "bytes": 8
+  },
+  {
+   "name": "constant_32",
+   "bytes": 8
+  },
+  {
+   "name": "constant_33",
+   "bytes": 8
+  },
+  {
+   "name": "constant_36",
+   "bytes": 8
+  },
+  {
+   "name": "constant_41",
+   "bytes": 8
+  },
+  {
+   "name": "constant_43",
+   "bytes": 8
+  },
+  {
+   "name": "constant_45",
+   "bytes": 8
+  },
+  {
+   "name": "constant_46",
+   "bytes": 8
+  },
+  {
+   "name": "constant_48",
+   "bytes": 4
+  },
+  {
+   "name": "constant_53",
+   "bytes": 8
+  },
+  {
+   "name": "constant_55",
+   "bytes": 8
+  },
+  {
+   "name": "constant_57",
+   "bytes": 8
+  },
+  {
+   "name": "constant_58",
+   "bytes": 8
+  },
+  {
+   "name": "constant_60",
+   "bytes": 4
+  },
+  {
+   "name": "constant_68",
+   "bytes": 8
+  },
+  {
+   "name": "constant_70",
+   "bytes": 8
+  },
+  {
+   "name": "constant_72",
+   "bytes": 8
+  },
+  {
+   "name": "constant_73",
+   "bytes": 8
+  },
+  {
+   "name": "constant_75",
+   "bytes": 4
+  },
+  {
+   "name": "constant_80",
+   "bytes": 8
+  },
+  {
+   "name": "constant_82",
+   "bytes": 8
+  },
+  {
+   "name": "constant_84",
+   "bytes": 8
+  },
+  {
+   "name": "constant_85",
+   "bytes": 8
+  },
+  {
+   "name": "constant_87",
+   "bytes": 4
+  },
+  {
+   "name": "constant_95",
+   "bytes": 8
+  },
+  {
+   "name": "constant_97",
+   "bytes": 8
+  },
+  {
+   "name": "constant_99",
+   "bytes": 8
+  },
+  {
+   "name": "constant_100",
+   "bytes": 8
+  },
+  {
+   "name": "constant_102",
+   "bytes": 4
+  },
+  {
+   "name": "constant_107",
+   "bytes": 8
+  },
+  {
+   "name": "constant_109",
+   "bytes": 8
+  },
+  {
+   "name": "constant_111",
+   "bytes": 8
+  },
+  {
+   "name": "constant_112",
+   "bytes": 8
+  },
+  {
+   "name": "constant_114",
+   "bytes": 4
+  },
+  {
+   "name": "constant_122",
+   "bytes": 8
+  },
+  {
+   "name": "constant_124",
+   "bytes": 8
+  },
+  {
+   "name": "constant_126",
+   "bytes": 8
+  },
+  {
+   "name": "constant_127",
+   "bytes": 8
+  },
+  {
+   "name": "constant_129",
+   "bytes": 4
+  },
+  {
+   "name": "constant_134",
+   "bytes": 8
+  },
+  {
+   "name": "constant_136",
+   "bytes": 8
+  },
+  {
+   "name": "constant_138",
+   "bytes": 8
+  },
+  {
+   "name": "constant_139",
+   "bytes": 8
+  },
+  {
+   "name": "constant_141",
+   "bytes": 4
+  },
+  {
+   "name": "constant_148",
+   "bytes": 8
+  },
+  {
+   "name": "constant_151",
+   "bytes": 8
+  },
+  {
+   "name": "constant_153",
+   "bytes": 8
+  },
+  {
+   "name": "constant_155",
+   "bytes": 8
+  },
+  {
+   "name": "constant_157",
+   "bytes": 8
+  },
+  {
+   "name": "constant_158",
+   "bytes": 8
+  },
+  {
+   "name": "constant_159",
+   "bytes": 8
+  },
+  {
+   "name": "constant_162",
+   "bytes": 24
+  },
+  {
+   "name": "constant_164",
+   "bytes": 8
+  },
+  {
+   "name": "constant_166",
+   "bytes": 8
+  },
+  {
+   "name": "constant_168",
+   "bytes": 8
+  },
+  {
+   "name": "constant_171",
+   "bytes": 8
+  },
+  {
+   "name": "constant_174",
+   "bytes": 8
+  },
+  {
+   "name": "constant_177",
+   "bytes": 8
+  },
+  {
+   "name": "constant_180",
+   "bytes": 8
+  },
+  {
+   "name": "constant_183",
+   "bytes": 8
+  },
+  {
+   "name": "constant_185",
+   "bytes": 8
+  },
+  {
+   "name": "constant_190",
+   "bytes": 4
+  },
+  {
+   "name": "constant_191",
+   "bytes": 4
+  },
+  {
+   "name": "constant_195",
+   "bytes": 4
+  },
+  {
+   "name": "constant_200",
+   "bytes": 4
+  },
+  {
+   "name": "constant_201",
+   "bytes": 4
+  },
+  {
+   "name": "constant_203",
+   "bytes": 4
+  },
+  {
+   "name": "constant_205",
+   "bytes": 24
+  },
+  {
+   "name": "constant_207",
+   "bytes": 8
+  },
+  {
+   "name": "constant_209",
+   "bytes": 8
+  },
+  {
+   "name": "constant_211",
+   "bytes": 8
+  },
+  {
+   "name": "constant_213",
+   "bytes": 8
+  },
+  {
+   "name": "constant_215",
+   "bytes": 8
+  },
+  {
+   "name": "constant_218",
+   "bytes": 8
+  },
+  {
+   "name": "constant_220",
+   "bytes": 8
+  },
+  {
+   "name": "constant_222",
+   "bytes": 8
+  },
+  {
+   "name": "constant_224",
+   "bytes": 8
+  },
+  {
+   "name": "constant_226",
+   "bytes": 8
+  },
+  {
+   "name": "constant_255",
+   "bytes": 8
+  },
+  {
+   "name": "constant_257",
+   "bytes": 8
+  },
+  {
+   "name": "constant_262",
+   "bytes": 8
+  },
+  {
+   "name": "constant_264",
+   "bytes": 8
+  },
+  {
+   "name": "constant_267",
+   "bytes": 8
+  },
+  {
+   "name": "constant_269",
+   "bytes": 8
+  },
+  {
+   "name": "constant_271",
+   "bytes": 8
+  },
+  {
+   "name": "constant_273",
+   "bytes": 8
+  },
+  {
+   "name": "constant_277",
+   "bytes": 8
+  },
+  {
+   "name": "constant_279",
+   "bytes": 8
+  },
+  {
+   "name": "constant_281",
+   "bytes": 8
+  },
+  {
+   "name": "constant_283",
+   "bytes": 8
+  },
+  {
+   "name": "constant_291",
+   "bytes": 8
+  },
+  {
+   "name": "constant_294",
+   "bytes": 8
+  },
+  {
+   "name": "constant_295",
+   "bytes": 8
+  },
+  {
+   "name": "constant_297",
+   "bytes": 16
+  },
+  {
+   "name": "constant_300",
+   "bytes": 8
+  },
+  {
+   "name": "constant_302",
+   "bytes": 8
+  },
+  {
+   "name": "constant_304",
+   "bytes": 8
+  },
+  {
+   "name": "constant_306",
+   "bytes": 8
+  },
+  {
+   "name": "constant_309",
+   "bytes": 8
+  },
+  {
+   "name": "constant_310",
+   "bytes": 8
+  },
+  {
+   "name": "constant_315",
+   "bytes": 8
+  },
+  {
+   "name": "constant_318",
+   "bytes": 8
+  },
+  {
+   "name": "constant_319",
+   "bytes": 16
+  },
+  {
+   "name": "constant_322",
+   "bytes": 8
+  },
+  {
+   "name": "constant_323",
+   "bytes": 8
+  },
+  {
+   "name": "constant_325",
+   "bytes": 16
+  },
+  {
+   "name": "constant_328",
+   "bytes": 8
+  },
+  {
+   "name": "constant_330",
+   "bytes": 8
+  },
+  {
+   "name": "constant_333",
+   "bytes": 8
+  },
+  {
+   "name": "constant_335",
+   "bytes": 8
+  },
+  {
+   "name": "constant_338",
+   "bytes": 8
+  },
+  {
+   "name": "constant_341",
+   "bytes": 8
+  },
+  {
+   "name": "constant_344",
+   "bytes": 8
+  },
+  {
+   "name": "constant_345",
+   "bytes": 8
+  },
+  {
+   "name": "constant_349",
+   "bytes": 4
+  },
+  {
+   "name": "constant_358",
+   "bytes": 4
+  },
+  {
+   "name": "constant_359",
+   "bytes": 4
+  },
+  {
+   "name": "constant_364",
+   "bytes": 4
+  },
+  {
+   "name": "constant_369",
+   "bytes": 8
+  },
+  {
+   "name": "constant_372",
+   "bytes": 8
+  },
+  {
+   "name": "constant_375",
+   "bytes": 8
+  },
+  {
+   "name": "constant_378",
+   "bytes": 8
+  },
+  {
+   "name": "constant_381",
+   "bytes": 8
+  },
+  {
+   "name": "constant_383",
+   "bytes": 8
+  },
+  {
+   "name": "constant_385",
+   "bytes": 8
+  },
+  {
+   "name": "constant_395",
+   "bytes": 4
+  },
+  {
+   "name": "constant_398",
+   "bytes": 4
+  },
+  {
+   "name": "constant_401",
+   "bytes": 4
+  },
+  {
+   "name": "constant_410",
+   "bytes": 8
+  },
+  {
+   "name": "constant_413",
+   "bytes": 8
+  },
+  {
+   "name": "constant_415",
+   "bytes": 8
+  },
+  {
+   "name": "constant_417",
+   "bytes": 8
+  },
+  {
+   "name": "constant_419",
+   "bytes": 8
+  },
+  {
+   "name": "constant_420",
+   "bytes": 8
+  },
+  {
+   "name": "constant_421",
+   "bytes": 8
+  },
+  {
+   "name": "constant_424",
+   "bytes": 24
+  },
+  {
+   "name": "constant_426",
+   "bytes": 8
+  },
+  {
+   "name": "constant_428",
+   "bytes": 8
+  },
+  {
+   "name": "constant_430",
+   "bytes": 8
+  },
+  {
+   "name": "constant_433",
+   "bytes": 8
+  },
+  {
+   "name": "constant_436",
+   "bytes": 8
+  },
+  {
+   "name": "constant_439",
+   "bytes": 8
+  },
+  {
+   "name": "constant_442",
+   "bytes": 8
+  },
+  {
+   "name": "constant_445",
+   "bytes": 8
+  },
+  {
+   "name": "constant_447",
+   "bytes": 8
+  },
+  {
+   "name": "constant_452",
+   "bytes": 4
+  },
+  {
+   "name": "constant_453",
+   "bytes": 4
+  },
+  {
+   "name": "constant_457",
+   "bytes": 4
+  },
+  {
+   "name": "constant_462",
+   "bytes": 4
+  },
+  {
+   "name": "constant_463",
+   "bytes": 4
+  },
+  {
+   "name": "constant_465",
+   "bytes": 4
+  },
+  {
+   "name": "constant_467",
+   "bytes": 24
+  },
+  {
+   "name": "constant_469",
+   "bytes": 8
+  },
+  {
+   "name": "constant_471",
+   "bytes": 8
+  },
+  {
+   "name": "constant_473",
+   "bytes": 8
+  },
+  {
+   "name": "constant_475",
+   "bytes": 8
+  },
+  {
+   "name": "constant_477",
+   "bytes": 8
+  },
+  {
+   "name": "constant_480",
+   "bytes": 8
+  },
+  {
+   "name": "constant_482",
+   "bytes": 8
+  },
+  {
+   "name": "constant_484",
+   "bytes": 8
+  },
+  {
+   "name": "constant_486",
+   "bytes": 8
+  },
+  {
+   "name": "constant_488",
+   "bytes": 8
+  },
+  {
+   "name": "constant_517",
+   "bytes": 8
+  },
+  {
+   "name": "constant_519",
+   "bytes": 8
+  },
+  {
+   "name": "constant_524",
+   "bytes": 8
+  },
+  {
+   "name": "constant_526",
+   "bytes": 8
+  },
+  {
+   "name": "constant_529",
+   "bytes": 8
+  },
+  {
+   "name": "constant_531",
+   "bytes": 8
+  },
+  {
+   "name": "constant_533",
+   "bytes": 8
+  },
+  {
+   "name": "constant_535",
+   "bytes": 8
+  },
+  {
+   "name": "constant_539",
+   "bytes": 8
+  },
+  {
+   "name": "constant_541",
+   "bytes": 8
+  },
+  {
+   "name": "constant_543",
+   "bytes": 8
+  },
+  {
+   "name": "constant_545",
+   "bytes": 8
+  },
+  {
+   "name": "constant_553",
+   "bytes": 8
+  },
+  {
+   "name": "constant_556",
+   "bytes": 8
+  },
+  {
+   "name": "constant_557",
+   "bytes": 8
+  },
+  {
+   "name": "constant_559",
+   "bytes": 16
+  },
+  {
+   "name": "constant_562",
+   "bytes": 8
+  },
+  {
+   "name": "constant_564",
+   "bytes": 8
+  },
+  {
+   "name": "constant_566",
+   "bytes": 8
+  },
+  {
+   "name": "constant_568",
+   "bytes": 8
+  },
+  {
+   "name": "constant_571",
+   "bytes": 8
+  },
+  {
+   "name": "constant_572",
+   "bytes": 8
+  },
+  {
+   "name": "constant_577",
+   "bytes": 8
+  },
+  {
+   "name": "constant_580",
+   "bytes": 8
+  },
+  {
+   "name": "constant_581",
+   "bytes": 16
+  },
+  {
+   "name": "constant_584",
+   "bytes": 8
+  },
+  {
+   "name": "constant_585",
+   "bytes": 8
+  },
+  {
+   "name": "constant_587",
+   "bytes": 16
+  },
+  {
+   "name": "constant_590",
+   "bytes": 8
+  },
+  {
+   "name": "constant_592",
+   "bytes": 8
+  },
+  {
+   "name": "constant_595",
+   "bytes": 8
+  },
+  {
+   "name": "constant_597",
+   "bytes": 8
+  },
+  {
+   "name": "constant_600",
+   "bytes": 8
+  },
+  {
+   "name": "constant_603",
+   "bytes": 8
+  },
+  {
+   "name": "constant_606",
+   "bytes": 8
+  },
+  {
+   "name": "constant_607",
+   "bytes": 8
+  },
+  {
+   "name": "constant_611",
+   "bytes": 4
+  },
+  {
+   "name": "constant_620",
+   "bytes": 4
+  },
+  {
+   "name": "constant_621",
+   "bytes": 4
+  },
+  {
+   "name": "constant_626",
+   "bytes": 4
+  },
+  {
+   "name": "constant_631",
+   "bytes": 8
+  },
+  {
+   "name": "constant_634",
+   "bytes": 8
+  },
+  {
+   "name": "constant_637",
+   "bytes": 8
+  },
+  {
+   "name": "constant_640",
+   "bytes": 8
+  },
+  {
+   "name": "constant_643",
+   "bytes": 8
+  },
+  {
+   "name": "constant_645",
+   "bytes": 8
+  },
+  {
+   "name": "constant_647",
+   "bytes": 8
+  },
+  {
+   "name": "constant_657",
+   "bytes": 4
+  },
+  {
+   "name": "constant_660",
+   "bytes": 4
+  },
+  {
+   "name": "constant_663",
+   "bytes": 4
+  },
+  {
+   "name": "constant_671",
+   "bytes": 8
+  },
+  {
+   "name": "constant_673",
+   "bytes": 8
+  },
+  {
+   "name": "constant_675",
+   "bytes": 8
+  },
+  {
+   "name": "constant_676",
+   "bytes": 8
+  },
+  {
+   "name": "constant_678",
+   "bytes": 4
+  },
+  {
+   "name": "constant_679",
+   "bytes": 8
+  },
+  {
+   "name": "constant_682",
+   "bytes": 1
+  },
+  {
+   "name": "constant_683",
+   "bytes": 8
+  },
+  {
+   "name": "constant_684",
+   "bytes": 8
+  },
+  {
+   "name": "constant_685",
+   "bytes": 8
+  },
+  {
+   "name": "constant_686",
+   "bytes": 8
+  },
+  {
+   "name": "constant_688",
+   "bytes": 24
+  },
+  {
+   "name": "constant_694",
+   "bytes": 8
+  },
+  {
+   "name": "constant_697",
+   "bytes": 8
+  },
+  {
+   "name": "constant_698",
+   "bytes": 8
+  },
+  {
+   "name": "constant_701",
+   "bytes": 8
+  },
+  {
+   "name": "constant_704",
+   "bytes": 8
+  },
+  {
+   "name": "constant_705",
+   "bytes": 8
+  },
+  {
+   "name": "constant_706",
+   "bytes": 8
+  }
+ ],
+ "holes": [
+  {
+   "name": "encoder.model.0.conv.weight",
+   "out_offset": 150026,
+   "length": 1792,
+   "tensor": "mimi.encoder.model.0.conv.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    64,
+    1,
+    7
+   ]
+  },
+  {
+   "name": "encoder.model.0.conv.bias",
+   "out_offset": 151855,
+   "length": 256,
+   "tensor": "mimi.encoder.model.0.conv.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    64
+   ]
+  },
+  {
+   "name": "encoder.model.1.block.1.conv.weight",
+   "out_offset": 152164,
+   "length": 24576,
+   "tensor": "mimi.encoder.model.1.block.1.conv.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    32,
+    64,
+    3
+   ]
+  },
+  {
+   "name": "encoder.model.1.block.1.conv.bias",
+   "out_offset": 176785,
+   "length": 128,
+   "tensor": "mimi.encoder.model.1.block.1.conv.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    32
+   ]
+  },
+  {
+   "name": "encoder.model.1.block.3.conv.weight",
+   "out_offset": 176964,
+   "length": 8192,
+   "tensor": "mimi.encoder.model.1.block.3.conv.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    64,
+    32,
+    1
+   ]
+  },
+  {
+   "name": "encoder.model.1.block.3.conv.bias",
+   "out_offset": 185201,
+   "length": 256,
+   "tensor": "mimi.encoder.model.1.block.3.conv.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    64
+   ]
+  },
+  {
+   "name": "encoder.model.3.conv.weight",
+   "out_offset": 185503,
+   "length": 262144,
+   "tensor": "mimi.encoder.model.3.conv.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    128,
+    64,
+    8
+   ]
+  },
+  {
+   "name": "encoder.model.3.conv.bias",
+   "out_offset": 447685,
+   "length": 512,
+   "tensor": "mimi.encoder.model.3.conv.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    128
+   ]
+  },
+  {
+   "name": "encoder.model.4.block.1.conv.weight",
+   "out_offset": 448251,
+   "length": 98304,
+   "tensor": "mimi.encoder.model.4.block.1.conv.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    64,
+    128,
+    3
+   ]
+  },
+  {
+   "name": "encoder.model.4.block.1.conv.bias",
+   "out_offset": 546600,
+   "length": 256,
+   "tensor": "mimi.encoder.model.4.block.1.conv.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    64
+   ]
+  },
+  {
+   "name": "encoder.model.4.block.3.conv.weight",
+   "out_offset": 546910,
+   "length": 32768,
+   "tensor": "mimi.encoder.model.4.block.3.conv.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    128,
+    64,
+    1
+   ]
+  },
+  {
+   "name": "encoder.model.4.block.3.conv.bias",
+   "out_offset": 579724,
+   "length": 512,
+   "tensor": "mimi.encoder.model.4.block.3.conv.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    128
+   ]
+  },
+  {
+   "name": "encoder.model.6.conv.weight",
+   "out_offset": 580283,
+   "length": 1310720,
+   "tensor": "mimi.encoder.model.6.conv.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    256,
+    128,
+    10
+   ]
+  },
+  {
+   "name": "encoder.model.6.conv.bias",
+   "out_offset": 1891041,
+   "length": 1024,
+   "tensor": "mimi.encoder.model.6.conv.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    256
+   ]
+  },
+  {
+   "name": "encoder.model.7.block.1.conv.weight",
+   "out_offset": 1892120,
+   "length": 393216,
+   "tensor": "mimi.encoder.model.7.block.1.conv.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    128,
+    256,
+    3
+   ]
+  },
+  {
+   "name": "encoder.model.7.block.1.conv.bias",
+   "out_offset": 2285382,
+   "length": 512,
+   "tensor": "mimi.encoder.model.7.block.1.conv.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    128
+   ]
+  },
+  {
+   "name": "encoder.model.7.block.3.conv.weight",
+   "out_offset": 2285949,
+   "length": 131072,
+   "tensor": "mimi.encoder.model.7.block.3.conv.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    256,
+    128,
+    1
+   ]
+  },
+  {
+   "name": "encoder.model.7.block.3.conv.bias",
+   "out_offset": 2417067,
+   "length": 1024,
+   "tensor": "mimi.encoder.model.7.block.3.conv.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    256
+   ]
+  },
+  {
+   "name": "encoder.model.9.conv.weight",
+   "out_offset": 2418140,
+   "length": 6291456,
+   "tensor": "mimi.encoder.model.9.conv.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512,
+    256,
+    12
+   ]
+  },
+  {
+   "name": "encoder.model.9.conv.bias",
+   "out_offset": 8709634,
+   "length": 2048,
+   "tensor": "mimi.encoder.model.9.conv.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "encoder.model.11.conv.weight",
+   "out_offset": 8711732,
+   "length": 3145728,
+   "tensor": "mimi.encoder.model.11.conv.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512,
+    512,
+    3
+   ]
+  },
+  {
+   "name": "encoder.model.11.conv.bias",
+   "out_offset": 11857499,
+   "length": 2048,
+   "tensor": "mimi.encoder.model.11.conv.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "encoder_transformer.transformer.layers.0.norm1.weight",
+   "out_offset": 11859613,
+   "length": 2048,
+   "tensor": "mimi.encoder_transformer.transformer.layers.0.norm1.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "encoder_transformer.transformer.layers.0.norm1.bias",
+   "out_offset": 11861725,
+   "length": 2048,
+   "tensor": "mimi.encoder_transformer.transformer.layers.0.norm1.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "encoder_transformer.transformer.layers.0.norm2.weight",
+   "out_offset": 11863839,
+   "length": 2048,
+   "tensor": "mimi.encoder_transformer.transformer.layers.0.norm2.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "encoder_transformer.transformer.layers.0.norm2.bias",
+   "out_offset": 11865951,
+   "length": 2048,
+   "tensor": "mimi.encoder_transformer.transformer.layers.0.norm2.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "encoder_transformer.transformer.layers.0.layer_scale_1.scale",
+   "out_offset": 11868072,
+   "length": 2048,
+   "tensor": "mimi.encoder_transformer.transformer.layers.0.layer_scale_1.scale",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "encoder_transformer.transformer.layers.0.layer_scale_2.scale",
+   "out_offset": 11870193,
+   "length": 2048,
+   "tensor": "mimi.encoder_transformer.transformer.layers.0.layer_scale_2.scale",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "encoder_transformer.transformer.layers.1.norm1.weight",
+   "out_offset": 11872307,
+   "length": 2048,
+   "tensor": "mimi.encoder_transformer.transformer.layers.1.norm1.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "encoder_transformer.transformer.layers.1.norm1.bias",
+   "out_offset": 11874419,
+   "length": 2048,
+   "tensor": "mimi.encoder_transformer.transformer.layers.1.norm1.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "encoder_transformer.transformer.layers.1.norm2.weight",
+   "out_offset": 11876533,
+   "length": 2048,
+   "tensor": "mimi.encoder_transformer.transformer.layers.1.norm2.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "encoder_transformer.transformer.layers.1.norm2.bias",
+   "out_offset": 11878645,
+   "length": 2048,
+   "tensor": "mimi.encoder_transformer.transformer.layers.1.norm2.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "encoder_transformer.transformer.layers.1.layer_scale_1.scale",
+   "out_offset": 11880766,
+   "length": 2048,
+   "tensor": "mimi.encoder_transformer.transformer.layers.1.layer_scale_1.scale",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "encoder_transformer.transformer.layers.1.layer_scale_2.scale",
+   "out_offset": 11882887,
+   "length": 2048,
+   "tensor": "mimi.encoder_transformer.transformer.layers.1.layer_scale_2.scale",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "downsample.conv.conv.weight",
+   "out_offset": 11884983,
+   "length": 2097152,
+   "tensor": "mimi.downsample.conv.conv.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    32,
+    512,
+    32
+   ]
+  },
+  {
+   "name": "onnx::MatMul_846",
+   "out_offset": 13982171,
+   "length": 3145728,
+   "tensor": "mimi.encoder_transformer.transformer.layers.0.self_attn.in_proj.weight",
+   "transform": "transpose",
+   "out_type": "f32",
+   "shape": [
+    512,
+    1536
+   ]
+  },
+  {
+   "name": "onnx::MatMul_853",
+   "out_offset": 17127933,
+   "length": 1048576,
+   "tensor": "mimi.encoder_transformer.transformer.layers.0.self_attn.out_proj.weight",
+   "transform": "transpose",
+   "out_type": "f32",
+   "shape": [
+    512,
+    512
+   ]
+  },
+  {
+   "name": "onnx::MatMul_854",
+   "out_offset": 18176545,
+   "length": 4194304,
+   "tensor": "mimi.encoder_transformer.transformer.layers.0.linear1.weight",
+   "transform": "transpose",
+   "out_type": "f32",
+   "shape": [
+    512,
+    2048
+   ]
+  },
+  {
+   "name": "onnx::MatMul_855",
+   "out_offset": 22370885,
+   "length": 4194304,
+   "tensor": "mimi.encoder_transformer.transformer.layers.0.linear2.weight",
+   "transform": "transpose",
+   "out_type": "f32",
+   "shape": [
+    2048,
+    512
+   ]
+  },
+  {
+   "name": "onnx::MatMul_856",
+   "out_offset": 26565225,
+   "length": 3145728,
+   "tensor": "mimi.encoder_transformer.transformer.layers.1.self_attn.in_proj.weight",
+   "transform": "transpose",
+   "out_type": "f32",
+   "shape": [
+    512,
+    1536
+   ]
+  },
+  {
+   "name": "onnx::MatMul_863",
+   "out_offset": 29710987,
+   "length": 1048576,
+   "tensor": "mimi.encoder_transformer.transformer.layers.1.self_attn.out_proj.weight",
+   "transform": "transpose",
+   "out_type": "f32",
+   "shape": [
+    512,
+    512
+   ]
+  },
+  {
+   "name": "onnx::MatMul_864",
+   "out_offset": 30759599,
+   "length": 4194304,
+   "tensor": "mimi.encoder_transformer.transformer.layers.1.linear1.weight",
+   "transform": "transpose",
+   "out_type": "f32",
+   "shape": [
+    512,
+    2048
+   ]
+  },
+  {
+   "name": "onnx::MatMul_865",
+   "out_offset": 34953939,
+   "length": 4194304,
+   "tensor": "mimi.encoder_transformer.transformer.layers.1.linear2.weight",
+   "transform": "transpose",
+   "out_type": "f32",
+   "shape": [
+    2048,
+    512
+   ]
+  },
+  {
+   "name": "onnx::MatMul_872",
+   "out_offset": 39148276,
+   "length": 131072,
+   "tensor": "flow_lm.speaker_proj_weight",
+   "transform": "transpose",
+   "out_type": "f32",
+   "shape": [
+    32,
+    1024
+   ]
+  },
+  {
+   "name": "onnx::Concat_873",
+   "out_offset": 39279381,
+   "length": 4096,
+   "tensor": "flow_lm.bos_before_voice",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1,
+    1,
+    1024
+   ]
+  }
+ ]
+}

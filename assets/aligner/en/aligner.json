@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "language": "en",
+  "phoneset": "arpabet",
+  "sample_rate": 16000,
+  "espeak_voice": "en-us",
+  "source": "PocketSphinx 5.1.1 (github.com/cmusphinx/pocketsphinx): model/en-us/en-us (acoustic) and cmudict-en-us.dict",
+  "license": "Acoustic model: BSD-style, Copyright (c) 2015 Alpha Cephei Inc. (acoustic/README). Dictionary: BSD-style, Copyright (C) 1993-2015 Carnegie Mellon University (CMU Pronouncing Dictionary). ipa_map.tsv and visemes.tsv: ULANA, AGPL-3.0.",
+  "phone_pass": false,
+  "sphinx": {
+    "remove_noise": false,
+    "ds": 2,
+    "topn": 2,
+    "maxhmmpf": 3000
+  }
+}

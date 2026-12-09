@@ -1,0 +1,44 @@
+{
+  "name": "mod_settings_change",
+  "description": "V8: a mod with settings connects; change one of them in the Game Mod tab within 3 minutes.",
+  "steps": [
+    {
+      "connect": true
+    },
+    {
+      "send": "hello_ULANA",
+      "data": {
+        "protocol": 1,
+        "game_id": "v8_mod_test",
+        "mod_version": "fake 1.0",
+        "game_session": "${session}",
+        "capabilities": {
+          "events": [
+            "combat",
+            "item"
+          ]
+        }
+      }
+    },
+    {
+      "expect": "welcome",
+      "within_ms": 5000,
+      "data": {
+        "mod_settings": {}
+      }
+    },
+    {
+      "expect": "settings_changed",
+      "within_ms": 180000,
+      "data": {
+        "mod_settings": {}
+      }
+    },
+    {
+      "send": "goodbye_ULANA",
+      "data": {
+        "reason": "V8 over"
+      }
+    }
+  ]
+}

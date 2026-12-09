@@ -1,0 +1,43 @@
+{
+  "format": 1,
+  "id": "v8_mod_test",
+  "display_name": "V8 Mod Test",
+  "game_mod": true,
+  "mod_settings": [
+    {
+      "id": "talk_spell",
+      "type": "bool",
+      "label": "Talk spell",
+      "description": "Give the player the Talk spell.",
+      "default": true
+    },
+    {
+      "id": "gather_radius_m",
+      "type": "float",
+      "label": "Gather radius (m)",
+      "description": "How far Gather looks for companions.",
+      "default": 15.0,
+      "min": 1.0,
+      "max": 100.0,
+      "step": 1.0
+    },
+    {
+      "id": "target_mode",
+      "type": "choice",
+      "label": "Target",
+      "description": "How the mod picks the NPC you talk to.",
+      "default": "hover",
+      "options": [
+        "hover",
+        "selection"
+      ]
+    },
+    {
+      "id": "add_key",
+      "type": "key",
+      "label": "Add to Conversation",
+      "description": "Start a conversation with the target, or bring them into the current one.",
+      "default": ""
+    }
+  ]
+}

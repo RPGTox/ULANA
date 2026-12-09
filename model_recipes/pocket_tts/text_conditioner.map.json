@@ -1,0 +1,20 @@
+{
+ "format": 1,
+ "graph": "text_conditioner",
+ "output_bytes": 16388310,
+ "kept_initializers": [],
+ "holes": [
+  {
+   "name": "embed.weight",
+   "out_offset": 130,
+   "length": 16388096,
+   "tensor": "flow_lm.conditioner.embed.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    4001,
+    1024
+   ]
+  }
+ ]
+}

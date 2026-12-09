@@ -1,0 +1,1 @@
+{new_player} steps in and now speaks with {names}.

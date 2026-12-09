@@ -1,0 +1,223 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://ulana.invalid/protocol/v1/welcome.schema.json",
+  "title": "welcome (data)",
+  "type": "object",
+  "required": [
+    "server",
+    "protocol",
+    "heartbeat_s",
+    "timeout_s"
+  ],
+  "properties": {
+    "server": {
+      "const": "ULANA"
+    },
+    "ulana_version": {
+      "type": "string"
+    },
+    "protocol": {
+      "type": "integer"
+    },
+    "heartbeat_s": {
+      "type": "number"
+    },
+    "timeout_s": {
+      "type": "number"
+    },
+    "poll_ms": {
+      "type": "object",
+      "required": [
+        "active",
+        "idle"
+      ],
+      "properties": {
+        "active": {
+          "type": "integer"
+        },
+        "idle": {
+          "type": "integer"
+        }
+      }
+    },
+    "batch_ms": {
+      "type": "integer"
+    },
+    "enabled_actions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "tracked_events": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "boolean"
+      }
+    },
+    "pause_policy": {
+      "type": "string",
+      "enum": [
+        "never",
+        "while_typing",
+        "while_talking",
+        "whole_turn"
+      ]
+    },
+    "block_keys": {
+      "type": "boolean"
+    },
+    "line_limits": {
+      "type": "object",
+      "required": [],
+      "properties": {
+        "max_chars": {
+          "type": "integer"
+        }
+      }
+    },
+    "game_subtitles": {
+      "type": "string",
+      "enum": [
+        "game_only",
+        "overlay_only",
+        "both"
+      ]
+    },
+    "mod_settings": {
+      "type": "object"
+    },
+    "nearby_npcs": {
+      "type": "object",
+      "required": [],
+      "properties": {
+        "npcs": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 50
+        },
+        "interval_s": {
+          "type": "number",
+          "minimum": 1
+        },
+        "radius_m": {
+          "type": "number",
+          "minimum": 1
+        }
+      }
+    },
+    "external_events": {
+      "type": "boolean"
+    },
+    "character_context": {
+      "type": "object",
+      "required": [],
+      "properties": {
+        "player": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "boolean"
+          }
+        },
+        "npcs": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "world_context": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "boolean"
+      }
+    },
+    "switch_debounce_s": {
+      "type": "number",
+      "minimum": 0
+    }
+  },
+  "definitions": {
+    "character": {
+      "type": "object",
+      "required": [
+        "name",
+        "gender"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100,
+          "pattern": "^[^\\\\/:*?\"<>|\\u0000-\\u001f]+$"
+        },
+        "gender": {
+          "type": "string",
+          "enum": [
+            "male",
+            "female",
+            "other"
+          ]
+        },
+        "unique_id": {
+          "type": "string"
+        },
+        "template_id": {
+          "type": "string"
+        },
+        "race": {
+          "type": "string"
+        },
+        "voice_hint": {
+          "type": "string"
+        },
+        "is_player": {
+          "type": "boolean"
+        },
+        "distance_m": {
+          "type": "number"
+        },
+        "context": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "key"
+            ],
+            "properties": {
+              "key": {
+                "type": "string",
+                "minLength": 1
+              },
+              "text": {
+                "type": "string"
+              },
+              "priority": {
+                "type": "integer"
+              },
+              "ttl": {
+                "type": "string",
+                "enum": [
+                  "line",
+                  "conversation"
+                ]
+              }
+            }
+          }
+        },
+        "trust": {
+          "type": "string",
+          "enum": [
+            "stranger",
+            "acquaintance",
+            "friend",
+            "close_friend",
+            "lover",
+            "enemy"
+          ]
+        }
+      }
+    }
+  }
+}

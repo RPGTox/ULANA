@@ -1,0 +1,13 @@
+{
+  "identifier": "stop_following",
+  "name": "Stop following",
+  "key": "StopFollowing",
+  "description": "The character stops following the player and goes back to their own business.",
+  "prompt": "- {key}: {name} stops following {player_name}, when asked to or when choosing to part ways. Example: '{key}: I will wait for you here.'",
+  "info_text": "The NPC stops following the player",
+  "is_interrupting": false,
+  "one_on_one": true,
+  "multi_npc": false,
+  "radiant": false,
+  "builtin": false
+}

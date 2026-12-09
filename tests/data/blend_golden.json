@@ -1,0 +1,8 @@
+{
+  "FemaleElfHaughty/en": "en:bf_alice=0.505,bf_lily=0.495,",
+  "FemaleOrc/de": "en:bf_emma=0.374,af_jessica=0.190,af_bella=0.436,|english_presets",
+  "Gale/it": "it:im_nicola=0.741,am_michael=0.259,|english_presets",
+  "MaleDefault/fr": "fr:ff_siwis=0.389,bm_lewis=0.243,am_puck=0.368,|other_gender|english_presets",
+  "MaleNordGruff/en": "en:am_puck=0.460,am_echo=0.347,bm_george=0.193,",
+  "Narrator/en": "en:af_river=0.281,bf_emma=0.374,af_sky=0.344,"
+}

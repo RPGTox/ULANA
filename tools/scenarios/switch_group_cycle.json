@@ -1,0 +1,176 @@
+{
+  "name": "switch_group_cycle",
+  "game": "generic",
+  "world": "scenario_switch",
+  "settings": {
+    "player_name": "Arin",
+    "switch_debounce_s": 1.0,
+    "active_actions": "none"
+  },
+  "characters": [
+    {
+      "name": "Arin",
+      "is_player": true,
+      "race": "human",
+      "gender": "male"
+    },
+    {
+      "name": "Mara",
+      "race": "elf",
+      "gender": "female"
+    },
+    {
+      "name": "Doran",
+      "race": "dwarf",
+      "gender": "male"
+    }
+  ],
+  "steps": [
+    {
+      "start": [
+        "Mara",
+        "Doran"
+      ]
+    },
+    {
+      "say": "Mara, Doran, what is the plan for tonight?"
+    },
+    {
+      "wait": "player_turn"
+    },
+    {
+      "switch": {
+        "to": "Mara"
+      }
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "wait": "player_turn"
+    },
+    {
+      "say": "Who am I?"
+    },
+    {
+      "wait": "player_turn"
+    },
+    {
+      "switch": {
+        "to": "Doran"
+      }
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "wait": "player_turn"
+    },
+    {
+      "say": "Who am I now?"
+    },
+    {
+      "wait": "player_turn"
+    },
+    {
+      "switch": {
+        "to": "Arin"
+      }
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "wait": "player_turn"
+    },
+    {
+      "say": "And now, who am I?"
+    },
+    {
+      "wait": "player_turn"
+    }
+  ],
+  "checks": [
+    {
+      "never_spoken_by": "current_player"
+    },
+    {
+      "after_step": 7,
+      "speakers_only": [
+        "Arin",
+        "Doran"
+      ]
+    },
+    {
+      "after_step": 7,
+      "prompt_has": [
+        "Mara is someone else"
+      ]
+    },
+    {
+      "after_step": 7,
+      "prompt_has_no": [
+        "Arin is someone else"
+      ]
+    },
+    {
+      "after_step": 7,
+      "reply_mentions": [
+        "Mara"
+      ],
+      "llm": true
+    },
+    {
+      "after_step": 12,
+      "speakers_only": [
+        "Arin",
+        "Mara"
+      ]
+    },
+    {
+      "after_step": 12,
+      "prompt_has": [
+        "Doran is someone else"
+      ]
+    },
+    {
+      "after_step": 12,
+      "prompt_has_no": [
+        "Mara is someone else"
+      ]
+    },
+    {
+      "after_step": 12,
+      "reply_mentions": [
+        "Doran"
+      ],
+      "llm": true
+    },
+    {
+      "after_step": 17,
+      "speakers_only": [
+        "Mara",
+        "Doran"
+      ]
+    },
+    {
+      "after_step": 17,
+      "prompt_has": [
+        "Arin is someone else"
+      ]
+    },
+    {
+      "after_step": 17,
+      "prompt_has_no": [
+        "Doran is someone else"
+      ]
+    },
+    {
+      "after_step": 17,
+      "reply_mentions": [
+        "Arin"
+      ],
+      "llm": true
+    }
+  ]
+}

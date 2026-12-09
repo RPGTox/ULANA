@@ -1,0 +1,1 @@
+{name} has left the conversation. {reason}

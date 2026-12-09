@@ -1,0 +1,1067 @@
+{
+ "format": 1,
+ "graph": "flow_lm_flow",
+ "output_bytes": 39081891,
+ "kept_initializers": [
+  {
+   "name": "constant_12",
+   "bytes": 8
+  },
+  {
+   "name": "constant_20",
+   "bytes": 4
+  },
+  {
+   "name": "constant_23",
+   "bytes": 4
+  },
+  {
+   "name": "constant_26",
+   "bytes": 4
+  },
+  {
+   "name": "constant_40",
+   "bytes": 8
+  },
+  {
+   "name": "constant_48",
+   "bytes": 4
+  },
+  {
+   "name": "constant_51",
+   "bytes": 4
+  },
+  {
+   "name": "constant_54",
+   "bytes": 4
+  },
+  {
+   "name": "constant_59",
+   "bytes": 4
+  },
+  {
+   "name": "constant_68",
+   "bytes": 8
+  },
+  {
+   "name": "constant_70",
+   "bytes": 8
+  },
+  {
+   "name": "constant_71",
+   "bytes": 8
+  },
+  {
+   "name": "constant_73",
+   "bytes": 8
+  },
+  {
+   "name": "constant_75",
+   "bytes": 8
+  },
+  {
+   "name": "constant_78",
+   "bytes": 8
+  },
+  {
+   "name": "constant_81",
+   "bytes": 8
+  },
+  {
+   "name": "constant_90",
+   "bytes": 4
+  },
+  {
+   "name": "constant_96",
+   "bytes": 4
+  },
+  {
+   "name": "constant_108",
+   "bytes": 8
+  },
+  {
+   "name": "constant_110",
+   "bytes": 8
+  },
+  {
+   "name": "constant_111",
+   "bytes": 8
+  },
+  {
+   "name": "constant_113",
+   "bytes": 8
+  },
+  {
+   "name": "constant_115",
+   "bytes": 8
+  },
+  {
+   "name": "constant_118",
+   "bytes": 8
+  },
+  {
+   "name": "constant_121",
+   "bytes": 8
+  },
+  {
+   "name": "constant_130",
+   "bytes": 4
+  },
+  {
+   "name": "constant_136",
+   "bytes": 4
+  },
+  {
+   "name": "constant_148",
+   "bytes": 8
+  },
+  {
+   "name": "constant_150",
+   "bytes": 8
+  },
+  {
+   "name": "constant_151",
+   "bytes": 8
+  },
+  {
+   "name": "constant_153",
+   "bytes": 8
+  },
+  {
+   "name": "constant_155",
+   "bytes": 8
+  },
+  {
+   "name": "constant_158",
+   "bytes": 8
+  },
+  {
+   "name": "constant_161",
+   "bytes": 8
+  },
+  {
+   "name": "constant_170",
+   "bytes": 4
+  },
+  {
+   "name": "constant_176",
+   "bytes": 4
+  },
+  {
+   "name": "constant_188",
+   "bytes": 8
+  },
+  {
+   "name": "constant_190",
+   "bytes": 8
+  },
+  {
+   "name": "constant_191",
+   "bytes": 8
+  },
+  {
+   "name": "constant_193",
+   "bytes": 8
+  },
+  {
+   "name": "constant_195",
+   "bytes": 8
+  },
+  {
+   "name": "constant_198",
+   "bytes": 8
+  },
+  {
+   "name": "constant_201",
+   "bytes": 8
+  },
+  {
+   "name": "constant_210",
+   "bytes": 4
+  },
+  {
+   "name": "constant_216",
+   "bytes": 4
+  },
+  {
+   "name": "constant_228",
+   "bytes": 8
+  },
+  {
+   "name": "constant_230",
+   "bytes": 8
+  },
+  {
+   "name": "constant_231",
+   "bytes": 8
+  },
+  {
+   "name": "constant_233",
+   "bytes": 8
+  },
+  {
+   "name": "constant_235",
+   "bytes": 8
+  },
+  {
+   "name": "constant_238",
+   "bytes": 8
+  },
+  {
+   "name": "constant_241",
+   "bytes": 8
+  },
+  {
+   "name": "constant_250",
+   "bytes": 4
+  },
+  {
+   "name": "constant_256",
+   "bytes": 4
+  },
+  {
+   "name": "constant_268",
+   "bytes": 8
+  },
+  {
+   "name": "constant_270",
+   "bytes": 8
+  },
+  {
+   "name": "constant_271",
+   "bytes": 8
+  },
+  {
+   "name": "constant_273",
+   "bytes": 8
+  },
+  {
+   "name": "constant_275",
+   "bytes": 8
+  },
+  {
+   "name": "constant_278",
+   "bytes": 8
+  },
+  {
+   "name": "constant_281",
+   "bytes": 8
+  },
+  {
+   "name": "constant_290",
+   "bytes": 4
+  },
+  {
+   "name": "constant_296",
+   "bytes": 4
+  },
+  {
+   "name": "constant_308",
+   "bytes": 8
+  },
+  {
+   "name": "constant_310",
+   "bytes": 8
+  },
+  {
+   "name": "constant_311",
+   "bytes": 8
+  },
+  {
+   "name": "constant_313",
+   "bytes": 8
+  },
+  {
+   "name": "constant_315",
+   "bytes": 8
+  },
+  {
+   "name": "constant_318",
+   "bytes": 8
+  },
+  {
+   "name": "constant_327",
+   "bytes": 4
+  },
+  {
+   "name": "constant_331",
+   "bytes": 4
+  }
+ ],
+ "holes": [
+  {
+   "name": "te0_lin1_weight",
+   "out_offset": 43105,
+   "length": 524288,
+   "tensor": "flow_lm.flow_net.time_embed.0.mlp.0.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512,
+    256
+   ]
+  },
+  {
+   "name": "te0_lin1_bias",
+   "out_offset": 567419,
+   "length": 2048,
+   "tensor": "flow_lm.flow_net.time_embed.0.mlp.0.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "te0_lin2_weight",
+   "out_offset": 569500,
+   "length": 1048576,
+   "tensor": "flow_lm.flow_net.time_embed.0.mlp.2.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512,
+    512
+   ]
+  },
+  {
+   "name": "te0_lin2_bias",
+   "out_offset": 1618102,
+   "length": 2048,
+   "tensor": "flow_lm.flow_net.time_embed.0.mlp.2.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "te0_rms_alpha",
+   "out_offset": 1620176,
+   "length": 2048,
+   "tensor": "flow_lm.flow_net.time_embed.0.mlp.3.alpha",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "te0_freqs",
+   "out_offset": 1622246,
+   "length": 512,
+   "tensor": "flow_lm.flow_net.time_embed.0.freqs",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    128
+   ]
+  },
+  {
+   "name": "te1_lin1_weight",
+   "out_offset": 1622791,
+   "length": 524288,
+   "tensor": "flow_lm.flow_net.time_embed.1.mlp.0.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512,
+    256
+   ]
+  },
+  {
+   "name": "te1_lin1_bias",
+   "out_offset": 2147105,
+   "length": 2048,
+   "tensor": "flow_lm.flow_net.time_embed.1.mlp.0.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "te1_lin2_weight",
+   "out_offset": 2149186,
+   "length": 1048576,
+   "tensor": "flow_lm.flow_net.time_embed.1.mlp.2.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512,
+    512
+   ]
+  },
+  {
+   "name": "te1_lin2_bias",
+   "out_offset": 3197788,
+   "length": 2048,
+   "tensor": "flow_lm.flow_net.time_embed.1.mlp.2.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "te1_rms_alpha",
+   "out_offset": 3199862,
+   "length": 2048,
+   "tensor": "flow_lm.flow_net.time_embed.1.mlp.3.alpha",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "cond_embed.bias",
+   "out_offset": 3201938,
+   "length": 2048,
+   "tensor": "flow_lm.flow_net.cond_embed.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "input_proj.weight",
+   "out_offset": 3204020,
+   "length": 65536,
+   "tensor": "flow_lm.flow_net.input_proj.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512,
+    32
+   ]
+  },
+  {
+   "name": "input_proj.bias",
+   "out_offset": 3269584,
+   "length": 2048,
+   "tensor": "flow_lm.flow_net.input_proj.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.0.in_ln.weight",
+   "out_offset": 3271670,
+   "length": 2048,
+   "tensor": "flow_lm.flow_net.res_blocks.0.in_ln.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.0.in_ln.bias",
+   "out_offset": 3273754,
+   "length": 2048,
+   "tensor": "flow_lm.flow_net.res_blocks.0.in_ln.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.0.mlp.0.weight",
+   "out_offset": 3275845,
+   "length": 1048576,
+   "tensor": "flow_lm.flow_net.res_blocks.0.mlp.0.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512,
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.0.mlp.0.bias",
+   "out_offset": 4324457,
+   "length": 2048,
+   "tensor": "flow_lm.flow_net.res_blocks.0.mlp.0.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.0.mlp.2.weight",
+   "out_offset": 4326548,
+   "length": 1048576,
+   "tensor": "flow_lm.flow_net.res_blocks.0.mlp.2.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512,
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.0.mlp.2.bias",
+   "out_offset": 5375160,
+   "length": 2048,
+   "tensor": "flow_lm.flow_net.res_blocks.0.mlp.2.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.0.adaLN_modulation.1.weight",
+   "out_offset": 5377266,
+   "length": 3145728,
+   "tensor": "flow_lm.flow_net.res_blocks.0.adaLN_modulation.1.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1536,
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.0.adaLN_modulation.1.bias",
+   "out_offset": 8523043,
+   "length": 6144,
+   "tensor": "flow_lm.flow_net.res_blocks.0.adaLN_modulation.1.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1536
+   ]
+  },
+  {
+   "name": "res_blocks.1.in_ln.weight",
+   "out_offset": 8529225,
+   "length": 2048,
+   "tensor": "flow_lm.flow_net.res_blocks.1.in_ln.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.1.in_ln.bias",
+   "out_offset": 8531309,
+   "length": 2048,
+   "tensor": "flow_lm.flow_net.res_blocks.1.in_ln.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.1.mlp.0.weight",
+   "out_offset": 8533400,
+   "length": 1048576,
+   "tensor": "flow_lm.flow_net.res_blocks.1.mlp.0.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512,
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.1.mlp.0.bias",
+   "out_offset": 9582012,
+   "length": 2048,
+   "tensor": "flow_lm.flow_net.res_blocks.1.mlp.0.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.1.mlp.2.weight",
+   "out_offset": 9584103,
+   "length": 1048576,
+   "tensor": "flow_lm.flow_net.res_blocks.1.mlp.2.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512,
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.1.mlp.2.bias",
+   "out_offset": 10632715,
+   "length": 2048,
+   "tensor": "flow_lm.flow_net.res_blocks.1.mlp.2.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.1.adaLN_modulation.1.weight",
+   "out_offset": 10634821,
+   "length": 3145728,
+   "tensor": "flow_lm.flow_net.res_blocks.1.adaLN_modulation.1.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1536,
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.1.adaLN_modulation.1.bias",
+   "out_offset": 13780598,
+   "length": 6144,
+   "tensor": "flow_lm.flow_net.res_blocks.1.adaLN_modulation.1.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1536
+   ]
+  },
+  {
+   "name": "res_blocks.2.in_ln.weight",
+   "out_offset": 13786780,
+   "length": 2048,
+   "tensor": "flow_lm.flow_net.res_blocks.2.in_ln.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.2.in_ln.bias",
+   "out_offset": 13788864,
+   "length": 2048,
+   "tensor": "flow_lm.flow_net.res_blocks.2.in_ln.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.2.mlp.0.weight",
+   "out_offset": 13790955,
+   "length": 1048576,
+   "tensor": "flow_lm.flow_net.res_blocks.2.mlp.0.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512,
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.2.mlp.0.bias",
+   "out_offset": 14839567,
+   "length": 2048,
+   "tensor": "flow_lm.flow_net.res_blocks.2.mlp.0.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.2.mlp.2.weight",
+   "out_offset": 14841658,
+   "length": 1048576,
+   "tensor": "flow_lm.flow_net.res_blocks.2.mlp.2.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512,
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.2.mlp.2.bias",
+   "out_offset": 15890270,
+   "length": 2048,
+   "tensor": "flow_lm.flow_net.res_blocks.2.mlp.2.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.2.adaLN_modulation.1.weight",
+   "out_offset": 15892376,
+   "length": 3145728,
+   "tensor": "flow_lm.flow_net.res_blocks.2.adaLN_modulation.1.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1536,
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.2.adaLN_modulation.1.bias",
+   "out_offset": 19038153,
+   "length": 6144,
+   "tensor": "flow_lm.flow_net.res_blocks.2.adaLN_modulation.1.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1536
+   ]
+  },
+  {
+   "name": "res_blocks.3.in_ln.weight",
+   "out_offset": 19044335,
+   "length": 2048,
+   "tensor": "flow_lm.flow_net.res_blocks.3.in_ln.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.3.in_ln.bias",
+   "out_offset": 19046419,
+   "length": 2048,
+   "tensor": "flow_lm.flow_net.res_blocks.3.in_ln.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.3.mlp.0.weight",
+   "out_offset": 19048510,
+   "length": 1048576,
+   "tensor": "flow_lm.flow_net.res_blocks.3.mlp.0.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512,
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.3.mlp.0.bias",
+   "out_offset": 20097122,
+   "length": 2048,
+   "tensor": "flow_lm.flow_net.res_blocks.3.mlp.0.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.3.mlp.2.weight",
+   "out_offset": 20099213,
+   "length": 1048576,
+   "tensor": "flow_lm.flow_net.res_blocks.3.mlp.2.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512,
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.3.mlp.2.bias",
+   "out_offset": 21147825,
+   "length": 2048,
+   "tensor": "flow_lm.flow_net.res_blocks.3.mlp.2.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.3.adaLN_modulation.1.weight",
+   "out_offset": 21149931,
+   "length": 3145728,
+   "tensor": "flow_lm.flow_net.res_blocks.3.adaLN_modulation.1.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1536,
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.3.adaLN_modulation.1.bias",
+   "out_offset": 24295708,
+   "length": 6144,
+   "tensor": "flow_lm.flow_net.res_blocks.3.adaLN_modulation.1.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1536
+   ]
+  },
+  {
+   "name": "res_blocks.4.in_ln.weight",
+   "out_offset": 24301890,
+   "length": 2048,
+   "tensor": "flow_lm.flow_net.res_blocks.4.in_ln.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.4.in_ln.bias",
+   "out_offset": 24303974,
+   "length": 2048,
+   "tensor": "flow_lm.flow_net.res_blocks.4.in_ln.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.4.mlp.0.weight",
+   "out_offset": 24306065,
+   "length": 1048576,
+   "tensor": "flow_lm.flow_net.res_blocks.4.mlp.0.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512,
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.4.mlp.0.bias",
+   "out_offset": 25354677,
+   "length": 2048,
+   "tensor": "flow_lm.flow_net.res_blocks.4.mlp.0.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.4.mlp.2.weight",
+   "out_offset": 25356768,
+   "length": 1048576,
+   "tensor": "flow_lm.flow_net.res_blocks.4.mlp.2.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512,
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.4.mlp.2.bias",
+   "out_offset": 26405380,
+   "length": 2048,
+   "tensor": "flow_lm.flow_net.res_blocks.4.mlp.2.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.4.adaLN_modulation.1.weight",
+   "out_offset": 26407486,
+   "length": 3145728,
+   "tensor": "flow_lm.flow_net.res_blocks.4.adaLN_modulation.1.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1536,
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.4.adaLN_modulation.1.bias",
+   "out_offset": 29553263,
+   "length": 6144,
+   "tensor": "flow_lm.flow_net.res_blocks.4.adaLN_modulation.1.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1536
+   ]
+  },
+  {
+   "name": "res_blocks.5.in_ln.weight",
+   "out_offset": 29559445,
+   "length": 2048,
+   "tensor": "flow_lm.flow_net.res_blocks.5.in_ln.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.5.in_ln.bias",
+   "out_offset": 29561529,
+   "length": 2048,
+   "tensor": "flow_lm.flow_net.res_blocks.5.in_ln.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.5.mlp.0.weight",
+   "out_offset": 29563620,
+   "length": 1048576,
+   "tensor": "flow_lm.flow_net.res_blocks.5.mlp.0.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512,
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.5.mlp.0.bias",
+   "out_offset": 30612232,
+   "length": 2048,
+   "tensor": "flow_lm.flow_net.res_blocks.5.mlp.0.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.5.mlp.2.weight",
+   "out_offset": 30614323,
+   "length": 1048576,
+   "tensor": "flow_lm.flow_net.res_blocks.5.mlp.2.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512,
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.5.mlp.2.bias",
+   "out_offset": 31662935,
+   "length": 2048,
+   "tensor": "flow_lm.flow_net.res_blocks.5.mlp.2.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.5.adaLN_modulation.1.weight",
+   "out_offset": 31665041,
+   "length": 3145728,
+   "tensor": "flow_lm.flow_net.res_blocks.5.adaLN_modulation.1.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1536,
+    512
+   ]
+  },
+  {
+   "name": "res_blocks.5.adaLN_modulation.1.bias",
+   "out_offset": 34810818,
+   "length": 6144,
+   "tensor": "flow_lm.flow_net.res_blocks.5.adaLN_modulation.1.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1536
+   ]
+  },
+  {
+   "name": "final_layer.linear.weight",
+   "out_offset": 34817004,
+   "length": 65536,
+   "tensor": "flow_lm.flow_net.final_layer.linear.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    32,
+    512
+   ]
+  },
+  {
+   "name": "final_layer.linear.bias",
+   "out_offset": 34882575,
+   "length": 128,
+   "tensor": "flow_lm.flow_net.final_layer.linear.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    32
+   ]
+  },
+  {
+   "name": "final_layer.adaLN_modulation.1.weight",
+   "out_offset": 34882760,
+   "length": 2097152,
+   "tensor": "flow_lm.flow_net.final_layer.adaLN_modulation.1.weight",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1024,
+    512
+   ]
+  },
+  {
+   "name": "final_layer.adaLN_modulation.1.bias",
+   "out_offset": 36979960,
+   "length": 4096,
+   "tensor": "flow_lm.flow_net.final_layer.adaLN_modulation.1.bias",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    1024
+   ]
+  },
+  {
+   "name": "onnx::MatMul_408",
+   "out_offset": 36984092,
+   "length": 2097152,
+   "tensor": "flow_lm.flow_net.cond_embed.weight",
+   "transform": "transpose",
+   "out_type": "f32",
+   "shape": [
+    1024,
+    512
+   ]
+  },
+  {
+   "name": "te1_freqs",
+   "out_offset": 39081266,
+   "length": 512,
+   "tensor": "flow_lm.flow_net.time_embed.0.freqs",
+   "transform": "copy",
+   "out_type": "f32",
+   "shape": [
+    128
+   ]
+  }
+ ]
+}

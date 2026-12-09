@@ -1,0 +1,13 @@
+{
+  "identifier": "forgiven",
+  "name": "Forgiven",
+  "key": "Forgiven",
+  "description": "The player made up with the character.",
+  "prompt": "- {key}: {player_name} takes back their words, or the fight ends. Example: '{key}: Very well, I forgive you.'",
+  "info_text": "The player made up with the NPC",
+  "is_interrupting": false,
+  "one_on_one": true,
+  "multi_npc": false,
+  "radiant": false,
+  "builtin": false
+}

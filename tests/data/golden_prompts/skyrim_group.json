@@ -1,0 +1,90 @@
+{
+  "case": "skyrim_group",
+  "game": "skyrim_se",
+  "group": true,
+  "participants": [
+    {
+      "name": "Lydia",
+      "race": "Nord",
+      "gender": "female",
+      "bio": "Lydia is a housecarl of Whiterun."
+    },
+    {
+      "name": "Dragonborn",
+      "race": "Nord",
+      "gender": "male",
+      "bio": "",
+      "is_player": true
+    },
+    {
+      "name": "Farengar Secret-Fire",
+      "race": "Nord",
+      "gender": "male",
+      "bio": "Farengar is the court wizard."
+    }
+  ],
+  "memories": {
+    "Lydia": [
+      "Serana met Lydia.",
+      "Farengar told Aela and Lydia about a dragon."
+    ],
+    "Farengar Secret-Fire": [
+      "Farengar told Aela and Lydia about a dragon."
+    ]
+  },
+  "memory_order": [
+    "Lydia",
+    "Farengar Secret-Fire"
+  ],
+  "history": [
+    {
+      "lines": [
+        {
+          "speaker": "Dragonborn",
+          "text": "Any news about the dragon?"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": "Farengar Secret-Fire",
+          "text": "Indeed."
+        },
+        {
+          "speaker": "Lydia",
+          "text": "Not again."
+        }
+      ]
+    },
+    {
+      "events": [
+        "Lydia is now in combat!"
+      ]
+    }
+  ],
+  "main_text": "The following is a conversation in {location} in Skyrim between {names_w_player}.\n{lore}\nHere are the backgrounds of {names_w_player}:\n{player_description} {player_equipment}\n{bios}\n{character_identities}\n{equipment}\nAnd here is what they remember. Each name refers to one single person, and only what names {player_name} happened with {player_name}. Sentences in CAPITAL LETTERS are major events that deeply marked those who remember them, but never speak in capital letters:\n{conversation_summaries}\nThe time is {time} {time_group}.\n{weather}\nYou are tasked with providing the responses for the NPCs. Please begin your response with an indication of who you are speaking as, for example: '{name}: Good evening.'.\nPlease use your own discretion to decide who should speak in a given situation (sometimes responding with all NPCs is suitable).\n{actions}\nRemember, you can only respond as {names}. Ensure to use their full name when responding. {player_name} is someone else, so never respond as {player_name} or give {player_name}'s background to any of them.\nThe conversation takes place in {language}.",
+  "memory_variants": [
+    "Lydia remembers:\nSerana met Lydia.\n\nLydia and Farengar Secret-Fire remember:\nFarengar told Aela and Lydia about a dragon.",
+    "Lydia and Farengar Secret-Fire remember:\nFarengar told Aela and Lydia about a dragon.",
+    ""
+  ],
+  "expected": [
+    {
+      "role": "system",
+      "content": "The following is a conversation in Skyrim in Skyrim between Lydia, Dragonborn and Farengar Secret-Fire.\n\nHere are the backgrounds of Lydia, Dragonborn and Farengar Secret-Fire:\n \nLydia: Lydia is a housecarl of Whiterun.\nFarengar Secret-Fire: Farengar is the court wizard.\nLydia is a female Nord. Dragonborn is a male Nord. Farengar Secret-Fire is a male Nord.\n \nAnd here is what they remember. Each name refers to one single person, and only what names Dragonborn happened with Dragonborn. Sentences in CAPITAL LETTERS are major events that deeply marked those who remember them, but never speak in capital letters:\nLydia remembers:\nSerana met Lydia.\n\nLydia and Farengar Secret-Fire remember:\nFarengar told Aela and Lydia about a dragon.\nThe time is 12 in the afternoon.\n\nYou are tasked with providing the responses for the NPCs. Please begin your response with an indication of who you are speaking as, for example: 'Farengar Secret-Fire: Good evening.'.\nPlease use your own discretion to decide who should speak in a given situation (sometimes responding with all NPCs is suitable).\n\nRemember, you can only respond as Lydia and Farengar Secret-Fire. Ensure to use their full name when responding. Dragonborn is someone else, so never respond as Dragonborn or give Dragonborn's background to any of them.\nThe conversation takes place in English."
+    },
+    {
+      "role": "user",
+      "content": "Dragonborn: Any news about the dragon?"
+    },
+    {
+      "role": "assistant",
+      "content": "Farengar Secret-Fire: Indeed. Lydia: Not again."
+    },
+    {
+      "role": "user",
+      "content": "(Lydia is now in combat!)"
+    }
+  ]
+}

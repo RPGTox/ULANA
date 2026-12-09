@@ -1,0 +1,67 @@
+{
+  "name": "switch_far",
+  "game": "generic",
+  "world": "scenario_switch",
+  "settings": {
+    "player_speaks_first": true,
+    "player_name": "Arin",
+    "switch_debounce_s": 0.5,
+    "active_actions": "none"
+  },
+  "characters": [
+    {
+      "name": "Arin",
+      "is_player": true,
+      "race": "human",
+      "gender": "male"
+    },
+    {
+      "name": "Mara",
+      "race": "elf",
+      "gender": "female"
+    },
+    {
+      "name": "Doran",
+      "race": "dwarf",
+      "gender": "male"
+    }
+  ],
+  "steps": [
+    {
+      "start": [
+        "Mara"
+      ]
+    },
+    {
+      "say": "Mara, wait for me here."
+    },
+    {
+      "wait": "player_turn"
+    },
+    {
+      "switch": {
+        "to": "Doran",
+        "near": false
+      }
+    },
+    {
+      "pause": 1.0
+    },
+    {
+      "wait": "idle",
+      "timeout_s": 180
+    }
+  ],
+  "checks": [
+    {
+      "never_spoken_by": "current_player"
+    },
+    {
+      "after_step": 4,
+      "spoken_max": 0
+    },
+    {
+      "conversation_ended": true
+    }
+  ]
+}

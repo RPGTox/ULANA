@@ -1,0 +1,288 @@
+{
+  "format": 1,
+  "id": "oblivion",
+  "display_name": "Oblivion",
+  "game_mod": true,
+  "window": {
+    "windows": {
+      "exe": [
+        "Oblivion.exe"
+      ]
+    },
+    "linux": {
+      "exe": [
+        "Oblivion.exe"
+      ]
+    }
+  },
+  "text_input_mode": "key_capture",
+  "hotkeys": {
+    "speak": "AltGr+KeyU",
+    "talk": "AltGr+KeyI",
+    "npc_speak_again": "AltGr+KeyO",
+    "describe_event": "AltGr+KeyG",
+    "history": "AltGr+KeyH",
+    "participants": "AltGr+KeyP"
+  },
+  "keys_left_to_mod": [],
+  "default_settings": {
+    "Overlay": {
+      "status_enabled": false,
+      "textbox_anchor": "center",
+      "textbox_offset_x": 0.0,
+      "textbox_offset_y": 0.0
+    },
+    "Conversation": {
+      "tracked_events": "participant_death,participant_kill,location",
+      "reacting_events": "participant_death,participant_hit,combat",
+      "context_off_player": "equipment",
+      "context_off_npcs": "equipment"
+    }
+  },
+  "language": "en",
+  "voices": {
+    "defaults": {
+      "male": "MaleDefault",
+      "female": "FemaleDefault",
+      "narrator": "Narrator"
+    },
+    "fallbacks": [
+      {
+        "race": "Imperial",
+        "gender": "male",
+        "voice": "MaleImperial"
+      },
+      {
+        "race": "Imperial",
+        "gender": "female",
+        "voice": "FemaleImperial"
+      },
+      {
+        "race": "Nord",
+        "gender": "male",
+        "voice": "MaleNord"
+      },
+      {
+        "race": "Nord",
+        "gender": "female",
+        "voice": "FemaleNord"
+      },
+      {
+        "race": "Breton",
+        "gender": "male",
+        "voice": "MaleBreton"
+      },
+      {
+        "race": "Breton",
+        "gender": "female",
+        "voice": "FemaleBreton"
+      },
+      {
+        "race": "Redguard",
+        "gender": "male",
+        "voice": "MaleRedguard"
+      },
+      {
+        "race": "Redguard",
+        "gender": "female",
+        "voice": "FemaleRedguard"
+      },
+      {
+        "race": "High Elf",
+        "gender": "male",
+        "voice": "MaleHighElf"
+      },
+      {
+        "race": "High Elf",
+        "gender": "female",
+        "voice": "FemaleHighElf"
+      },
+      {
+        "race": "Dark Elf",
+        "gender": "male",
+        "voice": "MaleDarkElf"
+      },
+      {
+        "race": "Dark Elf",
+        "gender": "female",
+        "voice": "FemaleDarkElf"
+      },
+      {
+        "race": "Wood Elf",
+        "gender": "male",
+        "voice": "MaleWoodElf"
+      },
+      {
+        "race": "Wood Elf",
+        "gender": "female",
+        "voice": "FemaleWoodElf"
+      },
+      {
+        "race": "Orc",
+        "gender": "male",
+        "voice": "MaleOrc"
+      },
+      {
+        "race": "Orc",
+        "gender": "female",
+        "voice": "FemaleOrc"
+      },
+      {
+        "race": "Khajiit",
+        "gender": "male",
+        "voice": "MaleKhajiit"
+      },
+      {
+        "race": "Khajiit",
+        "gender": "female",
+        "voice": "FemaleKhajiit"
+      },
+      {
+        "race": "Argonian",
+        "gender": "male",
+        "voice": "MaleArgonian"
+      },
+      {
+        "race": "Argonian",
+        "gender": "female",
+        "voice": "FemaleArgonian"
+      },
+      {
+        "gender": "male",
+        "voice": "MaleDefault"
+      },
+      {
+        "gender": "female",
+        "voice": "FemaleDefault"
+      }
+    ]
+  },
+  "game_name": "Oblivion",
+  "world_name": "Cyrodiil, the heartland of the Empire of Tamriel",
+  "id_rule": {
+    "compare_last": 6,
+    "partial_lengths": [
+      5,
+      4,
+      3
+    ]
+  },
+  "player_shares_id": true,
+  "mod_settings": [
+    {
+      "default": "",
+      "description": "Start a conversation with the target, or bring them into the current one.",
+      "id": "add_key",
+      "label": "Add to Conversation",
+      "type": "key"
+    },
+    {
+      "default": "",
+      "description": "Remove the target from the current conversation. If the target is the last participant, ends the conversation.",
+      "id": "remove_key",
+      "label": "Remove from Conversation",
+      "type": "key"
+    },
+    {
+      "default": "",
+      "description": "End the conversation.",
+      "id": "end_key",
+      "label": "End Conversation",
+      "type": "key"
+    },
+    {
+      "default": "",
+      "description": "Start a conversation with every companion close by, or bring them into the current one.",
+      "id": "add_companions_key",
+      "label": "Add Companions to Conversation",
+      "type": "key"
+    },
+    {
+      "default": "dialogue_first",
+      "description": "dialogue_first: the character you are talking to in the game's dialogue when there is one, else the one under the crosshair. crosshair_only: always the character under the crosshair.",
+      "id": "target_mode",
+      "label": "Target",
+      "options": [
+        "dialogue_first",
+        "crosshair_only"
+      ],
+      "type": "choice"
+    },
+    {
+      "default": 50.0,
+      "description": "Companions farther than this are not added by Add Companions to Conversation.",
+      "id": "add_companions_radius_m",
+      "label": "Add companions radius (m)",
+      "max": 200.0,
+      "min": 5.0,
+      "step": 5.0,
+      "type": "float"
+    },
+    {
+      "default": false,
+      "description": "After a game is loaded, start a conversation with every companion close by.",
+      "id": "autostart_companions",
+      "label": "Automatically start a conversation with Followers on load",
+      "type": "bool"
+    },
+    {
+      "default": 100.0,
+      "description": "A participant farther than this from the player leaves the conversation (out of earshot). 0 turns this off.",
+      "id": "earshot_m",
+      "label": "Earshot (m)",
+      "max": 200.0,
+      "min": 0.0,
+      "step": 5.0,
+      "type": "float"
+    },
+    {
+      "default": true,
+      "description": "Give the player the four ULANA commands as lesser powers (ULANA: Add to conversation, ULANA: Remove from conversation, ULANA: End conversation, ULANA: Add Companions to Conversation). Needs ULANA.esp active.",
+      "id": "give_powers",
+      "label": "Give ULANA lesser powers",
+      "type": "bool"
+    },
+    {
+      "default": true,
+      "description": "Adds two lines to the dialogue of every character you can talk to: \"Let's talk. (Add to ULANA conversation)\" and \"That will be all. (Remove from ULANA conversation)\". Needs ULANA.esp active.",
+      "id": "add_dialogues",
+      "label": "Add ULANA dialogues",
+      "type": "bool"
+    },
+    {
+      "default": 8,
+      "description": "How often the speakers' positions go to ULANA during a conversation.",
+      "id": "positions_hz",
+      "label": "Position updates per second",
+      "max": 10,
+      "min": 5,
+      "step": 1,
+      "type": "int"
+    },
+    {
+      "default": "phonemes",
+      "description": "phonemes: the mouth follows the words, from ULANA's phoneme timings of each line. A line without timings (a language without aligner data) uses the envelope. envelope: the mouth only follows the loudness of the voice.",
+      "id": "lipsync_method",
+      "label": "Lip sync",
+      "options": [
+        "phonemes",
+        "envelope"
+      ],
+      "type": "choice"
+    },
+    {
+      "default": "",
+      "description": "Lines of the game's own dialogues that are never sent to ULANA (game event vanilla_dialogue): texts separated by semicolons (;). A line containing one of them is left out (case ignored). Empty: every line is sent.",
+      "id": "vanilla_dialogue_blacklist",
+      "label": "Vanilla dialogue blacklist",
+      "type": "text"
+    },
+    {
+      "default": false,
+      "description": "Write more detail to the plugin's log (Documents/My Games/Oblivion/ULANA/ULANA.log).",
+      "id": "debug_log",
+      "label": "Debug log",
+      "type": "bool"
+    }
+  ]
+}

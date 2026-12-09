@@ -1,0 +1,130 @@
+{
+  "name": "character_context",
+  "description": "A mod declaring character context kinds: welcome carries character_context, inline and context_update blocks are taken; vanilla_line and target are refused without their capabilities.",
+  "steps": [
+    {
+      "connect": true
+    },
+    {
+      "send": "hello_ULANA",
+      "data": {
+        "protocol": 1,
+        "game_id": "bg3",
+        "mod_version": "fake 1.0",
+        "game_session": "${session}",
+        "process_id": 0,
+        "capabilities": {
+          "player_changed": true,
+          "context": {
+            "characters": [
+              "mood",
+              {
+                "key": "inventory",
+                "description": "What the character carries."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "expect": "welcome",
+      "within_ms": 5000,
+      "data": {
+        "server": "ULANA",
+        "character_context": {
+          "player": {
+            "mood": true
+          },
+          "npcs": {
+            "mood": true
+          }
+        }
+      }
+    },
+    {
+      "send": "characters_update",
+      "data": {
+        "characters": [
+          {
+            "name": "Tav",
+            "gender": "female",
+            "is_player": true,
+            "unique_id": "tav",
+            "context": [
+              {
+                "key": "mood",
+                "text": "Tav is in high spirits."
+              },
+              {
+                "key": "inventory",
+                "text": "Tav carries a silver key."
+              }
+            ]
+          },
+          {
+            "name": "Gale",
+            "gender": "male",
+            "is_player": false,
+            "unique_id": "gale",
+            "context": [
+              {
+                "key": "mood",
+                "text": "Gale is worried about the orb."
+              },
+              {
+                "key": "inventory",
+                "text": "Gale carries a spellbook."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "send": "context_update",
+      "data": {
+        "character": "gale",
+        "blocks": [
+          {
+            "key": "mood",
+            "text": "Gale is calmer now."
+          }
+        ]
+      }
+    },
+    {
+      "send": "vanilla_line",
+      "data": {
+        "speaker": "Gale",
+        "text": "Well met."
+      }
+    },
+    {
+      "expect": "result",
+      "within_ms": 3000,
+      "data": {
+        "code": "refused:not_allowed"
+      }
+    },
+    {
+      "send": "target",
+      "data": {
+        "who": "gale"
+      }
+    },
+    {
+      "expect": "result",
+      "within_ms": 3000,
+      "data": {
+        "code": "refused:not_allowed"
+      }
+    },
+    {
+      "send": "goodbye_ULANA",
+      "data": {
+        "reason": "scenario over"
+      }
+    }
+  ]
+}

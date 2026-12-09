@@ -1,0 +1,7 @@
+{
+  "language": "english",
+  "replace_characters": {},
+  "remove_semicolons": false,
+  "default_temperature": 0.3,
+  "source_config": "english.yaml"
+}

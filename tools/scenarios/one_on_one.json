@@ -1,0 +1,44 @@
+{
+  "name": "one_on_one",
+  "game": "bg3",
+  "world": "scenario_one_on_one",
+  "fresh_world": true,
+  "settings": { "player_speaks_first": false, "player_name": "Tav" },
+  "characters": [
+    { "name": "Tav", "is_player": true, "race": "Human", "gender": "female" }
+  ],
+  "steps": [
+    { "start": ["Astarion"] },
+    { "wait": "player_turn" },
+    { "say": "Astarion, what do you make of our camp tonight?" },
+    { "wait": "player_turn" },
+    { "say": "Tell me one thing you would never forgive Cazador for." },
+    { "wait": "player_turn" },
+    { "say": "And who am I to you?" },
+    { "wait": "player_turn" },
+    { "end": "Tav went to sleep." },
+    { "wait": "idle", "timeout_s": 180 },
+    { "start": ["Astarion"] },
+    { "wait": "player_turn" },
+    { "say": "Do you remember what we talked about last night?" },
+    { "wait": "player_turn" },
+    { "say": "Goodbye, Astarion." },
+    { "wait": "idle", "timeout_s": 180 }
+  ],
+  "checks": [
+    { "never_spoken_by": "current_player" },
+    { "after_step": 1, "prompt_has": ["Tav: Hello Astarion."] },
+    { "after_step": 1, "speakers_only": ["Astarion"] },
+    { "after_step": 1, "spoken_min": 1 },
+    { "after_step": 3, "spoken_min": 1 },
+    { "after_step": 5, "spoken_min": 1 },
+    { "after_step": 7, "spoken_min": 1 },
+    { "after_step": 7, "reply_mentions": ["Tav", "you"], "llm": true },
+    { "memory_of": "Astarion", "not_empty": true },
+    { "memory_of": "Tav", "not_empty": true },
+    { "after_step": 11, "prompt_has": ["Astarion remembers:"] },
+    { "after_step": 13, "spoken_min": 1 },
+    { "after_step": 13, "reply_mentions": ["Cazador", "camp", "last night", "remember"], "llm": true },
+    { "conversation_ended": true }
+  ]
+}

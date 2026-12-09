@@ -1,0 +1,1 @@
+Use an action only when the character really does it; otherwise just speak normally, without any keyword.

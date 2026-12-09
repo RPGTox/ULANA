@@ -1,0 +1,331 @@
+{
+  "game_mod": true,
+  "format": 1,
+  "id": "bg3",
+  "display_name": "Baldur's Gate 3",
+  "window": {
+    "windows": {
+      "exe": [
+        "bg3.exe",
+        "bg3_dx11.exe"
+      ]
+    },
+    "linux": {
+      "exe": [
+        "bg3.exe",
+        "bg3_dx11.exe"
+      ],
+      "class": "steam_app_1086940"
+    }
+  },
+  "text_input_mode": "key_capture",
+  "hotkeys": {
+    "speak": "AltGr+KeyU",
+    "talk": "AltGr+KeyI",
+    "npc_speak_again": "AltGr+KeyO",
+    "describe_event": "AltGr+KeyG",
+    "history": "AltGr+KeyH",
+    "participants": "AltGr+KeyP"
+  },
+  "keys_left_to_mod": [],
+  "transport_folders": {
+    "windows": [
+      "${LOCALAPPDATA}/Larian Studios/Baldur's Gate 3/Script Extender"
+    ]
+  },
+  "default_settings": {
+    "Overlay": {
+      "status_enabled": false,
+      "textbox_anchor": "center",
+      "textbox_offset_x": 0.0,
+      "textbox_offset_y": 0.0,
+      "subtitles_offset_y": -18.35
+    },
+    "Conversation": {
+      "tracked_events": "participant_death,participant_downed,participant_kill,spell,item,location,long_rest,level_up",
+      "context_off_player": "equipment",
+      "context_off_npcs": "equipment"
+    }
+  },
+  "language": "en",
+  "voices": {
+    "defaults": {
+      "male": "MaleDefault",
+      "female": "FemaleDefault",
+      "narrator": "Narrator"
+    },
+    "fallbacks": [
+      {
+        "race": "Human",
+        "gender": "male",
+        "voice": "MaleHuman"
+      },
+      {
+        "race": "Human",
+        "gender": "female",
+        "voice": "FemaleHuman"
+      },
+      {
+        "race": "Elf",
+        "gender": "male",
+        "voice": "MaleElf"
+      },
+      {
+        "race": "Elf",
+        "gender": "female",
+        "voice": "FemaleElf"
+      },
+      {
+        "race": "Dwarf",
+        "gender": "male",
+        "voice": "MaleDwarf"
+      },
+      {
+        "race": "Dwarf",
+        "gender": "female",
+        "voice": "FemaleDwarf"
+      },
+      {
+        "race": "High Elf",
+        "gender": "male",
+        "voice": "MaleElf"
+      },
+      {
+        "race": "High Elf",
+        "gender": "female",
+        "voice": "FemaleElf"
+      },
+      {
+        "race": "Wood Elf",
+        "gender": "male",
+        "voice": "MaleElf"
+      },
+      {
+        "race": "Wood Elf",
+        "gender": "female",
+        "voice": "FemaleElf"
+      },
+      {
+        "race": "Half-Elf",
+        "gender": "male",
+        "voice": "MaleElf"
+      },
+      {
+        "race": "Half-Elf",
+        "gender": "female",
+        "voice": "FemaleElf"
+      },
+      {
+        "race": "Drow",
+        "gender": "male",
+        "voice": "MaleElf"
+      },
+      {
+        "race": "Drow",
+        "gender": "female",
+        "voice": "FemaleElf"
+      },
+      {
+        "race": "Gnome",
+        "gender": "male",
+        "voice": "MaleDwarf"
+      },
+      {
+        "race": "Gnome",
+        "gender": "female",
+        "voice": "FemaleDwarf"
+      },
+      {
+        "race": "Halfling",
+        "gender": "male",
+        "voice": "MaleHuman"
+      },
+      {
+        "race": "Halfling",
+        "gender": "female",
+        "voice": "FemaleHuman"
+      },
+      {
+        "race": "Tiefling",
+        "gender": "male",
+        "voice": "MaleHuman"
+      },
+      {
+        "race": "Tiefling",
+        "gender": "female",
+        "voice": "FemaleHuman"
+      },
+      {
+        "race": "Githyanki",
+        "gender": "male",
+        "voice": "MaleHuman"
+      },
+      {
+        "race": "Githyanki",
+        "gender": "female",
+        "voice": "FemaleHuman"
+      },
+      {
+        "race": "Dragonborn",
+        "gender": "male",
+        "voice": "MaleDwarf"
+      },
+      {
+        "race": "Dragonborn",
+        "gender": "female",
+        "voice": "FemaleDwarf"
+      },
+      {
+        "race": "Half-Orc",
+        "gender": "male",
+        "voice": "MaleDwarf"
+      },
+      {
+        "race": "Half-Orc",
+        "gender": "female",
+        "voice": "FemaleDwarf"
+      },
+      {
+        "gender": "male",
+        "voice": "MaleDefault"
+      },
+      {
+        "gender": "female",
+        "voice": "FemaleDefault"
+      }
+    ],
+    "kokoro_presets": {
+      "by_race": {
+        "Dwarf": [
+          "bm_george",
+          "am_onyx"
+        ],
+        "Elf": [
+          "bf_isabella",
+          "af_nicole",
+          "bm_fable"
+        ]
+      }
+    }
+  },
+  "game_name": "Baldur's Gate 3",
+  "world_name": "the Forgotten Realms, on the Sword Coast of Faerûn",
+  "id_rule": {
+    "keep_after_last": "_"
+  },
+  "mod_settings": [
+    {
+      "id": "add_key",
+      "type": "key",
+      "label": "Add to Conversation",
+      "description": "Start a conversation with the target, or bring them into the current one.",
+      "default": ""
+    },
+    {
+      "id": "remove_key",
+      "type": "key",
+      "label": "Remove from Conversation",
+      "description": "Remove the target from the current conversation. If the target is the last participant, ends the conversation.",
+      "default": ""
+    },
+    {
+      "id": "end_key",
+      "type": "key",
+      "label": "End Conversation",
+      "description": "End the conversation.",
+      "default": ""
+    },
+    {
+      "id": "add_companions_key",
+      "type": "key",
+      "label": "Add Companions to Conversation",
+      "description": "Start a conversation with every companion close by, or bring them into the current one.",
+      "default": ""
+    },
+    {
+      "id": "give_spells",
+      "type": "bool",
+      "label": "Give ULANA spells",
+      "description": "Gives the party the ULANA spells (Add to conversation, Remove from conversation, End conversation, Add Companions to Conversation). Off: the spells are taken away and only the keys work.",
+      "default": true
+    },
+    {
+      "id": "autostart_companions",
+      "type": "bool",
+      "label": "Automatically start a conversation with Companions on load",
+      "description": "After a save is loaded, a conversation starts by itself with every companion in the party who is within earshot (once per load, when ULANA is running).",
+      "default": false
+    },
+    {
+      "id": "add_companions_radius_m",
+      "type": "float",
+      "label": "Add companions radius (m)",
+      "description": "Companions within this distance of your character join with Add Companions to Conversation.",
+      "default": 50.0,
+      "min": 1.0,
+      "max": 100.0,
+      "step": 1.0
+    },
+    {
+      "id": "earshot_m",
+      "type": "float",
+      "label": "Earshot (m)",
+      "description": "A participant farther than this from your character leaves the conversation. 0 turns distance-based removal off.",
+      "default": 100.0,
+      "min": 0.0,
+      "max": 200.0,
+      "step": 1.0
+    },
+    {
+      "id": "positions_hz",
+      "type": "int",
+      "label": "Position updates per second",
+      "description": "How often the participants' positions are sent while a conversation runs (spatial voices).",
+      "default": 5,
+      "min": 5,
+      "max": 10,
+      "step": 1
+    },
+    {
+      "id": "look_at",
+      "type": "bool",
+      "label": "Speakers face their listener",
+      "description": "A character who speaks turns to face the one it talks to (not in combat).",
+      "default": true
+    },
+    {
+      "id": "forgiven_approval",
+      "type": "int",
+      "label": "Approval gained when forgiven",
+      "description": "Approval a companion gains for you with the Forgiven action (only characters with approval).",
+      "default": 2,
+      "min": 1,
+      "max": 10,
+      "step": 1
+    },
+    {
+      "id": "offended_approval",
+      "type": "int",
+      "label": "Approval lost when offended",
+      "description": "Approval a companion loses for you with the Offended action (only characters with approval).",
+      "default": 3,
+      "min": 1,
+      "max": 10,
+      "step": 1
+    },
+    {
+      "id": "vanilla_dialogue_blacklist",
+      "type": "text",
+      "label": "Vanilla dialogue blacklist",
+      "description": "Lines of the game's own dialogues that are never sent to ULANA (game event vanilla_dialogue): texts separated by semicolons (;). A line containing one of them is left out (case ignored). Empty: every line is sent.",
+      "default": "Leave."
+    },
+    {
+      "id": "debug_log",
+      "type": "bool",
+      "label": "Debug log",
+      "description": "Writes extra diagnostic lines to the mod's own log.",
+      "default": false
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "german",
+  "replace_characters": {
+    "\"": "",
+    "“": "",
+    "”": "",
+    "„": "",
+    "«": "",
+    "»": "",
+    "’": "'",
+    "‘": "'",
+    "(": "",
+    ")": "",
+    "[": "",
+    "]": ""
+  },
+  "remove_semicolons": true,
+  "default_temperature": 0.3,
+  "source_config": "german.yaml"
+}

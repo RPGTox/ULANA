@@ -1,0 +1,23 @@
+{
+  "profile": "generic",
+  "output": "build/voices/generic",
+  "language": "en",
+  "designer": "kokoro",
+  "voices": [
+    {
+      "name": "MaleDefault",
+      "gender": "male",
+      "race": ""
+    },
+    {
+      "name": "FemaleDefault",
+      "gender": "female",
+      "race": ""
+    },
+    {
+      "name": "Narrator",
+      "gender": "",
+      "race": ""
+    }
+  ]
+}

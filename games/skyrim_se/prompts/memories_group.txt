@@ -1,0 +1,2 @@
+And here is what they remember. Each name refers to one single person, and only what names {player_name} happened with {player_name}. Sentences in CAPITAL LETTERS are major events that deeply marked those who remember them, but never speak in capital letters:
+{conversation_summaries}
