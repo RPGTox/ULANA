@@ -82,7 +82,27 @@
         "ULANA_WITH_ENGINES": "ON",
         "ULANA_BUILD_TESTS": "OFF",
         "ULANA_GGML_VULKAN": "OFF",
-        "CMAKE_EXPORT_COMPILE_COMMANDS": "ON"
+        "CMAKE_EXPORT_COMPILE_COMMANDS": "ON",
+        "ULANA_BUILD_LINUX_APP": "OFF"
+      },
+      "condition": {
+        "type": "equals",
+        "lhs": "${hostSystemName}",
+        "rhs": "Linux"
+      }
+    },
+    {
+      "name": "linux-native",
+      "displayName": "Linux: native desktop application",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/${presetName}",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+        "CMAKE_EXPORT_COMPILE_COMMANDS": "ON",
+        "ULANA_BUILD_TESTS": "OFF",
+        "ULANA_CORE_ONLY": "OFF",
+        "ULANA_WITH_ENGINES": "ON",
+        "ULANA_BUILD_LINUX_APP": "ON"
       },
       "condition": {
         "type": "equals",
@@ -118,6 +138,10 @@
     {
       "name": "bench",
       "configurePreset": "bench"
+    },
+    {
+      "name": "linux-native",
+      "configurePreset": "linux-native"
     }
   ],
   "testPresets": [
