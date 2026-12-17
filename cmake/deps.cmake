@@ -38,6 +38,14 @@ if(WIN32)
   target_include_directories(imgui_win32_dx11 SYSTEM PUBLIC ${imgui_SOURCE_DIR}/backends)
   target_compile_definitions(imgui_win32_dx11 PRIVATE ${ULANA_WIN32_DEFINITIONS})
   target_link_libraries(imgui_win32_dx11 PUBLIC imgui_core d3d11 dxgi d3dcompiler dwmapi gdi32 imm32)
+elseif(CMAKE_SYSTEM_NAME STREQUAL "Linux" AND ULANA_BUILD_LINUX_APP)
+  find_package(SDL3 CONFIG REQUIRED)
+  find_package(OpenGL REQUIRED)
+  add_library(imgui_sdl3_opengl3 STATIC
+    ${imgui_SOURCE_DIR}/backends/imgui_impl_sdl3.cpp
+    ${imgui_SOURCE_DIR}/backends/imgui_impl_opengl3.cpp)
+  target_include_directories(imgui_sdl3_opengl3 SYSTEM PUBLIC ${imgui_SOURCE_DIR}/backends)
+  target_link_libraries(imgui_sdl3_opengl3 PUBLIC imgui_core SDL3::SDL3 OpenGL::GL)
 endif()
 
 # --- nlohmann/json -- MIT ------------------------------------------------------------------------

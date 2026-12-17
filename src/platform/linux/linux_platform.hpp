@@ -1,0 +1,36 @@
+#pragma once
+
+#include <filesystem>
+#include <optional>
+#include <string>
+#include <string_view>
+#include <vector>
+
+#include "core/platform/capabilities.hpp"
+#include "core/platform/services.hpp"
+
+namespace ulana::linux_platform {
+
+std::filesystem::path exe_dir();
+PlatformCapabilities capabilities();
+std::optional<std::string> env_lookup(std::string_view name);
+
+class Shell final : public IShell {
+ public:
+  bool open_folder(const std::filesystem::path& folder) override;
+  void fatal_message(const std::string& title, const std::string& text) override;
+  bool open_mic_privacy_settings() override;
+  bool open_url(const std::string& url) override;
+  bool mic_blocked_by_privacy() const override;
+  std::vector<std::filesystem::path> denied_write_roots() const override;
+  std::optional<std::filesystem::path> pick_folder(const std::string& title) override;
+  std::optional<std::filesystem::path> pick_file(const std::string& title, const std::string& kind,
+                                                 const std::string& pattern) override;
+};
+
+class ThreadControl final : public IThreadControl {
+ public:
+  void lower_current_thread_priority() override;
+};
+
+}  // namespace ulana::linux_platform

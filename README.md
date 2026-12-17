@@ -65,6 +65,31 @@ ctest --preset tests --output-on-failure                   # unit tests, no game
 
 `build/<preset>/dist/` is a runnable portable folder.
 
+## Native Linux desktop build
+
+The native Linux frontend uses SDL3, OpenGL and Dear ImGui. The first Linux release supports the
+settings window, manual conversations, voice engines and ULANA's loopback game protocol. Global
+keyboard capture, window-following, system-tray integration and a transparent overlay are not
+implemented in this frontend yet.
+
+On Arch Linux / CachyOS, install the desktop build dependencies:
+
+```bash
+sudo pacman -S --needed base-devel cmake ninja git sdl3 libglvnd zenity openssl alsa-lib
+git submodule update --init --recursive
+```
+
+Configure and build the native application:
+
+```bash
+cmake --preset linux-native
+cmake --build --preset linux-native
+./build/linux-native/dist/ULANA
+```
+
+The LLM client uses the system OpenSSL development files. The optional GGML Vulkan backend is
+enabled automatically when CMake finds Vulkan; otherwise the CPU backend is built.
+
 ## Linux core check
 
 The OS-free core and its tests must build on Linux. On a Linux machine with CMake ≥ 3.28,
@@ -89,8 +114,9 @@ cmake --preset linux-engines && cmake --build --preset linux-engines
 |---|---|
 | `src/core/` | OS-free logic (paths, file guard, settings, profiles, target rules, hotkeys, text box, notifications, app wiring) |
 | `src/ui/` | ImGui views (settings with the TTS / STT / Audio testers, overlay) — no renderer, no OS |
-| `src/platform/win32/` | the only Windows code (windows, tray, keyboard hook, DirectComposition overlay) |
-| `src/app/` | `ULANA.exe` entry point and resources |
+| `src/platform/win32/` | Windows windows, tray, keyboard hook and DirectComposition overlay |
+| `src/platform/linux/` | Linux filesystem, SDL3 desktop loop, OpenGL window and POSIX game transport |
+| `src/app/` | Windows and Linux application entry points |
 | `tests/unit/` | Catch2 unit tests with fakes |
 | `games/` | game profiles (`game.json`) |
 | `protocol/schemas/` | the game protocol's message schemas (JSON Schema draft-07) |

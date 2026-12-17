@@ -20,8 +20,13 @@ option(ULANA_CORE_ONLY "Build only ulana_core, ulana_ui and the tests (no platfo
 # heavy dependencies (ONNX Runtime, PocketTTS.cpp, qwen3-tts.cpp + GGML, espeak-ng, whisper.cpp,
 # miniaudio); never part of the linux-core check.
 option(ULANA_WITH_ENGINES "Build ulana_engines (TTS, voice design, STT, audio devices)" ON)
+option(ULANA_BUILD_LINUX_APP "Build the native Linux desktop application" ON)
 if(ULANA_CORE_ONLY)
   set(ULANA_WITH_ENGINES OFF CACHE BOOL "" FORCE)
+  set(ULANA_BUILD_LINUX_APP OFF CACHE BOOL "" FORCE)
+endif()
+if(NOT CMAKE_SYSTEM_NAME STREQUAL "Linux")
+  set(ULANA_BUILD_LINUX_APP OFF CACHE BOOL "" FORCE)
 endif()
 
 # Windows API level and Unicode, for Windows-only targets (the platform layer, the app).
@@ -55,6 +60,12 @@ if(WIN32 AND NOT ULANA_CORE_ONLY)
   add_subdirectory(src/platform/win32)
   add_subdirectory(src/app)
   add_subdirectory(tools/fake_game)  # Fake game / fake ULANA
+elseif(CMAKE_SYSTEM_NAME STREQUAL "Linux" AND ULANA_BUILD_LINUX_APP)
+  if(NOT ULANA_WITH_ENGINES)
+    message(FATAL_ERROR "The native Linux desktop application requires ULANA_WITH_ENGINES=ON")
+  endif()
+  add_subdirectory(src/platform/linux)
+  add_subdirectory(src/app/linux)
 endif()
 
 if(ULANA_BUILD_TESTS)
